@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2117,7 +2117,8 @@
    "slots": [
     "The motor|모터가",
     "The noise|소음이"
-   ]
+   ],
+   "pronKo": "앱**노**멀"
   },
   {
    "spelling": "malfunction",
@@ -2141,7 +2142,8 @@
    "slots": [
     "report|보고한다",
     "find|발견한다"
-   ]
+   ],
+   "pronKo": "맬**펑**션"
   },
   {
    "spelling": "inspect",
@@ -2164,7 +2166,8 @@
    "slots": [
     "the conveyor|컨베이어를",
     "the pump|펌프를"
-   ]
+   ],
+   "pronKo": "인**스펙**트"
   },
   {
    "spelling": "replace",
@@ -2187,7 +2190,8 @@
    "slots": [
     "the fuse|퓨즈를",
     "the filter|필터를"
-   ]
+   ],
+   "pronKo": "리**플레**이스"
   },
   {
    "spelling": "interrupt",
@@ -2211,7 +2215,8 @@
    "slots": [
     "the process|공정을",
     "the program|프로그램을"
-   ]
+   ],
+   "pronKo": "인터**럽**트"
   },
   {
    "spelling": "predict",
@@ -2235,7 +2240,8 @@
    "slots": [
     "failures|고장을",
     "the demand|수요를"
-   ]
+   ],
+   "pronKo": "프리**딕**트"
   },
   {
    "spelling": "transmit",
@@ -2259,7 +2265,8 @@
    "slots": [
     "the data|데이터를",
     "a signal|신호를"
-   ]
+   ],
+   "pronKo": "트랜스**밋**"
   },
   {
    "spelling": "disconnect",
@@ -2282,7 +2289,8 @@
    "slots": [
     "the power|전원을",
     "the cable|케이블을"
-   ]
+   ],
+   "pronKo": "디스커**넥**트"
   },
   {
    "spelling": "reverse",
@@ -2305,7 +2313,8 @@
    "slots": [
     "the motor|모터를",
     "the direction|방향을"
-   ]
+   ],
+   "pronKo": "리**버**스"
   },
   {
    "spelling": "export",
@@ -2329,7 +2338,8 @@
    "slots": [
     "the log|기록을",
     "the report|보고서를"
-   ]
+   ],
+   "pronKo": "익스**포**트"
   },
   {
    "spelling": "import",
@@ -2352,7 +2362,8 @@
    "slots": [
     "the library|라이브러리를",
     "the data|데이터를"
-   ]
+   ],
+   "pronKo": "임**포**트"
   },
   {
    "spelling": "portable",
@@ -2375,7 +2386,8 @@
    "slots": [
     "The tester|테스터가",
     "This printer|이 프린터가"
-   ]
+   ],
+   "pronKo": "**포**터블"
   },
   {
    "spelling": "reboot",
@@ -2399,7 +2411,8 @@
    "slots": [
     "the server|서버를",
     "the controller|컨트롤러를"
-   ]
+   ],
+   "pronKo": "리**부**트"
   },
   {
    "spelling": "undo",
@@ -2422,7 +2435,8 @@
    "slots": [
     "the change|변경을",
     "the last step|마지막 단계를"
-   ]
+   ],
+   "pronKo": "언**두**"
   },
   {
    "spelling": "unstable",
@@ -2446,7 +2460,8 @@
    "slots": [
     "The voltage|전압이",
     "The connection|연결이"
-   ]
+   ],
+   "pronKo": "언**스테**이블"
   },
   {
    "spelling": "overload",
@@ -2470,7 +2485,8 @@
    "slots": [
     "prevent|막는다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**오**버로드"
   },
   {
    "spelling": "overheat",
@@ -2493,7 +2509,8 @@
    "slots": [
     "S:The motor|모터가",
     "S:The inverter|인버터가"
-   ]
+   ],
+   "pronKo": "오버**히**트"
   },
   {
    "spelling": "precaution",
@@ -2516,7 +2533,8 @@
    "slots": [
     "take|취한다",
     "need|필요로 한다"
-   ]
+   ],
+   "pronKo": "프리**코**션"
   },
   {
    "spelling": "prevent",
@@ -2539,7 +2557,8 @@
    "slots": [
     "accidents|사고를",
     "big failures|큰 고장을"
-   ]
+   ],
+   "pronKo": "프리**벤**트"
   },
   {
    "spelling": "invisible",
@@ -2563,7 +2582,8 @@
    "slots": [
     "The leak|누설이",
     "The crack|금이"
-   ]
+   ],
+   "pronKo": "인**비**저블"
   },
   {
    "spelling": "eject",
@@ -2586,7 +2606,8 @@
    "slots": [
     "the part|부품을",
     "the disc|디스크를"
-   ]
+   ],
+   "pronKo": "이**젝**트"
   },
   {
    "spelling": "inject",
@@ -2610,7 +2631,8 @@
    "slots": [
     "plastic|플라스틱을",
     "the dependency|의존성을"
-   ]
+   ],
+   "pronKo": "인**젝**트"
   },
   {
    "spelling": "reject",
@@ -2634,7 +2656,8 @@
    "slots": [
     "bad parts|불량 부품을",
     "the request|요청을"
-   ]
+   ],
+   "pronKo": "리**젝**트"
   },
   {
    "spelling": "conduct",
@@ -2658,7 +2681,8 @@
    "slots": [
     "electricity|전기를",
     "the test|시험을"
-   ]
+   ],
+   "pronKo": "컨**덕**트"
   },
   {
    "spelling": "reduce",
@@ -2682,7 +2706,8 @@
    "slots": [
     "downtime|정지 시간을",
     "the noise|소음을"
-   ]
+   ],
+   "pronKo": "리**듀**스"
   },
   {
    "spelling": "deactivate",
@@ -2705,7 +2730,8 @@
    "slots": [
     "the alarm|알람을",
     "the sensor|센서를"
-   ]
+   ],
+   "pronKo": "디**액**티베이트"
   },
   {
    "spelling": "disassemble",
@@ -2728,7 +2754,8 @@
    "slots": [
     "the valve|밸브를",
     "the pump|펌프를"
-   ]
+   ],
+   "pronKo": "디스어**셈**블"
   },
   {
    "spelling": "debug",
@@ -2751,7 +2778,8 @@
    "slots": [
     "the code|코드를",
     "the program|프로그램을"
-   ]
+   ],
+   "pronKo": "디**버**그"
   },
   {
    "spelling": "encrypt",
@@ -2774,7 +2802,8 @@
    "slots": [
     "the password|비밀번호를",
     "the file|파일을"
-   ]
+   ],
+   "pronKo": "인**크립**트"
   },
   {
    "spelling": "readable",
@@ -2797,7 +2826,8 @@
    "slots": [
     "The code|코드가",
     "The label|라벨이"
-   ]
+   ],
+   "pronKo": "**리**더블"
   },
   {
    "spelling": "inspector",
@@ -2822,7 +2852,8 @@
    "slots": [
     "call|부른다",
     "meet|만난다"
-   ]
+   ],
+   "pronKo": "인**스펙**터"
   },
   {
    "spelling": "disrupt",
@@ -2846,7 +2877,8 @@
    "slots": [
     "the line|라인을",
     "the schedule|일정을"
-   ]
+   ],
+   "pronKo": "디스**럽**트"
   },
   {
    "spelling": "submit",
@@ -2870,7 +2902,8 @@
    "slots": [
     "the report|보고서를",
     "the form|양식을"
-   ]
+   ],
+   "pronKo": "서브**밋**"
   },
   {
    "spelling": "emit",
@@ -2893,7 +2926,8 @@
    "slots": [
     "light|빛을",
     "heat|열을"
-   ]
+   ],
+   "pronKo": "이**밋**"
   },
   {
    "spelling": "permit",
@@ -2917,7 +2951,8 @@
    "slots": [
     "entry|출입을",
     "access|접근을"
-   ]
+   ],
+   "pronKo": "퍼**밋**"
   },
   {
    "spelling": "intermittent",
@@ -2942,7 +2977,8 @@
    "slots": [
     "The signal|신호가",
     "The noise|소음이"
-   ]
+   ],
+   "pronKo": "인터**미**턴트"
   },
   {
    "spelling": "transport",
@@ -2965,7 +3001,8 @@
    "slots": [
     "the parts|부품을",
     "the boxes|상자를"
-   ]
+   ],
+   "pronKo": "트랜스**포**트"
   },
   {
    "spelling": "support",
@@ -2989,7 +3026,8 @@
    "slots": [
     "the team|팀을",
     "the new format|새 형식을"
-   ]
+   ],
+   "pronKo": "서**포**트"
   },
   {
    "spelling": "report",
@@ -3012,7 +3050,8 @@
    "slots": [
     "the problem|문제를",
     "the result|결과를"
-   ]
+   ],
+   "pronKo": "리**포**트"
   },
   {
    "spelling": "version",
@@ -3035,7 +3074,8 @@
    "slots": [
     "update|업데이트한다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**버**전"
   },
   {
    "spelling": "project",
@@ -3059,7 +3099,8 @@
    "slots": [
     "start|시작한다",
     "finish|끝낸다"
-   ]
+   ],
+   "pronKo": "**프라**젝트"
   },
   {
    "spelling": "object",
@@ -3082,7 +3123,8 @@
    "slots": [
     "create|만든다",
     "delete|삭제한다"
-   ]
+   ],
+   "pronKo": "**아**브젝트"
   },
   {
    "spelling": "produce",
@@ -3106,7 +3148,8 @@
    "slots": [
     "500 units|500개를",
     "parts|부품을"
-   ]
+   ],
+   "pronKo": "프러**듀**스"
   },
   {
    "spelling": "product",
@@ -3130,7 +3173,8 @@
    "slots": [
     "check|확인한다",
     "ship|출하한다"
-   ]
+   ],
+   "pronKo": "**프라**덕트"
   },
   {
    "spelling": "introduce",
@@ -3154,7 +3198,8 @@
    "slots": [
     "a new robot|새 로봇을",
     "the system|시스템을"
-   ]
+   ],
+   "pronKo": "인트러**듀**스"
   },
   {
    "spelling": "conductor",
@@ -3174,7 +3219,8 @@
     "duct",
     "or"
    ],
-   "imageIdea": "a copper wire leading a line of tiny electric sparks like a parade leader"
+   "imageIdea": "a copper wire leading a line of tiny electric sparks like a parade leader",
+   "pronKo": "컨**덕**터"
   },
   {
    "spelling": "event",
@@ -3197,7 +3243,8 @@
    "slots": [
     "handle|처리한다",
     "log|기록한다"
-   ]
+   ],
+   "pronKo": "이**벤**트"
   },
   {
    "spelling": "visible",
@@ -3220,7 +3267,8 @@
    "slots": [
     "The crack|금이",
     "The label|라벨이"
-   ]
+   ],
+   "pronKo": "**비**저블"
   },
   {
    "spelling": "revise",
@@ -3243,7 +3291,8 @@
    "slots": [
     "the schedule|일정을",
     "the manual|설명서를"
-   ]
+   ],
+   "pronKo": "리**바**이즈"
   },
   {
    "spelling": "supervisor",
@@ -3267,7 +3316,8 @@
    "slots": [
     "call|부른다",
     "ask|묻는다"
-   ]
+   ],
+   "pronKo": "**수**퍼바이저"
   },
   {
    "spelling": "available",
@@ -3291,7 +3341,8 @@
    "slots": [
     "The part|부품이",
     "The engineer|엔지니어가"
-   ]
+   ],
+   "pronKo": "어**베**일러블"
   },
   {
    "spelling": "reliable",
@@ -3314,7 +3365,8 @@
    "slots": [
     "The pump|펌프가",
     "This sensor|이 센서가"
-   ]
+   ],
+   "pronKo": "릴**라**이어블"
   },
   {
    "spelling": "adjustable",
@@ -3338,7 +3390,8 @@
    "slots": [
     "The height|높이가",
     "The speed|속도가"
-   ]
+   ],
+   "pronKo": "어**저**스터블"
   },
   {
    "spelling": "decrypt",
@@ -3361,7 +3414,8 @@
    "slots": [
     "the message|메시지를",
     "the file|파일을"
-   ]
+   ],
+   "pronKo": "디**크립**트"
   },
   {
    "spelling": "preheat",
@@ -3384,7 +3438,8 @@
    "slots": [
     "the machine|기계를",
     "the mold|금형을"
-   ]
+   ],
+   "pronKo": "프리**히**트"
   },
   {
    "spelling": "preview",
@@ -3407,7 +3462,8 @@
    "slots": [
     "check|확인한다",
     "open|연다"
-   ]
+   ],
+   "pronKo": "**프리**뷰"
   },
   {
    "spelling": "reset",
@@ -3431,7 +3487,8 @@
    "slots": [
     "the alarm|알람을",
     "the counter|계수기를"
-   ]
+   ],
+   "pronKo": "리**셋**"
   },
   {
    "spelling": "retry",
@@ -3454,7 +3511,8 @@
    "slots": [
     "the upload|업로드를",
     "the connection|연결을"
-   ]
+   ],
+   "pronKo": "리**트라**이"
   },
   {
    "spelling": "reload",
@@ -3477,7 +3535,8 @@
    "slots": [
     "the page|페이지를",
     "the settings|설정을"
-   ]
+   ],
+   "pronKo": "리**로**드"
   },
   {
    "spelling": "overflow",
@@ -3501,7 +3560,8 @@
    "slots": [
     "S:The tank|탱크가",
     "S:The buffer|버퍼가"
-   ]
+   ],
+   "pronKo": "오버**플로**우"
   },
   {
    "spelling": "overvoltage",
@@ -3521,7 +3581,8 @@
     "over_too",
     "voltage"
    ],
-   "imageIdea": "a lightning bolt too big for a small circuit board"
+   "imageIdea": "a lightning bolt too big for a small circuit board",
+   "pronKo": "**오**버볼티지"
   },
   {
    "spelling": "unlock",
@@ -3544,7 +3605,8 @@
    "slots": [
     "the panel|패널 잠금을",
     "the door|문 잠금을"
-   ]
+   ],
+   "pronKo": "언**락**"
   },
   {
    "spelling": "unusual",
@@ -3568,7 +3630,8 @@
    "slots": [
     "The smell|냄새가",
     "The sound|소리가"
-   ]
+   ],
+   "pronKo": "언**유**주얼"
   },
   {
    "spelling": "unplug",
@@ -3591,7 +3654,8 @@
    "slots": [
     "the drill|드릴 플러그를",
     "the charger|충전기 플러그를"
-   ]
+   ],
+   "pronKo": "언**플러**그"
   },
   {
    "spelling": "uninstall",
@@ -3614,7 +3678,8 @@
    "slots": [
     "the old driver|예전 드라이버를",
     "the app|앱을"
-   ]
+   ],
+   "pronKo": "언인**스톨**"
   },
   {
    "spelling": "disable",
@@ -3638,7 +3703,8 @@
    "slots": [
     "the alarm|알람을",
     "the button|버튼을"
-   ]
+   ],
+   "pronKo": "디스**에**이블"
   },
   {
    "spelling": "discharge",
@@ -3662,7 +3728,8 @@
    "slots": [
     "the battery|배터리를",
     "the capacitor|커패시터를"
-   ]
+   ],
+   "pronKo": "디스**차**지"
   },
   {
    "spelling": "discontinue",
@@ -3686,7 +3753,8 @@
    "slots": [
     "the model|그 모델을",
     "the service|서비스를"
-   ]
+   ],
+   "pronKo": "디스컨**티**뉴"
   },
   {
    "spelling": "decrease",
@@ -3710,7 +3778,8 @@
    "slots": [
     "the speed|속도를",
     "the pressure|압력을"
-   ]
+   ],
+   "pronKo": "디**크리**스"
   },
   {
    "spelling": "increase",
@@ -3734,7 +3803,8 @@
    "slots": [
     "the speed|속도를",
     "the temperature|온도를"
-   ]
+   ],
+   "pronKo": "인**크리**스"
   },
   {
    "spelling": "dehumidify",
@@ -3758,7 +3828,8 @@
    "slots": [
     "the room|방을",
     "the warehouse|창고를"
-   ]
+   ],
+   "pronKo": "디휴**미**디파이"
   },
   {
    "spelling": "malware",
@@ -3781,7 +3852,8 @@
    "slots": [
     "remove|제거한다",
     "find|발견한다"
-   ]
+   ],
+   "pronKo": "**맬**웨어"
   },
   {
    "spelling": "interface",
@@ -3805,7 +3877,8 @@
    "slots": [
     "design|설계한다",
     "test|시험한다"
-   ]
+   ],
+   "pronKo": "**인**터페이스"
   },
   {
    "spelling": "interlock",
@@ -3825,7 +3898,8 @@
     "inter_between",
     "lock"
    ],
-   "imageIdea": "a safety door and a robot linked by a chain with a lock between them"
+   "imageIdea": "a safety door and a robot linked by a chain with a lock between them",
+   "pronKo": "**인**터락"
   },
   {
    "spelling": "interval",
@@ -3849,7 +3923,8 @@
    "slots": [
     "set|정한다",
     "change|바꾼다"
-   ]
+   ],
+   "pronKo": "**인**터벌"
   },
   {
    "spelling": "transfer",
@@ -3873,7 +3948,8 @@
    "slots": [
     "the file|파일을",
     "the parts|부품을"
-   ]
+   ],
+   "pronKo": "트랜스**퍼**"
   },
   {
    "spelling": "transformer",
@@ -3894,7 +3970,8 @@
     "form",
     "er"
    ],
-   "imageIdea": "a transformer box changing big zigzag lines into small zigzag lines"
+   "imageIdea": "a transformer box changing big zigzag lines into small zigzag lines",
+   "pronKo": "트랜스**포**머"
   },
   {
    "spelling": "exhaust",
@@ -3917,7 +3994,8 @@
    "slots": [
     "clean|청소한다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "이그**조**스트"
   },
   {
    "spelling": "extract",
@@ -3941,7 +4019,8 @@
    "slots": [
     "the data|데이터를",
     "the key values|핵심 값을"
-   ]
+   ],
+   "pronKo": "익스**트랙**트"
   },
   {
    "spelling": "exclude",
@@ -3965,7 +4044,8 @@
    "slots": [
     "test data|테스트 데이터를",
     "this file|이 파일을"
-   ]
+   ],
+   "pronKo": "익스**클루**드"
   },
   {
    "spelling": "include",
@@ -3989,7 +4069,8 @@
    "slots": [
     "the photos|사진을",
     "the cost|비용을"
-   ]
+   ],
+   "pronKo": "인**클루**드"
   },
   {
    "spelling": "contact",
@@ -4009,7 +4090,8 @@
     "con_together",
     "tact"
    ],
-   "imageIdea": "two metal tips touching with a small spark"
+   "imageIdea": "two metal tips touching with a small spark",
+   "pronKo": "**칸**택트"
   },
   {
    "spelling": "constant",
@@ -4033,7 +4115,8 @@
    "slots": [
     "The speed|속도가",
     "The temperature|온도가"
-   ]
+   ],
+   "pronKo": "**칸**스턴트"
   },
   {
    "spelling": "compress",
@@ -4057,7 +4140,8 @@
    "slots": [
     "air|공기를",
     "the file|파일을"
-   ]
+   ],
+   "pronKo": "컴**프레**스"
   },
   {
    "spelling": "container",
@@ -4078,7 +4162,8 @@
     "tain",
     "er"
    ],
-   "imageIdea": "a sealed box holding many small items together"
+   "imageIdea": "a sealed box holding many small items together",
+   "pronKo": "컨**테**이너"
   },
   {
    "spelling": "autosave",
@@ -4101,7 +4186,8 @@
    "slots": [
     "turn on|켠다",
     "turn off|끈다"
-   ]
+   ],
+   "pronKo": "**오**토세이브"
   },
   {
    "spelling": "thermometer",
@@ -4120,7 +4206,8 @@
     "thermo_heat",
     "meter"
    ],
-   "imageIdea": "a thermometer attached to a metal tank with red liquid rising"
+   "imageIdea": "a thermometer attached to a metal tank with red liquid rising",
+   "pronKo": "써**마**미터"
   },
   {
    "spelling": "multimeter",
@@ -4139,7 +4226,8 @@
     "multi_many",
     "meter"
    ],
-   "imageIdea": "a handheld multimeter with probes touching wires"
+   "imageIdea": "a handheld multimeter with probes touching wires",
+   "pronKo": "**멀**티미터"
   },
   {
    "spelling": "maintenance",
@@ -4164,7 +4252,8 @@
    "slots": [
     "plan|계획한다",
     "finish|끝낸다"
-   ]
+   ],
+   "pronKo": "**메**인터넌스"
   },
   {
    "spelling": "manual",
@@ -4187,7 +4276,8 @@
    "slots": [
     "read|읽는다",
     "update|업데이트한다"
-   ]
+   ],
+   "pronKo": "**매**뉴얼"
   },
   {
    "spelling": "manufacture",
@@ -4212,7 +4302,8 @@
    "slots": [
     "car parts|자동차 부품을",
     "sensors|센서를"
-   ]
+   ],
+   "pronKo": "매뉴**팩**처"
   },
   {
    "spelling": "install",
@@ -4236,7 +4327,8 @@
    "slots": [
     "the sensor|센서를",
     "the app|앱을"
-   ]
+   ],
+   "pronKo": "인**스톨**"
   },
   {
    "spelling": "detect",
@@ -4259,7 +4351,8 @@
    "slots": [
     "metal parts|금속 부품을",
     "a leak|누설을"
-   ]
+   ],
+   "pronKo": "디**텍**트"
   },
   {
    "spelling": "protect",
@@ -4282,7 +4375,8 @@
    "slots": [
     "your hands|손을",
     "the data|데이터를"
-   ]
+   ],
+   "pronKo": "프러**텍**트"
   },
   {
    "spelling": "sensor",
@@ -4302,7 +4396,8 @@
     "sens",
     "or"
    ],
-   "imageIdea": "a small device with an ear and a nose feeling its surroundings"
+   "imageIdea": "a small device with an ear and a nose feeling its surroundings",
+   "pronKo": "**센**서"
   },
   {
    "spelling": "insulate",
@@ -4325,7 +4420,8 @@
    "slots": [
     "the wire|전선을",
     "the pipe|배관을"
-   ]
+   ],
+   "pronKo": "**인**설레이트"
   },
   {
    "spelling": "resistor",
@@ -4346,7 +4442,8 @@
     "sist",
     "or"
    ],
-   "imageIdea": "a small resistor standing firm and pushing back a crowd of electrons"
+   "imageIdea": "a small resistor standing firm and pushing back a crowd of electrons",
+   "pronKo": "리**지**스터"
   },
   {
    "spelling": "process",
@@ -4370,7 +4467,8 @@
    "slots": [
     "start|시작한다",
     "stop|멈춘다"
-   ]
+   ],
+   "pronKo": "**프라**세스"
   },
   {
    "spelling": "procedure",
@@ -4395,7 +4493,8 @@
    "slots": [
     "follow|따른다",
     "explain|설명한다"
-   ]
+   ],
+   "pronKo": "프러**시**저"
   },
   {
    "spelling": "exceed",
@@ -4419,7 +4518,8 @@
    "slots": [
     "the limit|한계를",
     "the target|목표를"
-   ]
+   ],
+   "pronKo": "익**시**드"
   },
   {
    "spelling": "misalign",
@@ -4442,7 +4542,8 @@
    "slots": [
     "the belt|벨트를",
     "the shaft|축을"
-   ]
+   ],
+   "pronKo": "미스얼**라**인"
   },
   {
    "spelling": "misread",
@@ -4466,7 +4567,8 @@
    "slots": [
     "the gauge|게이지를",
     "the number|숫자를"
-   ]
+   ],
+   "pronKo": "미스**리**드"
   },
   {
    "spelling": "nonstop",
@@ -4489,7 +4591,8 @@
    "slots": [
     "The line|라인이",
     "The work|작업이"
-   ]
+   ],
+   "pronKo": "넌**스탑**"
   },
   {
    "spelling": "nonstandard",
@@ -4512,7 +4615,8 @@
    "slots": [
     "This bolt|이 볼트가",
     "The size|크기가"
-   ]
+   ],
+   "pronKo": "넌**스탠**더드"
   },
   {
    "spelling": "uniform",
@@ -4535,7 +4639,8 @@
    "slots": [
     "The coating|코팅이",
     "The color|색이"
-   ]
+   ],
+   "pronKo": "**유**니폼"
   },
   {
    "spelling": "unify",
@@ -4558,7 +4663,8 @@
    "slots": [
     "the two programs|두 프로그램을",
     "the formats|형식을"
-   ]
+   ],
+   "pronKo": "**유**니파이"
   },
   {
    "spelling": "bidirectional",
@@ -4583,7 +4689,8 @@
    "slots": [
     "The valve|밸브가",
     "The link|연결이"
-   ]
+   ],
+   "pronKo": "바이디**렉**셔널"
   },
   {
    "spelling": "tripod",
@@ -4602,7 +4709,8 @@
     "tri_three",
     "pod"
    ],
-   "imageIdea": "a camera standing on three legs drawn like feet"
+   "imageIdea": "a camera standing on three legs drawn like feet",
+   "pronKo": "**트라**이팟"
   },
   {
    "spelling": "semiconductor",
@@ -4624,7 +4732,8 @@
     "duct",
     "or"
    ],
-   "imageIdea": "a chip half lit and half dark with a small current"
+   "imageIdea": "a chip half lit and half dark with a small current",
+   "pronKo": "세미컨**덕**터"
   },
   {
    "spelling": "microscope",
@@ -4643,7 +4752,8 @@
     "micro_small",
     "scope"
    ],
-   "imageIdea": "a microscope looking at a tiny crack"
+   "imageIdea": "a microscope looking at a tiny crack",
+   "pronKo": "**마**이크러스코프"
   },
   {
    "spelling": "telescope",
@@ -4660,7 +4770,8 @@
     "tele_far",
     "scope"
    ],
-   "imageIdea": "a telescope pointing at a faraway star"
+   "imageIdea": "a telescope pointing at a faraway star",
+   "pronKo": "**텔**레스코프"
   },
   {
    "spelling": "hydraulic",
@@ -4685,7 +4796,8 @@
    "slots": [
     "The press|프레스가",
     "The lift|리프트가"
-   ]
+   ],
+   "pronKo": "하이**드롤**릭"
   },
   {
    "spelling": "monitor",
@@ -4709,7 +4821,8 @@
    "slots": [
     "the temperature|온도를",
     "the line|라인을"
-   ]
+   ],
+   "pronKo": "**마**니터"
   },
   {
    "spelling": "underflow",
@@ -4728,7 +4841,8 @@
     "under_below",
     "flow"
    ],
-   "imageIdea": "a counter number dropping below the bottom of a box"
+   "imageIdea": "a counter number dropping below the bottom of a box",
+   "pronKo": "**언**더플로우"
   },
   {
    "spelling": "output",
@@ -4752,7 +4866,8 @@
    "slots": [
     "measure|잰다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**아웃**풋"
   },
   {
    "spelling": "input",
@@ -4772,7 +4887,8 @@
     "in_into",
     "put"
    ],
-   "imageIdea": "a box with an arrow going into it"
+   "imageIdea": "a box with an arrow going into it",
+   "pronKo": "**인**풋"
   },
   {
    "spelling": "outdated",
@@ -4797,7 +4913,8 @@
    "slots": [
     "The manual|설명서가",
     "The software|소프트웨어가"
-   ]
+   ],
+   "pronKo": "아웃**데**이티드"
   },
   {
    "spelling": "update",
@@ -4820,7 +4937,8 @@
    "slots": [
     "the firmware|펌웨어를",
     "the app|앱을"
-   ]
+   ],
+   "pronKo": "업**데**이트"
   },
   {
    "spelling": "upgrade",
@@ -4844,7 +4962,8 @@
    "slots": [
     "the old PLC|오래된 PLC를",
     "the server|서버를"
-   ]
+   ],
+   "pronKo": "업**그레**이드"
   },
   {
    "spelling": "download",
@@ -4867,7 +4986,8 @@
    "slots": [
     "the driver|드라이버를",
     "the manual|설명서를"
-   ]
+   ],
+   "pronKo": "**다운**로드"
   },
   {
    "spelling": "upload",
@@ -4891,7 +5011,8 @@
    "slots": [
     "the report|보고서를",
     "the photos|사진을"
-   ]
+   ],
+   "pronKo": "**업**로드"
   },
   {
    "spelling": "shutdown",
@@ -4915,7 +5036,8 @@
    "slots": [
     "plan|계획한다",
     "start|시작한다"
-   ]
+   ],
+   "pronKo": "**셧**다운"
   },
   {
    "spelling": "synchronize",
@@ -4940,7 +5062,8 @@
    "slots": [
     "the two motors|두 모터를",
     "the clocks|시계를"
-   ]
+   ],
+   "pronKo": "**싱**크러나이즈"
   },
   {
    "spelling": "antivirus",
@@ -4963,7 +5086,8 @@
    "slots": [
     "run|실행한다",
     "update|업데이트한다"
-   ]
+   ],
+   "pronKo": "**앤**티바이러스"
   },
   {
    "spelling": "antifreeze",
@@ -4982,7 +5106,8 @@
     "anti_against",
     "freeze"
    ],
-   "imageIdea": "a bottle of liquid melting an ice cube"
+   "imageIdea": "a bottle of liquid melting an ice cube",
+   "pronKo": "**앤**티프리즈"
   },
   {
    "spelling": "counterclockwise",
@@ -5005,7 +5130,8 @@
    "slots": [
     "turn the knob|손잡이를 돌린다",
     "rotate the valve|밸브를 돌린다"
-   ]
+   ],
+   "pronKo": "카운터**클락**와이즈"
   },
   {
    "spelling": "circuit",
@@ -5025,7 +5151,8 @@
     "circu_around",
     "it_go"
    ],
-   "imageIdea": "electricity running around a loop like a race track"
+   "imageIdea": "electricity running around a loop like a race track",
+   "pronKo": "**서**킷"
   },
   {
    "spelling": "postpone",
@@ -5048,7 +5175,8 @@
    "slots": [
     "the inspection|점검을",
     "the meeting|회의를"
-   ]
+   ],
+   "pronKo": "포스트**폰**"
   },
   {
    "spelling": "component",
@@ -5069,7 +5197,8 @@
     "pon",
     "ent"
    ],
-   "imageIdea": "puzzle pieces put together forming a machine"
+   "imageIdea": "puzzle pieces put together forming a machine",
+   "pronKo": "컴**포**넌트"
   },
   {
    "spelling": "position",
@@ -5092,7 +5221,8 @@
    "slots": [
     "check|확인한다",
     "save|저장한다"
-   ]
+   ],
+   "pronKo": "퍼**지**션"
   },
   {
    "spelling": "deposit",
@@ -5111,7 +5241,8 @@
     "de_down",
     "posit"
    ],
-   "imageIdea": "sludge settled at the bottom of a pipe"
+   "imageIdea": "sludge settled at the bottom of a pipe",
+   "pronKo": "디**파**짓"
   },
   {
    "spelling": "diagnose",
@@ -5134,7 +5265,8 @@
    "slots": [
     "the problem|문제를",
     "the motor|모터를"
-   ]
+   ],
+   "pronKo": "다이어그**노**스"
   },
   {
    "spelling": "diameter",
@@ -5153,7 +5285,8 @@
     "dia_through",
     "meter"
    ],
-   "imageIdea": "a ruler laid across the center of a pipe end"
+   "imageIdea": "a ruler laid across the center of a pipe end",
+   "pronKo": "다이**애**미터"
   },
   {
    "spelling": "perimeter",
@@ -5172,7 +5305,8 @@
     "peri_around",
     "meter"
    ],
-   "imageIdea": "a dotted line around the edge of a fenced area"
+   "imageIdea": "a dotted line around the edge of a fenced area",
+   "pronKo": "퍼**리**미터"
   },
   {
    "spelling": "irregular",
@@ -5195,7 +5329,8 @@
    "slots": [
     "The sound|소리가",
     "The signal|신호가"
-   ]
+   ],
+   "pronKo": "이**레**귤러"
   },
   {
    "spelling": "illegal",
@@ -5218,7 +5353,8 @@
    "slots": [
     "The operation|작업이",
     "The value|값이"
-   ]
+   ],
+   "pronKo": "일**리**걸"
   },
   {
    "spelling": "impossible",
@@ -5241,7 +5377,8 @@
    "slots": [
     "The repair|수리가",
     "The plan|계획이"
-   ]
+   ],
+   "pronKo": "임**파**서블"
   },
   {
    "spelling": "inactive",
@@ -5265,7 +5402,8 @@
    "slots": [
     "The sensor|센서가",
     "The account|계정이"
-   ]
+   ],
+   "pronKo": "인**액**티브"
   },
   {
    "spelling": "incorrect",
@@ -5289,7 +5427,8 @@
    "slots": [
     "The value|값이",
     "The setting|설정이"
-   ]
+   ],
+   "pronKo": "인커**렉**트"
   },
   {
    "spelling": "dependency",
@@ -5313,7 +5452,8 @@
    "slots": [
     "install|설치한다",
     "update|업데이트한다"
-   ]
+   ],
+   "pronKo": "디**펜**던시"
   },
   {
    "spelling": "suspend",
@@ -5337,7 +5477,8 @@
    "slots": [
     "the job|작업을",
     "the account|계정을"
-   ]
+   ],
+   "pronKo": "서스**펜**드"
   },
   {
    "spelling": "adapter",
@@ -5358,7 +5499,8 @@
     "apt",
     "er"
    ],
-   "imageIdea": "a plug adapter fitting a strange socket"
+   "imageIdea": "a plug adapter fitting a strange socket",
+   "pronKo": "어**댑**터"
   },
   {
    "spelling": "access",
@@ -5381,7 +5523,8 @@
    "slots": [
     "the server|서버에",
     "the menu|메뉴에"
-   ]
+   ],
+   "pronKo": "**액**세스"
   },
   {
    "spelling": "accelerate",
@@ -5405,7 +5548,8 @@
    "slots": [
     "S:The motor|모터가",
     "S:The conveyor|컨베이어가"
-   ]
+   ],
+   "pronKo": "액**셀**러레이트"
   },
   {
    "spelling": "decelerate",
@@ -5429,7 +5573,8 @@
    "slots": [
     "S:The motor|모터가",
     "S:The conveyor|컨베이어가"
-   ]
+   ],
+   "pronKo": "디**셀**러레이트"
   },
   {
    "spelling": "assist",
@@ -5452,7 +5597,8 @@
    "slots": [
     "the worker|작업자를",
     "the team|팀을"
-   ]
+   ],
+   "pronKo": "어**시**스트"
   },
   {
    "spelling": "apply",
@@ -5476,7 +5622,8 @@
    "slots": [
     "the settings|설정을",
     "grease|그리스를"
-   ]
+   ],
+   "pronKo": "어**플라**이"
   },
   {
    "spelling": "duplicate",
@@ -5500,7 +5647,8 @@
    "slots": [
     "the file|파일을",
     "the program|프로그램을"
-   ]
+   ],
+   "pronKo": "**듀**플리케이트"
   },
   {
    "spelling": "complex",
@@ -5524,7 +5672,8 @@
    "slots": [
     "The wiring|배선이",
     "The code|코드가"
-   ]
+   ],
+   "pronKo": "**캄**플렉스"
   },
   {
    "spelling": "alignment",
@@ -5543,7 +5692,8 @@
     "align",
     "ment"
    ],
-   "imageIdea": "two shafts lined up perfectly with a laser line"
+   "imageIdea": "two shafts lined up perfectly with a laser line",
+   "pronKo": "얼**라**인먼트"
   },
   {
    "spelling": "adjustment",
@@ -5566,7 +5716,8 @@
    "slots": [
     "make|한다",
     "need|필요로 한다"
-   ]
+   ],
+   "pronKo": "어**저**스트먼트"
   },
   {
    "spelling": "equipment",
@@ -5585,7 +5736,8 @@
     "equip",
     "ment"
    ],
-   "imageIdea": "a toolbox full of tools and a machine"
+   "imageIdea": "a toolbox full of tools and a machine",
+   "pronKo": "이**큅**먼트"
   },
   {
    "spelling": "measurement",
@@ -5609,7 +5761,8 @@
    "slots": [
     "record|기록한다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**메**저먼트"
   },
   {
    "spelling": "effective",
@@ -5633,7 +5786,8 @@
    "slots": [
     "The method|방법이",
     "The filter|필터가"
-   ]
+   ],
+   "pronKo": "이**펙**티브"
   },
   {
    "spelling": "defect",
@@ -5658,7 +5812,8 @@
    "slots": [
     "find|발견한다",
     "report|보고한다"
-   ]
+   ],
+   "pronKo": "**디**펙트"
   },
   {
    "spelling": "efficient",
@@ -5683,7 +5838,8 @@
    "slots": [
     "The new motor|새 모터가",
     "The process|공정이"
-   ]
+   ],
+   "pronKo": "이**피**션트"
   },
   {
    "spelling": "sufficient",
@@ -5707,7 +5863,8 @@
    "slots": [
     "The oil level|기름 양이",
     "The time|시간이"
-   ]
+   ],
+   "pronKo": "서**피**션트"
   },
   {
    "spelling": "factor",
@@ -5730,7 +5887,8 @@
    "slots": [
     "find|찾는다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**팩**터"
   },
   {
    "spelling": "interactive",
@@ -5754,7 +5912,8 @@
    "slots": [
     "The screen|화면이",
     "The manual|설명서가"
-   ]
+   ],
+   "pronKo": "인터**액**티브"
   },
   {
    "spelling": "react",
@@ -5777,7 +5936,8 @@
    "slots": [
     "S:The sensor|센서가",
     "S:The system|시스템이"
-   ]
+   ],
+   "pronKo": "리**액**트"
   },
   {
    "spelling": "transaction",
@@ -5801,7 +5961,8 @@
    "slots": [
     "start|시작한다",
     "cancel|취소한다"
-   ]
+   ],
+   "pronKo": "트랜**잭**션"
   },
   {
    "spelling": "actuator",
@@ -5821,7 +5982,8 @@
     "ate",
     "or"
    ],
-   "imageIdea": "a cylinder pushing a valve handle"
+   "imageIdea": "a cylinder pushing a valve handle",
+   "pronKo": "**액**추에이터"
   },
   {
    "spelling": "active",
@@ -5845,7 +6007,8 @@
    "slots": [
     "The alarm|알람이",
     "The sensor|센서가"
-   ]
+   ],
+   "pronKo": "**액**티브"
   },
   {
    "spelling": "removable",
@@ -5868,7 +6031,8 @@
    "slots": [
     "The filter|필터가",
     "The cover|덮개가"
-   ]
+   ],
+   "pronKo": "리**무**버블"
   },
   {
    "spelling": "durable",
@@ -5891,7 +6055,8 @@
    "slots": [
     "The belt|벨트가",
     "The case|케이스가"
-   ]
+   ],
+   "pronKo": "**듀**러블"
   },
   {
    "spelling": "duration",
@@ -5915,7 +6080,8 @@
    "slots": [
     "record|기록한다",
     "measure|잰다"
-   ]
+   ],
+   "pronKo": "듀**레**이션"
   },
   {
    "spelling": "inspection",
@@ -5940,7 +6106,8 @@
    "slots": [
     "start|시작한다",
     "finish|끝낸다"
-   ]
+   ],
+   "pronKo": "인**스펙**션"
   },
   {
    "spelling": "expect",
@@ -5963,7 +6130,8 @@
    "slots": [
     "delays|지연을",
     "a good result|좋은 결과를"
-   ]
+   ],
+   "pronKo": "익스**펙**트"
   },
   {
    "spelling": "regulator",
@@ -5984,7 +6152,8 @@
     "ate",
     "or"
    ],
-   "imageIdea": "a pressure regulator with a dial and a ruler"
+   "imageIdea": "a pressure regulator with a dial and a ruler",
+   "pronKo": "**레**귤레이터"
   },
   {
    "spelling": "lubricate",
@@ -6007,7 +6176,8 @@
    "slots": [
     "the bearings|베어링에 기름을",
     "the chain|체인에 기름을"
-   ]
+   ],
+   "pronKo": "**루**브리케이트"
   },
   {
    "spelling": "ventilate",
@@ -6030,7 +6200,8 @@
    "slots": [
     "the room|방을",
     "the tunnel|터널을"
-   ]
+   ],
+   "pronKo": "**벤**틸레이트"
   },
   {
    "spelling": "evacuate",
@@ -6054,7 +6225,8 @@
    "slots": [
     "the building|건물에서",
     "the area|구역에서"
-   ]
+   ],
+   "pronKo": "이**배**큐에이트"
   },
   {
    "spelling": "alternate",
@@ -6077,7 +6249,8 @@
    "imageIdea": "two pumps taking turns with a swapping arrow",
    "slots": [
     "S:+The two pumps|두 펌프가"
-   ]
+   ],
+   "pronKo": "**올**터네이트"
   },
   {
    "spelling": "current",
@@ -6101,7 +6274,8 @@
    "slots": [
     "measure|잰다",
     "limit|제한한다"
-   ]
+   ],
+   "pronKo": "**커**런트"
   },
   {
    "spelling": "occur",
@@ -6125,7 +6299,8 @@
    "slots": [
     "S:The error|오류가",
     "S:A leak|누설이"
-   ]
+   ],
+   "pronKo": "어**커**"
   },
   {
    "spelling": "concurrent",
@@ -6149,7 +6324,8 @@
    "slots": [
     "The access|접근이",
     "The task|작업이"
-   ]
+   ],
+   "pronKo": "컨**커**런트"
   },
   {
    "spelling": "rotate",
@@ -6173,7 +6349,8 @@
    "slots": [
     "S:The shaft|축이",
     "S:The wheel|바퀴가"
-   ]
+   ],
+   "pronKo": "**로**테이트"
   },
   {
    "spelling": "motor",
@@ -6193,7 +6370,8 @@
     "mot",
     "or"
    ],
-   "imageIdea": "an electric motor with a spinning shaft"
+   "imageIdea": "an electric motor with a spinning shaft",
+   "pronKo": "**모**터"
   },
   {
    "spelling": "remote",
@@ -6217,7 +6395,8 @@
    "slots": [
     "The site|현장이",
     "The server|서버가"
-   ]
+   ],
+   "pronKo": "리**모**트"
   },
   {
    "spelling": "mobile",
@@ -6241,7 +6420,8 @@
    "slots": [
     "The robot|로봇이",
     "The stand|거치대가"
-   ]
+   ],
+   "pronKo": "**모**바일"
   },
   {
    "spelling": "structure",
@@ -6261,7 +6441,8 @@
     "struct",
     "ure"
    ],
-   "imageIdea": "building blocks stacked into a frame"
+   "imageIdea": "building blocks stacked into a frame",
+   "pronKo": "**스트럭**처"
   },
   {
    "spelling": "construct",
@@ -6285,7 +6466,8 @@
    "slots": [
     "a new line|새 라인을",
     "the frame|틀을"
-   ]
+   ],
+   "pronKo": "컨**스트럭**트"
   },
   {
    "spelling": "instruction",
@@ -6310,7 +6492,8 @@
    "slots": [
     "follow|따른다",
     "read|읽는다"
-   ]
+   ],
+   "pronKo": "인**스트럭**션"
   },
   {
    "spelling": "infrastructure",
@@ -6330,7 +6513,8 @@
     "struct",
     "ure"
    ],
-   "imageIdea": "pipes and cables under a city drawn as a cross section"
+   "imageIdea": "pipes and cables under a city drawn as a cross section",
+   "pronKo": "**인**프러스트럭처"
   },
   {
    "spelling": "describe",
@@ -6353,7 +6537,8 @@
    "slots": [
     "the problem|문제를",
     "the noise|소음을"
-   ]
+   ],
+   "pronKo": "디스**크라**이브"
   },
   {
    "spelling": "subscribe",
@@ -6376,7 +6561,8 @@
    "slots": [
     "to the alerts|알림을",
     "to the channel|채널을"
-   ]
+   ],
+   "pronKo": "섭스**크라**이브"
   },
   {
    "spelling": "compute",
@@ -6400,7 +6586,8 @@
    "slots": [
     "the average|평균을",
     "the total|합계를"
-   ]
+   ],
+   "pronKo": "컴**퓨**트"
   },
   {
    "spelling": "calculate",
@@ -6424,7 +6611,8 @@
    "slots": [
     "the downtime|정지 시간을",
     "the cost|비용을"
-   ]
+   ],
+   "pronKo": "**캘**큘레이트"
   },
   {
    "spelling": "digital",
@@ -6448,7 +6636,8 @@
    "slots": [
     "The display|표시창이",
     "The gauge|게이지가"
-   ]
+   ],
+   "pronKo": "**디**지털"
   },
   {
    "spelling": "binary",
@@ -6471,7 +6660,8 @@
    "slots": [
     "The file|파일이",
     "The output|출력이"
-   ]
+   ],
+   "pronKo": "**바**이너리"
   },
   {
    "spelling": "decimal",
@@ -6495,7 +6685,8 @@
    "slots": [
     "The number|숫자가",
     "The value|값이"
-   ]
+   ],
+   "pronKo": "**데**시멀"
   },
   {
    "spelling": "tolerance",
@@ -6518,7 +6709,8 @@
    "slots": [
     "check|확인한다",
     "meet|맞춘다"
-   ]
+   ],
+   "pronKo": "**탈**러런스"
   },
   {
    "spelling": "vibrate",
@@ -6541,7 +6733,8 @@
    "slots": [
     "S:The fan|팬이",
     "S:The phone|휴대폰이"
-   ]
+   ],
+   "pronKo": "**바**이브레이트"
   },
   {
    "spelling": "fracture",
@@ -6560,7 +6753,8 @@
     "fract",
     "ure"
    ],
-   "imageIdea": "a steel shaft with a jagged break"
+   "imageIdea": "a steel shaft with a jagged break",
+   "pronKo": "**프랙**처"
   },
   {
    "spelling": "fragile",
@@ -6583,7 +6777,8 @@
    "slots": [
     "The sensor|센서가",
     "The glass|유리가"
-   ]
+   ],
+   "pronKo": "**프래**절"
   },
   {
    "spelling": "corrode",
@@ -6606,7 +6801,8 @@
    "slots": [
     "the pipes|배관을",
     "the metal|금속을"
-   ]
+   ],
+   "pronKo": "커**로**드"
   },
   {
    "spelling": "operator",
@@ -6628,7 +6824,8 @@
     "ate",
     "or"
    ],
-   "imageIdea": "a worker at a control panel pressing a button"
+   "imageIdea": "a worker at a control panel pressing a button",
+   "pronKo": "**아**퍼레이터"
   },
   {
    "spelling": "cooperate",
@@ -6652,7 +6849,8 @@
    "slots": [
     "with the team|팀과",
     "with the client|고객과"
-   ]
+   ],
+   "pronKo": "코**아**퍼레이트"
   },
   {
    "spelling": "terminate",
@@ -6675,7 +6873,8 @@
    "slots": [
     "the process|프로세스를",
     "the contract|계약을"
-   ]
+   ],
+   "pronKo": "**터**미네이트"
   },
   {
    "spelling": "terminal",
@@ -6695,7 +6894,8 @@
     "termin",
     "al"
    ],
-   "imageIdea": "a wire end screwed into a terminal block"
+   "imageIdea": "a wire end screwed into a terminal block",
+   "pronKo": "**터**미널"
   },
   {
    "spelling": "overtime",
@@ -6718,7 +6918,8 @@
    "slots": [
     "work|한다",
     "avoid|피한다"
-   ]
+   ],
+   "pronKo": "**오**버타임"
   },
   {
    "spelling": "overhaul",
@@ -6741,7 +6942,8 @@
    "slots": [
     "the compressor|압축기를",
     "the engine|엔진을"
-   ]
+   ],
+   "pronKo": "오버**홀**"
   },
   {
    "spelling": "overwrite",
@@ -6764,7 +6966,8 @@
    "slots": [
     "the file|파일을",
     "the backup|백업을"
-   ]
+   ],
+   "pronKo": "오버**라**이트"
   },
   {
    "spelling": "override",
@@ -6788,7 +6991,8 @@
    "slots": [
     "the setting|설정을",
     "the timer|타이머를"
-   ]
+   ],
+   "pronKo": "오버**라**이드"
   },
   {
    "spelling": "overlap",
@@ -6811,7 +7015,8 @@
    "imageIdea": "two cards partly overlapping",
    "slots": [
     "S:+The two schedules|두 일정이"
-   ]
+   ],
+   "pronKo": "오버**랩**"
   },
   {
    "spelling": "outlet",
@@ -6830,7 +7035,8 @@
     "out_outside",
     "let"
    ],
-   "imageIdea": "electricity coming out of a wall socket"
+   "imageIdea": "electricity coming out of a wall socket",
+   "pronKo": "**아웃**렛"
   },
   {
    "spelling": "outsource",
@@ -6853,7 +7059,8 @@
    "slots": [
     "the painting|도장 작업을",
     "the design|설계를"
-   ]
+   ],
+   "pronKo": "아웃**소**스"
   },
   {
    "spelling": "underestimate",
@@ -6877,7 +7084,8 @@
    "slots": [
     "small leaks|작은 누설을",
     "the risk|위험을"
-   ]
+   ],
+   "pronKo": "언더**에**스티메이트"
   },
   {
    "spelling": "timer",
@@ -6900,7 +7108,8 @@
    "slots": [
     "set|맞춘다",
     "reset|리셋한다"
-   ]
+   ],
+   "pronKo": "**타**이머"
   },
   {
    "spelling": "controller",
@@ -6919,7 +7128,8 @@
     "control",
     "er"
    ],
-   "imageIdea": "a control box with wires to motors"
+   "imageIdea": "a control box with wires to motors",
+   "pronKo": "컨**트롤**러"
   },
   {
    "spelling": "heater",
@@ -6938,7 +7148,8 @@
     "heat",
     "er"
    ],
-   "imageIdea": "a glowing heater warming a pipe"
+   "imageIdea": "a glowing heater warming a pipe",
+   "pronKo": "**히**터"
   },
   {
    "spelling": "minimize",
@@ -6962,7 +7173,8 @@
    "slots": [
     "downtime|정지 시간을",
     "the window|창을"
-   ]
+   ],
+   "pronKo": "**미**니마이즈"
   },
   {
    "spelling": "maximize",
@@ -6985,7 +7197,8 @@
    "slots": [
     "the window|창을",
     "the output|생산량을"
-   ]
+   ],
+   "pronKo": "**맥**시마이즈"
   },
   {
    "spelling": "optimize",
@@ -7009,7 +7222,8 @@
    "slots": [
     "the robot path|로봇 경로를",
     "the code|코드를"
-   ]
+   ],
+   "pronKo": "**압**티마이즈"
   },
   {
    "spelling": "normalize",
@@ -7032,7 +7246,8 @@
    "slots": [
     "the data|데이터를",
     "the values|값을"
-   ]
+   ],
+   "pronKo": "**노**멀라이즈"
   },
   {
    "spelling": "initialize",
@@ -7056,7 +7271,8 @@
    "slots": [
     "the variables|변수를",
     "the counter|계수기를"
-   ]
+   ],
+   "pronKo": "이**니**셜라이즈"
   },
   {
    "spelling": "extension",
@@ -7081,7 +7297,8 @@
    "slots": [
     "use|쓴다",
     "need|필요로 한다"
-   ]
+   ],
+   "pronKo": "익스**텐**션"
   },
   {
    "spelling": "tension",
@@ -7104,7 +7321,8 @@
    "slots": [
     "adjust|조절한다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**텐**션"
   },
   {
    "spelling": "extend",
@@ -7128,7 +7346,8 @@
    "slots": [
     "the deadline|마감을",
     "the cable|케이블을"
-   ]
+   ],
+   "pronKo": "익스**텐**드"
   },
   {
    "spelling": "conveyor",
@@ -7149,7 +7368,8 @@
     "vey",
     "or"
    ],
-   "imageIdea": "a conveyor belt carrying boxes along a road"
+   "imageIdea": "a conveyor belt carrying boxes along a road",
+   "pronKo": "컨**베**이어"
   },
   {
    "spelling": "deviate",
@@ -7174,7 +7394,8 @@
    "slots": [
     "S:The value|값이",
     "S:The robot|로봇이"
-   ]
+   ],
+   "pronKo": "**디**비에이트"
   },
   {
    "spelling": "previous",
@@ -7198,7 +7419,8 @@
    "slots": [
     "The version|버전이",
     "The result|결과가"
-   ]
+   ],
+   "pronKo": "**프리**비어스"
   },
   {
    "spelling": "redundant",
@@ -7223,7 +7445,8 @@
    "slots": [
     "The power supply|전원이",
     "The code|코드가"
-   ]
+   ],
+   "pronKo": "리**던**던트"
   },
   {
    "spelling": "sequence",
@@ -7247,7 +7470,8 @@
    "slots": [
     "check|확인한다",
     "change|바꾼다"
-   ]
+   ],
+   "pronKo": "**시**퀀스"
   },
   {
    "spelling": "execute",
@@ -7270,7 +7494,8 @@
    "slots": [
     "the program|프로그램을",
     "the command|명령을"
-   ]
+   ],
+   "pronKo": "**엑**서큐트"
   },
   {
    "spelling": "persistent",
@@ -7295,7 +7520,8 @@
    "slots": [
     "The error|오류가",
     "The noise|소음이"
-   ]
+   ],
+   "pronKo": "퍼**시**스턴트"
   },
   {
    "spelling": "consistent",
@@ -7320,7 +7546,8 @@
    "slots": [
     "The format|형식이",
     "The quality|품질이"
-   ]
+   ],
+   "pronKo": "컨**시**스턴트"
   },
   {
    "spelling": "capacitor",
@@ -7340,7 +7567,8 @@
     "capac",
     "or"
    ],
-   "imageIdea": "a small cylinder storing sparks inside like a jar"
+   "imageIdea": "a small cylinder storing sparks inside like a jar",
+   "pronKo": "커**패**시터"
   },
   {
    "spelling": "capacity",
@@ -7359,7 +7587,8 @@
     "capac",
     "ity"
    ],
-   "imageIdea": "a tank with a level scale up to full"
+   "imageIdea": "a tank with a level scale up to full",
+   "pronKo": "커**패**시티"
   },
   {
    "spelling": "verify",
@@ -7383,7 +7612,8 @@
    "slots": [
     "the backup|백업을",
     "the result|결과를"
-   ]
+   ],
+   "pronKo": "**베**리파이"
   },
   {
    "spelling": "validate",
@@ -7406,7 +7636,8 @@
    "slots": [
     "the input|입력을",
     "the data|데이터를"
-   ]
+   ],
+   "pronKo": "**밸**리데이트"
   },
   {
    "spelling": "invalid",
@@ -7429,7 +7660,8 @@
    "slots": [
     "The key|키가",
     "The input|입력이"
-   ]
+   ],
+   "pronKo": "인**밸**리드"
   },
   {
    "spelling": "simplify",
@@ -7453,7 +7685,8 @@
    "slots": [
     "the wiring|배선을",
     "the code|코드를"
-   ]
+   ],
+   "pronKo": "**심**플리파이"
   },
   {
    "spelling": "specify",
@@ -7477,7 +7710,8 @@
    "slots": [
     "the part number|부품 번호를",
     "the size|크기를"
-   ]
+   ],
+   "pronKo": "**스페**시파이"
   },
   {
    "spelling": "modify",
@@ -7500,7 +7734,8 @@
    "slots": [
     "the program|프로그램을",
     "the setting|설정을"
-   ]
+   ],
+   "pronKo": "**마**디파이"
   },
   {
    "spelling": "module",
@@ -7520,7 +7755,8 @@
     "mod",
     "ule"
    ],
-   "imageIdea": "small blocks clicking into a rack"
+   "imageIdea": "small blocks clicking into a rack",
+   "pronKo": "**마**쥴"
   },
   {
    "spelling": "notify",
@@ -7544,7 +7780,8 @@
    "slots": [
     "the manager|관리자에게",
     "the next shift|다음 근무조에게"
-   ]
+   ],
+   "pronKo": "**노**티파이"
   },
   {
    "spelling": "classify",
@@ -7568,7 +7805,8 @@
    "slots": [
     "the defects|결함을",
     "the parts|부품을"
-   ]
+   ],
+   "pronKo": "**클래**시파이"
   },
   {
    "spelling": "identify",
@@ -7592,7 +7830,8 @@
    "slots": [
     "the cause|원인을",
     "the problem|문제를"
-   ]
+   ],
+   "pronKo": "아이**덴**티파이"
   },
   {
    "spelling": "reconnect",
@@ -7616,7 +7855,8 @@
    "slots": [
     "the cable|케이블을",
     "the network|네트워크를"
-   ]
+   ],
+   "pronKo": "리커**넥**트"
   },
   {
    "spelling": "reinstall",
@@ -7639,7 +7879,8 @@
    "slots": [
     "the driver|드라이버를",
     "the app|앱을"
-   ]
+   ],
+   "pronKo": "리인**스톨**"
   },
   {
    "spelling": "rename",
@@ -7662,7 +7903,8 @@
    "slots": [
     "the file|파일 이름을",
     "the folder|폴더 이름을"
-   ]
+   ],
+   "pronKo": "리**네**임"
   },
   {
    "spelling": "repair",
@@ -7685,7 +7927,8 @@
    "slots": [
     "the valve|밸브를",
     "the pump|펌프를"
-   ]
+   ],
+   "pronKo": "리**페**어"
   },
   {
    "spelling": "prepare",
@@ -7708,7 +7951,8 @@
    "slots": [
     "the tools|공구를",
     "the report|보고서를"
-   ]
+   ],
+   "pronKo": "프리**페**어"
   },
   {
    "spelling": "separate",
@@ -7732,7 +7976,8 @@
    "slots": [
     "the waste|폐기물을",
     "the parts|부품을"
-   ]
+   ],
+   "pronKo": "**세**퍼레이트"
   },
   {
    "spelling": "inform",
@@ -7755,7 +8000,8 @@
    "slots": [
     "the next shift|다음 근무조에게",
     "the manager|관리자에게"
-   ]
+   ],
+   "pronKo": "인**폼**"
   },
   {
    "spelling": "deform",
@@ -7778,7 +8024,8 @@
    "slots": [
     "S:The pipe|배관이",
     "S:The plate|판이"
-   ]
+   ],
+   "pronKo": "디**폼**"
   },
   {
    "spelling": "commit",
@@ -7801,7 +8048,8 @@
    "slots": [
     "the changes|변경 사항을",
     "the code|코드를"
-   ]
+   ],
+   "pronKo": "커**밋**"
   },
   {
    "spelling": "omit",
@@ -7825,7 +8073,8 @@
    "slots": [
     "any step|어떤 단계를",
     "the details|세부 사항을"
-   ]
+   ],
+   "pronKo": "오**밋**"
   },
   {
    "spelling": "dismiss",
@@ -7848,7 +8097,8 @@
    "slots": [
     "the alert|알림을",
     "the popup|팝업을"
-   ]
+   ],
+   "pronKo": "디스**미**스"
   },
   {
    "spelling": "permission",
@@ -7873,7 +8123,8 @@
    "slots": [
     "need|필요로 한다",
     "get|얻는다"
-   ]
+   ],
+   "pronKo": "퍼**미**션"
   },
   {
    "spelling": "transmission",
@@ -7894,7 +8145,8 @@
     "miss",
     "ion"
    ],
-   "imageIdea": "gears passing power from one shaft to another"
+   "imageIdea": "gears passing power from one shaft to another",
+   "pronKo": "트랜스**미**션"
   },
   {
    "spelling": "conduit",
@@ -7913,7 +8165,8 @@
     "con_together",
     "duit"
    ],
-   "imageIdea": "cables traveling inside a metal tube"
+   "imageIdea": "cables traveling inside a metal tube",
+   "pronKo": "**칸**두잇"
   },
   {
    "spelling": "provide",
@@ -7936,7 +8189,8 @@
    "slots": [
     "spare parts|예비 부품을",
     "support|지원을"
-   ]
+   ],
+   "pronKo": "프러**바**이드"
   },
   {
    "spelling": "suspect",
@@ -7959,7 +8213,8 @@
    "slots": [
     "a loose wire|느슨한 전선을",
     "a leak|누설을"
-   ]
+   ],
+   "pronKo": "서스**펙**트"
   },
   {
    "spelling": "detector",
@@ -7980,7 +8235,8 @@
     "tect",
     "or"
    ],
-   "imageIdea": "a smoke detector lifting a blanket to find smoke"
+   "imageIdea": "a smoke detector lifting a blanket to find smoke",
+   "pronKo": "디**텍**터"
   },
   {
    "spelling": "resistance",
@@ -8001,7 +8257,8 @@
     "sist",
     "ance"
    ],
-   "imageIdea": "a wall pushing back against a crowd of electrons"
+   "imageIdea": "a wall pushing back against a crowd of electrons",
+   "pronKo": "리**지**스턴스"
   },
   {
    "spelling": "pressure",
@@ -8024,7 +8281,8 @@
    "slots": [
     "check|확인한다",
     "lower|낮춘다"
-   ]
+   ],
+   "pronKo": "**프레**셔"
   },
   {
    "spelling": "compressor",
@@ -8044,7 +8302,8 @@
     "press",
     "or"
    ],
-   "imageIdea": "a machine squeezing air into a tank"
+   "imageIdea": "a machine squeezing air into a tank",
+   "pronKo": "컴**프레**서"
   },
   {
    "spelling": "maintain",
@@ -8067,7 +8326,8 @@
    "slots": [
     "the temperature|온도를",
     "the machines|기계를"
-   ]
+   ],
+   "pronKo": "메인**테**인"
   },
   {
    "spelling": "retain",
@@ -8091,7 +8351,8 @@
    "slots": [
     "the logs|기록을",
     "the heat|열을"
-   ]
+   ],
+   "pronKo": "리**테**인"
   },
   {
    "spelling": "obtain",
@@ -8114,7 +8375,8 @@
    "slots": [
     "approval|승인을",
     "the data|데이터를"
-   ]
+   ],
+   "pronKo": "업**테**인"
   },
   {
    "spelling": "sustain",
@@ -8137,7 +8399,8 @@
    "slots": [
     "this speed|이 속도를",
     "the quality|품질을"
-   ]
+   ],
+   "pronKo": "서스**테**인"
   },
   {
    "spelling": "attract",
@@ -8160,7 +8423,8 @@
    "slots": [
     "iron chips|쇳가루를",
     "dust|먼지를"
-   ]
+   ],
+   "pronKo": "어**트랙**트"
   },
   {
    "spelling": "subtract",
@@ -8184,7 +8448,8 @@
    "slots": [
     "the weight|무게를",
     "the cost|비용을"
-   ]
+   ],
+   "pronKo": "섭**트랙**트"
   },
   {
    "spelling": "abstract",
@@ -8207,7 +8472,8 @@
    "slots": [
     "The class|클래스가",
     "The idea|아이디어가"
-   ]
+   ],
+   "pronKo": "**앱**스트랙트"
   },
   {
    "spelling": "contract",
@@ -8230,7 +8496,8 @@
    "slots": [
     "sign|서명한다",
     "read|읽는다"
-   ]
+   ],
+   "pronKo": "**칸**트랙트"
   },
   {
    "spelling": "conclude",
@@ -8253,7 +8520,8 @@
    "slots": [
     "the meeting|회의를",
     "the report|보고서를"
-   ]
+   ],
+   "pronKo": "컨**클루**드"
   },
   {
    "spelling": "transparent",
@@ -8277,7 +8545,8 @@
    "slots": [
     "The cover|덮개가",
     "The pipe|관이"
-   ]
+   ],
+   "pronKo": "트랜스**패**런트"
   },
   {
    "spelling": "revert",
@@ -8300,7 +8569,8 @@
    "slots": [
     "the change|변경을",
     "to the old version|예전 버전으로"
-   ]
+   ],
+   "pronKo": "리**버**트"
   },
   {
    "spelling": "absorb",
@@ -8323,7 +8593,8 @@
    "slots": [
     "the oil|기름을",
     "the shock|충격을"
-   ]
+   ],
+   "pronKo": "업**조**브"
   },
   {
    "spelling": "autonomous",
@@ -8347,7 +8618,8 @@
    "slots": [
     "The robot|로봇이",
     "The vehicle|차량이"
-   ]
+   ],
+   "pronKo": "오**타**너머스"
   },
   {
    "spelling": "autocomplete",
@@ -8366,7 +8638,8 @@
     "auto_self",
     "complete"
    ],
-   "imageIdea": "a half typed word finishing itself"
+   "imageIdea": "a half typed word finishing itself",
+   "pronKo": "오토컴**플리**트"
   },
   {
    "spelling": "multitask",
@@ -8389,7 +8662,8 @@
    "slots": [
     "S:The OS|운영체제가",
     "S:My phone|내 휴대폰이"
-   ]
+   ],
+   "pronKo": "멀티**태**스크"
   },
   {
    "spelling": "multiply",
@@ -8412,7 +8686,8 @@
    "slots": [
     "the numbers|숫자를",
     "the length|길이를"
-   ]
+   ],
+   "pronKo": "**멀**티플라이"
   },
   {
    "spelling": "thermostat",
@@ -8431,7 +8706,8 @@
     "thermo_heat",
     "stat"
    ],
-   "imageIdea": "a dial keeping a thermometer needle standing still"
+   "imageIdea": "a dial keeping a thermometer needle standing still",
+   "pronKo": "**써**머스탯"
   },
   {
    "spelling": "static",
@@ -8455,7 +8731,8 @@
    "slots": [
     "prevent|막는다",
     "remove|없앤다"
-   ]
+   ],
+   "pronKo": "**스태**틱"
   },
   {
    "spelling": "dehydrate",
@@ -8479,7 +8756,8 @@
    "slots": [
     "the material|재료를",
     "the food|음식을"
-   ]
+   ],
+   "pronKo": "디**하**이드레이트"
   },
   {
    "spelling": "microcontroller",
@@ -8500,7 +8778,8 @@
     "control",
     "er"
    ],
-   "imageIdea": "a tiny chip with wires to a sensor"
+   "imageIdea": "a tiny chip with wires to a sensor",
+   "pronKo": "마이크로컨**트롤**러"
   },
   {
    "spelling": "microphone",
@@ -8517,7 +8796,8 @@
     "micro_small",
     "phone"
    ],
-   "imageIdea": "a microphone catching small sound waves"
+   "imageIdea": "a microphone catching small sound waves",
+   "pronKo": "**마**이크로폰"
   },
   {
    "spelling": "periodic",
@@ -8541,7 +8821,8 @@
    "slots": [
     "The check|점검이",
     "The backup|백업이"
-   ]
+   ],
+   "pronKo": "피리**아**딕"
   },
   {
    "spelling": "method",
@@ -8564,7 +8845,8 @@
    "slots": [
     "call|호출한다",
     "write|작성한다"
-   ]
+   ],
+   "pronKo": "**메**서드"
   },
   {
    "spelling": "system",
@@ -8588,7 +8870,8 @@
    "slots": [
     "restart|재시작한다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "**시**스템"
   },
   {
    "spelling": "symptom",
@@ -8611,7 +8894,8 @@
    "slots": [
     "find|발견한다",
     "describe|설명한다"
-   ]
+   ],
+   "pronKo": "**심**텀"
   },
   {
    "spelling": "symbol",
@@ -8634,7 +8918,8 @@
    "slots": [
     "check|확인한다",
     "draw|그린다"
-   ]
+   ],
+   "pronKo": "**심**벌"
   },
   {
    "spelling": "parameter",
@@ -8658,7 +8943,8 @@
    "slots": [
     "change|바꾼다",
     "check|확인한다"
-   ]
+   ],
+   "pronKo": "퍼**래**미터"
   },
   {
    "spelling": "parallel",
@@ -8682,7 +8968,8 @@
    "slots": [
     "+The lines|선들이",
     "The process|처리가"
-   ]
+   ],
+   "pronKo": "**패**럴렐"
   },
   {
    "spelling": "diagram",
@@ -8706,7 +8993,8 @@
    "slots": [
     "draw|그린다",
     "follow|따른다"
-   ]
+   ],
+   "pronKo": "**다**이어그램"
   },
   {
    "spelling": "program",
@@ -8729,7 +9017,8 @@
    "slots": [
     "run|실행한다",
     "write|작성한다"
-   ]
+   ],
+   "pronKo": "**프로**그램"
   },
   {
    "spelling": "hexagon",
@@ -8748,7 +9037,8 @@
     "hex_six",
     "gon"
    ],
-   "imageIdea": "a hexagon bolt head with six corners highlighted"
+   "imageIdea": "a hexagon bolt head with six corners highlighted",
+   "pronKo": "**헥**서간"
   },
   {
    "spelling": "kilometer",
@@ -8765,7 +9055,8 @@
     "kilo_thousand",
     "meter"
    ],
-   "imageIdea": "a long road with 1000 small steps"
+   "imageIdea": "a long road with 1000 small steps",
+   "pronKo": "킬**라**미터"
   },
   {
    "spelling": "millimeter",
@@ -8784,7 +9075,8 @@
     "milli_thousandth",
     "meter"
    ],
-   "imageIdea": "a ruler zoomed in on tiny marks"
+   "imageIdea": "a ruler zoomed in on tiny marks",
+   "pronKo": "**밀**리미터"
   },
   {
    "spelling": "predictive",
@@ -8809,7 +9101,8 @@
    "slots": [
     "The model|모델이",
     "The system|시스템이"
-   ]
+   ],
+   "pronKo": "프리**딕**티브"
   },
   {
    "spelling": "contradict",
@@ -8832,7 +9125,8 @@
    "slots": [
     "the report|보고서와",
     "the data|데이터와"
-   ]
+   ],
+   "pronKo": "칸트러**딕**트"
   },
   {
    "spelling": "microwave",
@@ -8849,7 +9143,8 @@
     "micro_small",
     "wave"
    ],
-   "imageIdea": "tiny waves bouncing inside a box"
+   "imageIdea": "tiny waves bouncing inside a box",
+   "pronKo": "**마**이크로웨이브"
   },
   {
    "spelling": "counter",
@@ -8868,7 +9163,8 @@
     "count",
     "er"
    ],
-   "imageIdea": "a digital counter clicking up as parts pass"
+   "imageIdea": "a digital counter clicking up as parts pass",
+   "pronKo": "**카운**터"
   },
   {
    "spelling": "cooler",
@@ -8888,7 +9184,8 @@
     "cool",
     "er"
    ],
-   "imageIdea": "a fan blowing cold air on a chip"
+   "imageIdea": "a fan blowing cold air on a chip",
+   "pronKo": "**쿨**러"
   },
   {
    "spelling": "tractor",
@@ -8905,7 +9202,8 @@
     "tract",
     "or"
    ],
-   "imageIdea": "a tractor pulling a heavy load"
+   "imageIdea": "a tractor pulling a heavy load",
+   "pronKo": "**트랙**터"
   },
   {
    "spelling": "expire",
@@ -8929,7 +9227,8 @@
    "slots": [
     "S:The license|라이선스가",
     "S:The password|비밀번호가"
-   ]
+   ],
+   "pronKo": "익스**파**이어"
   },
   {
    "spelling": "unbalanced",
@@ -8953,7 +9252,8 @@
    "slots": [
     "The fan|팬이",
     "The wheel|바퀴가"
-   ]
+   ],
+   "pronKo": "언**밸**런스트"
   }
  ]
 }
