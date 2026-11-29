@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2118,7 +2118,8 @@
     "The motor|모터가",
     "The noise|소음이"
    ],
-   "pronKo": "앱**노**멀"
+   "pronKo": "앱**노**멀",
+   "hasImage": true
   },
   {
    "spelling": "malfunction",
