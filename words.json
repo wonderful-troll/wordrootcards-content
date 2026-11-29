@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2245,7 +2245,8 @@
     "failures|고장을",
     "the demand|수요를"
    ],
-   "pronKo": "프리**딕**트"
+   "pronKo": "프리**딕**트",
+   "hasImage": true
   },
   {
    "spelling": "transmit",
@@ -2294,7 +2295,8 @@
     "the power|전원을",
     "the cable|케이블을"
    ],
-   "pronKo": "디스커**넥**트"
+   "pronKo": "디스커**넥**트",
+   "hasImage": true
   },
   {
    "spelling": "reverse",
@@ -2391,7 +2393,8 @@
     "The tester|테스터가",
     "This printer|이 프린터가"
    ],
-   "pronKo": "**포**터블"
+   "pronKo": "**포**터블",
+   "hasImage": true
   },
   {
    "spelling": "reboot",
