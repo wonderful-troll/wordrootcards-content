@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2113,7 +2113,11 @@
     "ab_away",
     "normal"
    ],
-   "imageIdea": "one pink sheep standing away from a flock of white sheep"
+   "imageIdea": "one pink sheep standing away from a flock of white sheep",
+   "slots": [
+    "The motor|모터가",
+    "The noise|소음이"
+   ]
   },
   {
    "spelling": "malfunction",
@@ -2133,7 +2137,11 @@
     "mal_bad",
     "function"
    ],
-   "imageIdea": "a sad robot with smoke and sparks coming from its gears"
+   "imageIdea": "a sad robot with smoke and sparks coming from its gears",
+   "slots": [
+    "report|보고한다",
+    "find|발견한다"
+   ]
   },
   {
    "spelling": "inspect",
@@ -2152,7 +2160,11 @@
     "in_into",
     "spect"
    ],
-   "imageIdea": "a big eye looking inside an open machine through a magnifying glass"
+   "imageIdea": "a big eye looking inside an open machine through a magnifying glass",
+   "slots": [
+    "the conveyor|컨베이어를",
+    "the pump|펌프를"
+   ]
   },
   {
    "spelling": "replace",
@@ -2171,7 +2183,11 @@
     "re_again",
     "place"
    ],
-   "imageIdea": "a hand putting a new fuse back into the same empty slot"
+   "imageIdea": "a hand putting a new fuse back into the same empty slot",
+   "slots": [
+    "the fuse|퓨즈를",
+    "the filter|필터를"
+   ]
   },
   {
    "spelling": "interrupt",
@@ -2191,7 +2207,11 @@
     "inter_between",
     "rupt"
    ],
-   "imageIdea": "scissors cutting a flowing ribbon in the middle"
+   "imageIdea": "scissors cutting a flowing ribbon in the middle",
+   "slots": [
+    "the process|공정을",
+    "the program|프로그램을"
+   ]
   },
   {
    "spelling": "predict",
@@ -2211,7 +2231,11 @@
     "pre_before",
     "dict"
    ],
-   "imageIdea": "a fortune teller's speech bubble showing a broken gear in the future"
+   "imageIdea": "a fortune teller's speech bubble showing a broken gear in the future",
+   "slots": [
+    "failures|고장을",
+    "the demand|수요를"
+   ]
   },
   {
    "spelling": "transmit",
@@ -2231,7 +2255,11 @@
     "trans_across",
     "mit"
    ],
-   "imageIdea": "a letter flying across a river from one tower to another"
+   "imageIdea": "a letter flying across a river from one tower to another",
+   "slots": [
+    "the data|데이터를",
+    "a signal|신호를"
+   ]
   },
   {
    "spelling": "disconnect",
@@ -2250,7 +2278,11 @@
     "dis_apart",
     "connect"
    ],
-   "imageIdea": "two plug ends pulled apart with a small gap"
+   "imageIdea": "two plug ends pulled apart with a small gap",
+   "slots": [
+    "the power|전원을",
+    "the cable|케이블을"
+   ]
   },
   {
    "spelling": "reverse",
@@ -2269,7 +2301,11 @@
     "re_back",
     "vers"
    ],
-   "imageIdea": "a car arrow turning back in a U shape"
+   "imageIdea": "a car arrow turning back in a U shape",
+   "slots": [
+    "the motor|모터를",
+    "the direction|방향을"
+   ]
   },
   {
    "spelling": "export",
@@ -2289,7 +2325,11 @@
     "ex_out",
     "port"
    ],
-   "imageIdea": "boxes being carried out of a door"
+   "imageIdea": "boxes being carried out of a door",
+   "slots": [
+    "the log|기록을",
+    "the report|보고서를"
+   ]
   },
   {
    "spelling": "import",
@@ -2308,7 +2348,11 @@
     "im_into",
     "port"
    ],
-   "imageIdea": "boxes being carried in through a door"
+   "imageIdea": "boxes being carried in through a door",
+   "slots": [
+    "the library|라이브러리를",
+    "the data|데이터를"
+   ]
   },
   {
    "spelling": "portable",
@@ -2327,7 +2371,11 @@
     "port",
     "able"
    ],
-   "imageIdea": "a person easily carrying a small tester in one hand"
+   "imageIdea": "a person easily carrying a small tester in one hand",
+   "slots": [
+    "The tester|테스터가",
+    "This printer|이 프린터가"
+   ]
   },
   {
    "spelling": "reboot",
@@ -2347,7 +2395,11 @@
     "re_again",
     "boot"
    ],
-   "imageIdea": "a sleepy computer waking up again with a stretch"
+   "imageIdea": "a sleepy computer waking up again with a stretch",
+   "slots": [
+    "the server|서버를",
+    "the controller|컨트롤러를"
+   ]
   },
   {
    "spelling": "undo",
@@ -2366,7 +2418,11 @@
     "un_reverse",
     "do"
    ],
-   "imageIdea": "a hand pulling back a block that was just placed"
+   "imageIdea": "a hand pulling back a block that was just placed",
+   "slots": [
+    "the change|변경을",
+    "the last step|마지막 단계를"
+   ]
   },
   {
    "spelling": "unstable",
@@ -2386,7 +2442,11 @@
     "un_not",
     "stable"
    ],
-   "imageIdea": "a tower of blocks wobbling"
+   "imageIdea": "a tower of blocks wobbling",
+   "slots": [
+    "The voltage|전압이",
+    "The connection|연결이"
+   ]
   },
   {
    "spelling": "overload",
@@ -2406,7 +2466,11 @@
     "over_too",
     "load"
    ],
-   "imageIdea": "a small donkey carrying far too many boxes"
+   "imageIdea": "a small donkey carrying far too many boxes",
+   "slots": [
+    "prevent|막는다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "overheat",
@@ -2425,7 +2489,11 @@
     "over_too",
     "heat"
    ],
-   "imageIdea": "a machine sweating with flames above it"
+   "imageIdea": "a machine sweating with flames above it",
+   "slots": [
+    "S:The motor|모터가",
+    "S:The inverter|인버터가"
+   ]
   },
   {
    "spelling": "precaution",
@@ -2444,7 +2512,11 @@
     "pre_before",
     "caution"
    ],
-   "imageIdea": "a worker putting on gloves before touching a machine"
+   "imageIdea": "a worker putting on gloves before touching a machine",
+   "slots": [
+    "take|취한다",
+    "need|필요로 한다"
+   ]
   },
   {
    "spelling": "prevent",
@@ -2463,7 +2535,11 @@
     "pre_before",
     "vent"
    ],
-   "imageIdea": "a person running ahead to block a rolling ball"
+   "imageIdea": "a person running ahead to block a rolling ball",
+   "slots": [
+    "accidents|사고를",
+    "big failures|큰 고장을"
+   ]
   },
   {
    "spelling": "invisible",
@@ -2483,7 +2559,11 @@
     "vis",
     "ible"
    ],
-   "imageIdea": "an outline of a leak drop that cannot be seen"
+   "imageIdea": "an outline of a leak drop that cannot be seen",
+   "slots": [
+    "The leak|누설이",
+    "The crack|금이"
+   ]
   },
   {
    "spelling": "eject",
@@ -2502,7 +2582,11 @@
     "e_out",
     "ject"
    ],
-   "imageIdea": "a disk tray throwing a disc outward"
+   "imageIdea": "a disk tray throwing a disc outward",
+   "slots": [
+    "the part|부품을",
+    "the disc|디스크를"
+   ]
   },
   {
    "spelling": "inject",
@@ -2522,7 +2606,11 @@
     "in_into",
     "ject"
    ],
-   "imageIdea": "a syringe pushing liquid into a mold"
+   "imageIdea": "a syringe pushing liquid into a mold",
+   "slots": [
+    "plastic|플라스틱을",
+    "the dependency|의존성을"
+   ]
   },
   {
    "spelling": "reject",
@@ -2542,7 +2630,11 @@
     "re_back",
     "ject"
    ],
-   "imageIdea": "a robot arm throwing a bad product back into a bin"
+   "imageIdea": "a robot arm throwing a bad product back into a bin",
+   "slots": [
+    "bad parts|불량 부품을",
+    "the request|요청을"
+   ]
   },
   {
    "spelling": "conduct",
@@ -2562,7 +2654,11 @@
     "con_together",
     "duct"
    ],
-   "imageIdea": "a copper wire leading small sparks together like a tour guide"
+   "imageIdea": "a copper wire leading small sparks together like a tour guide",
+   "slots": [
+    "electricity|전기를",
+    "the test|시험을"
+   ]
   },
   {
    "spelling": "reduce",
@@ -2582,7 +2678,11 @@
     "re_back",
     "duce"
    ],
-   "imageIdea": "a big pile of boxes being led back and getting smaller"
+   "imageIdea": "a big pile of boxes being led back and getting smaller",
+   "slots": [
+    "downtime|정지 시간을",
+    "the noise|소음을"
+   ]
   },
   {
    "spelling": "deactivate",
@@ -2601,7 +2701,11 @@
     "de_remove",
     "activate"
    ],
-   "imageIdea": "a power switch turned off with the light fading"
+   "imageIdea": "a power switch turned off with the light fading",
+   "slots": [
+    "the alarm|알람을",
+    "the sensor|센서를"
+   ]
   },
   {
    "spelling": "disassemble",
@@ -2620,7 +2724,11 @@
     "dis_apart",
     "assemble"
    ],
-   "imageIdea": "a valve split apart into its pieces on a table"
+   "imageIdea": "a valve split apart into its pieces on a table",
+   "slots": [
+    "the valve|밸브를",
+    "the pump|펌프를"
+   ]
   },
   {
    "spelling": "debug",
@@ -2639,7 +2747,11 @@
     "de_remove",
     "bug"
    ],
-   "imageIdea": "a person picking a tiny bug out of computer code"
+   "imageIdea": "a person picking a tiny bug out of computer code",
+   "slots": [
+    "the code|코드를",
+    "the program|프로그램을"
+   ]
   },
   {
    "spelling": "encrypt",
@@ -2658,7 +2770,11 @@
     "en_into",
     "crypt"
    ],
-   "imageIdea": "a letter being put inside a locked safe"
+   "imageIdea": "a letter being put inside a locked safe",
+   "slots": [
+    "the password|비밀번호를",
+    "the file|파일을"
+   ]
   },
   {
    "spelling": "readable",
@@ -2677,7 +2793,11 @@
     "read",
     "able"
    ],
-   "imageIdea": "a page of code with large clear letters and a smiling reader"
+   "imageIdea": "a page of code with large clear letters and a smiling reader",
+   "slots": [
+    "The code|코드가",
+    "The label|라벨이"
+   ]
   },
   {
    "spelling": "inspector",
@@ -2698,7 +2818,11 @@
     "spect",
     "or"
    ],
-   "imageIdea": "a worker with a magnifying glass peering inside an open machine panel"
+   "imageIdea": "a worker with a magnifying glass peering inside an open machine panel",
+   "slots": [
+    "call|부른다",
+    "meet|만난다"
+   ]
   },
   {
    "spelling": "disrupt",
@@ -2718,7 +2842,11 @@
     "dis_apart",
     "rupt"
    ],
-   "imageIdea": "a chain of moving boxes on a conveyor broken apart in the middle"
+   "imageIdea": "a chain of moving boxes on a conveyor broken apart in the middle",
+   "slots": [
+    "the line|라인을",
+    "the schedule|일정을"
+   ]
   },
   {
    "spelling": "submit",
@@ -2738,7 +2866,11 @@
     "sub_under",
     "mit"
    ],
-   "imageIdea": "a hand sliding a document down into a slot under a desk"
+   "imageIdea": "a hand sliding a document down into a slot under a desk",
+   "slots": [
+    "the report|보고서를",
+    "the form|양식을"
+   ]
   },
   {
    "spelling": "emit",
@@ -2757,7 +2889,11 @@
     "e_out",
     "mit"
    ],
-   "imageIdea": "a small sensor shooting beams of light outward"
+   "imageIdea": "a small sensor shooting beams of light outward",
+   "slots": [
+    "light|빛을",
+    "heat|열을"
+   ]
   },
   {
    "spelling": "permit",
@@ -2777,7 +2913,11 @@
     "per_through",
     "mit"
    ],
-   "imageIdea": "a gate guard letting a worker pass through an open gate"
+   "imageIdea": "a gate guard letting a worker pass through an open gate",
+   "slots": [
+    "entry|출입을",
+    "access|접근을"
+   ]
   },
   {
    "spelling": "intermittent",
@@ -2798,7 +2938,11 @@
     "mit",
     "ent"
    ],
-   "imageIdea": "a light bulb blinking on and off with gaps between flashes"
+   "imageIdea": "a light bulb blinking on and off with gaps between flashes",
+   "slots": [
+    "The signal|신호가",
+    "The noise|소음이"
+   ]
   },
   {
    "spelling": "transport",
@@ -2817,7 +2961,11 @@
     "trans_across",
     "port"
    ],
-   "imageIdea": "a conveyor carrying boxes across a gap from one side to the other"
+   "imageIdea": "a conveyor carrying boxes across a gap from one side to the other",
+   "slots": [
+    "the parts|부품을",
+    "the boxes|상자를"
+   ]
   },
   {
    "spelling": "support",
@@ -2837,7 +2985,11 @@
     "sup_under",
     "port"
    ],
-   "imageIdea": "hands from below holding up a heavy machine part"
+   "imageIdea": "hands from below holding up a heavy machine part",
+   "slots": [
+    "the team|팀을",
+    "the new format|새 형식을"
+   ]
   },
   {
    "spelling": "report",
@@ -2856,7 +3008,11 @@
     "re_back",
     "port"
    ],
-   "imageIdea": "a worker carrying a document back to the office from the factory floor"
+   "imageIdea": "a worker carrying a document back to the office from the factory floor",
+   "slots": [
+    "the problem|문제를",
+    "the result|결과를"
+   ]
   },
   {
    "spelling": "version",
@@ -2875,7 +3031,11 @@
     "vers",
     "ion"
    ],
-   "imageIdea": "a stack of software boxes labeled 1.0, 2.0, 3.0 rotating"
+   "imageIdea": "a stack of software boxes labeled 1.0, 2.0, 3.0 rotating",
+   "slots": [
+    "update|업데이트한다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "project",
@@ -2895,7 +3055,11 @@
     "pro_forward",
     "ject"
    ],
-   "imageIdea": "a person throwing a paper plane forward toward a goal flag"
+   "imageIdea": "a person throwing a paper plane forward toward a goal flag",
+   "slots": [
+    "start|시작한다",
+    "finish|끝낸다"
+   ]
   },
   {
    "spelling": "object",
@@ -2914,7 +3078,11 @@
     "ob_against",
     "ject"
    ],
-   "imageIdea": "a cube thrown down in front of a person's feet"
+   "imageIdea": "a cube thrown down in front of a person's feet",
+   "slots": [
+    "create|만든다",
+    "delete|삭제한다"
+   ]
   },
   {
    "spelling": "produce",
@@ -2934,7 +3102,11 @@
     "pro_forward",
     "duce"
    ],
-   "imageIdea": "a machine pushing finished products forward out of its front"
+   "imageIdea": "a machine pushing finished products forward out of its front",
+   "slots": [
+    "500 units|500개를",
+    "parts|부품을"
+   ]
   },
   {
    "spelling": "product",
@@ -2954,7 +3126,11 @@
     "pro_forward",
     "duct"
    ],
-   "imageIdea": "a shiny finished box coming out of a factory door"
+   "imageIdea": "a shiny finished box coming out of a factory door",
+   "slots": [
+    "check|확인한다",
+    "ship|출하한다"
+   ]
   },
   {
    "spelling": "introduce",
@@ -2974,7 +3150,11 @@
     "intro_inside",
     "duce"
    ],
-   "imageIdea": "a person leading a small robot by the hand into a factory"
+   "imageIdea": "a person leading a small robot by the hand into a factory",
+   "slots": [
+    "a new robot|새 로봇을",
+    "the system|시스템을"
+   ]
   },
   {
    "spelling": "conductor",
@@ -3013,7 +3193,11 @@
     "e_out",
     "vent"
    ],
-   "imageIdea": "a little character popping out of a box with a bell"
+   "imageIdea": "a little character popping out of a box with a bell",
+   "slots": [
+    "handle|처리한다",
+    "log|기록한다"
+   ]
   },
   {
    "spelling": "visible",
@@ -3032,7 +3216,11 @@
     "vis",
     "ible"
    ],
-   "imageIdea": "a big eye looking at a clear crack on a metal surface"
+   "imageIdea": "a big eye looking at a clear crack on a metal surface",
+   "slots": [
+    "The crack|금이",
+    "The label|라벨이"
+   ]
   },
   {
    "spelling": "revise",
@@ -3051,7 +3239,11 @@
     "re_again",
     "vis"
    ],
-   "imageIdea": "a person looking again at a schedule with a pencil fixing it"
+   "imageIdea": "a person looking again at a schedule with a pencil fixing it",
+   "slots": [
+    "the schedule|일정을",
+    "the manual|설명서를"
+   ]
   },
   {
    "spelling": "supervisor",
@@ -3071,7 +3263,11 @@
     "vis",
     "or"
    ],
-   "imageIdea": "a person on a raised platform watching workers below"
+   "imageIdea": "a person on a raised platform watching workers below",
+   "slots": [
+    "call|부른다",
+    "ask|묻는다"
+   ]
   },
   {
    "spelling": "available",
@@ -3091,7 +3287,11 @@
     "avail",
     "able"
    ],
-   "imageIdea": "a shelf with a green light over a spare part ready to take"
+   "imageIdea": "a shelf with a green light over a spare part ready to take",
+   "slots": [
+    "The part|부품이",
+    "The engineer|엔지니어가"
+   ]
   },
   {
    "spelling": "reliable",
@@ -3110,7 +3310,11 @@
     "rely",
     "able"
    ],
-   "imageIdea": "a sturdy pump with a person leaning on it confidently"
+   "imageIdea": "a sturdy pump with a person leaning on it confidently",
+   "slots": [
+    "The pump|펌프가",
+    "This sensor|이 센서가"
+   ]
   },
   {
    "spelling": "adjustable",
@@ -3130,7 +3334,11 @@
     "adjust",
     "able"
    ],
-   "imageIdea": "a sensor on a stand with up-down arrows and a knob"
+   "imageIdea": "a sensor on a stand with up-down arrows and a knob",
+   "slots": [
+    "The height|높이가",
+    "The speed|속도가"
+   ]
   },
   {
    "spelling": "decrypt",
@@ -3149,7 +3357,11 @@
     "de_remove",
     "crypt"
    ],
-   "imageIdea": "a key unlocking a box and readable letters flying out"
+   "imageIdea": "a key unlocking a box and readable letters flying out",
+   "slots": [
+    "the message|메시지를",
+    "the file|파일을"
+   ]
   },
   {
    "spelling": "preheat",
@@ -3168,7 +3380,11 @@
     "pre_before",
     "heat"
    ],
-   "imageIdea": "a machine warming up with a clock showing ten minutes before start"
+   "imageIdea": "a machine warming up with a clock showing ten minutes before start",
+   "slots": [
+    "the machine|기계를",
+    "the mold|금형을"
+   ]
   },
   {
    "spelling": "preview",
@@ -3187,7 +3403,11 @@
     "pre_before",
     "view"
    ],
-   "imageIdea": "a small screen showing a page before it comes out of a printer"
+   "imageIdea": "a small screen showing a page before it comes out of a printer",
+   "slots": [
+    "check|확인한다",
+    "open|연다"
+   ]
   },
   {
    "spelling": "reset",
@@ -3207,7 +3427,11 @@
     "re_again",
     "set"
    ],
-   "imageIdea": "a big red reset button with a gauge needle going back to zero"
+   "imageIdea": "a big red reset button with a gauge needle going back to zero",
+   "slots": [
+    "the alarm|알람을",
+    "the counter|계수기를"
+   ]
   },
   {
    "spelling": "retry",
@@ -3226,7 +3450,11 @@
     "re_again",
     "try"
    ],
-   "imageIdea": "a little robot trying again to jump over a small wall"
+   "imageIdea": "a little robot trying again to jump over a small wall",
+   "slots": [
+    "the upload|업로드를",
+    "the connection|연결을"
+   ]
   },
   {
    "spelling": "reload",
@@ -3245,7 +3473,11 @@
     "re_again",
     "load"
    ],
-   "imageIdea": "a truck loading the same boxes again onto a web page"
+   "imageIdea": "a truck loading the same boxes again onto a web page",
+   "slots": [
+    "the page|페이지를",
+    "the settings|설정을"
+   ]
   },
   {
    "spelling": "overflow",
@@ -3265,7 +3497,11 @@
     "over_too",
     "flow"
    ],
-   "imageIdea": "water spilling over the top edge of a tank"
+   "imageIdea": "water spilling over the top edge of a tank",
+   "slots": [
+    "S:The tank|탱크가",
+    "S:The buffer|버퍼가"
+   ]
   },
   {
    "spelling": "overvoltage",
@@ -3304,7 +3540,11 @@
     "un_reverse",
     "lock"
    ],
-   "imageIdea": "a key turning in an electrical panel door that swings open"
+   "imageIdea": "a key turning in an electrical panel door that swings open",
+   "slots": [
+    "the panel|패널 잠금을",
+    "the door|문 잠금을"
+   ]
   },
   {
    "spelling": "unusual",
@@ -3324,7 +3564,11 @@
     "un_not",
     "usual"
    ],
-   "imageIdea": "a row of same grey gears with one purple gear standing out"
+   "imageIdea": "a row of same grey gears with one purple gear standing out",
+   "slots": [
+    "The smell|냄새가",
+    "The sound|소리가"
+   ]
   },
   {
    "spelling": "unplug",
@@ -3343,7 +3587,11 @@
     "un_reverse",
     "plug"
    ],
-   "imageIdea": "a hand pulling a plug out of a wall socket"
+   "imageIdea": "a hand pulling a plug out of a wall socket",
+   "slots": [
+    "the drill|드릴 플러그를",
+    "the charger|충전기 플러그를"
+   ]
   },
   {
    "spelling": "uninstall",
@@ -3362,7 +3610,11 @@
     "un_reverse",
     "install_word"
    ],
-   "imageIdea": "an app icon being lifted out of a phone screen into a bin"
+   "imageIdea": "an app icon being lifted out of a phone screen into a bin",
+   "slots": [
+    "the old driver|예전 드라이버를",
+    "the app|앱을"
+   ]
   },
   {
    "spelling": "disable",
@@ -3382,7 +3634,11 @@
     "dis_apart",
     "able_word"
    ],
-   "imageIdea": "a switch flipped to off with a big no sign over an alarm bell"
+   "imageIdea": "a switch flipped to off with a big no sign over an alarm bell",
+   "slots": [
+    "the alarm|알람을",
+    "the button|버튼을"
+   ]
   },
   {
    "spelling": "discharge",
@@ -3402,7 +3658,11 @@
     "dis_apart",
     "charge"
    ],
-   "imageIdea": "a battery with energy draining out of it"
+   "imageIdea": "a battery with energy draining out of it",
+   "slots": [
+    "the battery|배터리를",
+    "the capacitor|커패시터를"
+   ]
   },
   {
    "spelling": "discontinue",
@@ -3422,7 +3682,11 @@
     "dis_apart",
     "continue"
    ],
-   "imageIdea": "a production line with a stop sign at the end of a product row"
+   "imageIdea": "a production line with a stop sign at the end of a product row",
+   "slots": [
+    "the model|그 모델을",
+    "the service|서비스를"
+   ]
   },
   {
    "spelling": "decrease",
@@ -3442,7 +3706,11 @@
     "de_down",
     "crease"
    ],
-   "imageIdea": "a plant shrinking down next to a downward arrow"
+   "imageIdea": "a plant shrinking down next to a downward arrow",
+   "slots": [
+    "the speed|속도를",
+    "the pressure|압력을"
+   ]
   },
   {
    "spelling": "increase",
@@ -3462,7 +3730,11 @@
     "in_into",
     "crease"
    ],
-   "imageIdea": "a plant growing taller next to an upward arrow"
+   "imageIdea": "a plant growing taller next to an upward arrow",
+   "slots": [
+    "the speed|속도를",
+    "the temperature|온도를"
+   ]
   },
   {
    "spelling": "dehumidify",
@@ -3482,7 +3754,11 @@
     "humid",
     "ify"
    ],
-   "imageIdea": "a machine sucking water drops out of the air"
+   "imageIdea": "a machine sucking water drops out of the air",
+   "slots": [
+    "the room|방을",
+    "the warehouse|창고를"
+   ]
   },
   {
    "spelling": "malware",
@@ -3501,7 +3777,11 @@
     "mal_bad",
     "ware"
    ],
-   "imageIdea": "a sneaky bug wearing a mask inside a computer"
+   "imageIdea": "a sneaky bug wearing a mask inside a computer",
+   "slots": [
+    "remove|제거한다",
+    "find|발견한다"
+   ]
   },
   {
    "spelling": "interface",
@@ -3521,7 +3801,11 @@
     "inter_between",
     "face"
    ],
-   "imageIdea": "two faces looking at each other with a screen between them"
+   "imageIdea": "two faces looking at each other with a screen between them",
+   "slots": [
+    "design|설계한다",
+    "test|시험한다"
+   ]
   },
   {
    "spelling": "interlock",
@@ -3561,7 +3845,11 @@
     "inter_between",
     "val"
    ],
-   "imageIdea": "two stone walls with an empty space between them and a clock"
+   "imageIdea": "two stone walls with an empty space between them and a clock",
+   "slots": [
+    "set|정한다",
+    "change|바꾼다"
+   ]
   },
   {
    "spelling": "transfer",
@@ -3581,7 +3869,11 @@
     "trans_across",
     "fer"
    ],
-   "imageIdea": "a file being carried across a bridge to a USB stick"
+   "imageIdea": "a file being carried across a bridge to a USB stick",
+   "slots": [
+    "the file|파일을",
+    "the parts|부품을"
+   ]
   },
   {
    "spelling": "transformer",
@@ -3621,7 +3913,11 @@
     "ex_out",
     "haust"
    ],
-   "imageIdea": "a fan pulling smoke out of a building through a pipe"
+   "imageIdea": "a fan pulling smoke out of a building through a pipe",
+   "slots": [
+    "clean|청소한다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "extract",
@@ -3641,7 +3937,11 @@
     "ex_out",
     "tract"
    ],
-   "imageIdea": "pliers pulling a glowing number out of a stack of paper"
+   "imageIdea": "pliers pulling a glowing number out of a stack of paper",
+   "slots": [
+    "the data|데이터를",
+    "the key values|핵심 값을"
+   ]
   },
   {
    "spelling": "exclude",
@@ -3661,7 +3961,11 @@
     "ex_out",
     "clude"
    ],
-   "imageIdea": "a door closing with one box left outside"
+   "imageIdea": "a door closing with one box left outside",
+   "slots": [
+    "test data|테스트 데이터를",
+    "this file|이 파일을"
+   ]
   },
   {
    "spelling": "include",
@@ -3681,7 +3985,11 @@
     "in_into",
     "clude"
    ],
-   "imageIdea": "a box lid closing with items safely inside"
+   "imageIdea": "a box lid closing with items safely inside",
+   "slots": [
+    "the photos|사진을",
+    "the cost|비용을"
+   ]
   },
   {
    "spelling": "contact",
@@ -3721,7 +4029,11 @@
     "con_together",
     "stant"
    ],
-   "imageIdea": "a flat straight line on a speed graph with a figure standing firm"
+   "imageIdea": "a flat straight line on a speed graph with a figure standing firm",
+   "slots": [
+    "The speed|속도가",
+    "The temperature|온도가"
+   ]
   },
   {
    "spelling": "compress",
@@ -3741,7 +4053,11 @@
     "com_together",
     "press"
    ],
-   "imageIdea": "a big hand squeezing a cloud of air into a small tank"
+   "imageIdea": "a big hand squeezing a cloud of air into a small tank",
+   "slots": [
+    "air|공기를",
+    "the file|파일을"
+   ]
   },
   {
    "spelling": "container",
@@ -3781,7 +4097,11 @@
     "auto_self",
     "save"
    ],
-   "imageIdea": "a floppy disk icon saving by itself with a little robot arm"
+   "imageIdea": "a floppy disk icon saving by itself with a little robot arm",
+   "slots": [
+    "turn on|켠다",
+    "turn off|끈다"
+   ]
   },
   {
    "spelling": "thermometer",
@@ -3840,7 +4160,11 @@
     "ten",
     "ance"
    ],
-   "imageIdea": "two hands holding a machine steady while tightening a bolt"
+   "imageIdea": "two hands holding a machine steady while tightening a bolt",
+   "slots": [
+    "plan|계획한다",
+    "finish|끝낸다"
+   ]
   },
   {
    "spelling": "manual",
@@ -3859,7 +4183,11 @@
     "manu_hand",
     "al"
    ],
-   "imageIdea": "a hand holding a thick instruction book"
+   "imageIdea": "a hand holding a thick instruction book",
+   "slots": [
+    "read|읽는다",
+    "update|업데이트한다"
+   ]
   },
   {
    "spelling": "manufacture",
@@ -3880,7 +4208,11 @@
     "fact",
     "ure"
    ],
-   "imageIdea": "many hands building a car part on a workbench"
+   "imageIdea": "many hands building a car part on a workbench",
+   "slots": [
+    "car parts|자동차 부품을",
+    "sensors|센서를"
+   ]
   },
   {
    "spelling": "install",
@@ -3900,7 +4232,11 @@
     "in_into",
     "stall"
    ],
-   "imageIdea": "a sensor being placed into its marked slot on a machine"
+   "imageIdea": "a sensor being placed into its marked slot on a machine",
+   "slots": [
+    "the sensor|센서를",
+    "the app|앱을"
+   ]
   },
   {
    "spelling": "detect",
@@ -3919,7 +4255,11 @@
     "de_remove",
     "tect"
    ],
-   "imageIdea": "a sensor lifting a cover to reveal a hidden metal part"
+   "imageIdea": "a sensor lifting a cover to reveal a hidden metal part",
+   "slots": [
+    "metal parts|금속 부품을",
+    "a leak|누설을"
+   ]
   },
   {
    "spelling": "protect",
@@ -3938,7 +4278,11 @@
     "pro_forward",
     "tect"
    ],
-   "imageIdea": "a shield held in front of a hand"
+   "imageIdea": "a shield held in front of a hand",
+   "slots": [
+    "your hands|손을",
+    "the data|데이터를"
+   ]
   },
   {
    "spelling": "sensor",
@@ -3977,7 +4321,11 @@
     "insul",
     "ate"
    ],
-   "imageIdea": "a wire wrapped in tape sitting alone on a tiny island"
+   "imageIdea": "a wire wrapped in tape sitting alone on a tiny island",
+   "slots": [
+    "the wire|전선을",
+    "the pipe|배관을"
+   ]
   },
   {
    "spelling": "resistor",
@@ -4018,7 +4366,11 @@
     "pro_forward",
     "cess"
    ],
-   "imageIdea": "parts moving forward through a series of machine stations"
+   "imageIdea": "parts moving forward through a series of machine stations",
+   "slots": [
+    "start|시작한다",
+    "stop|멈춘다"
+   ]
   },
   {
    "spelling": "procedure",
@@ -4039,7 +4391,11 @@
     "ced",
     "ure"
    ],
-   "imageIdea": "numbered footsteps walking forward on a path"
+   "imageIdea": "numbered footsteps walking forward on a path",
+   "slots": [
+    "follow|따른다",
+    "explain|설명한다"
+   ]
   },
   {
    "spelling": "exceed",
@@ -4059,7 +4415,11 @@
     "ex_out",
     "ceed"
    ],
-   "imageIdea": "a gauge needle going past the red line"
+   "imageIdea": "a gauge needle going past the red line",
+   "slots": [
+    "the limit|한계를",
+    "the target|목표를"
+   ]
   },
   {
    "spelling": "misalign",
@@ -4078,7 +4438,11 @@
     "mis_wrong",
     "align"
    ],
-   "imageIdea": "two pulleys slightly out of line with a twisted belt"
+   "imageIdea": "two pulleys slightly out of line with a twisted belt",
+   "slots": [
+    "the belt|벨트를",
+    "the shaft|축을"
+   ]
   },
   {
    "spelling": "misread",
@@ -4098,7 +4462,11 @@
     "mis_wrong",
     "read"
    ],
-   "imageIdea": "a worker squinting at a gauge with a wrong number in a thought bubble"
+   "imageIdea": "a worker squinting at a gauge with a wrong number in a thought bubble",
+   "slots": [
+    "the gauge|게이지를",
+    "the number|숫자를"
+   ]
   },
   {
    "spelling": "nonstop",
@@ -4117,7 +4485,11 @@
     "non_not",
     "stop"
    ],
-   "imageIdea": "a conveyor loop with a clock spinning around it"
+   "imageIdea": "a conveyor loop with a clock spinning around it",
+   "slots": [
+    "The line|라인이",
+    "The work|작업이"
+   ]
   },
   {
    "spelling": "nonstandard",
@@ -4136,7 +4508,11 @@
     "non_not",
     "standard"
    ],
-   "imageIdea": "a row of identical bolts with one oddly shaped bolt"
+   "imageIdea": "a row of identical bolts with one oddly shaped bolt",
+   "slots": [
+    "This bolt|이 볼트가",
+    "The size|크기가"
+   ]
   },
   {
    "spelling": "uniform",
@@ -4155,7 +4531,11 @@
     "uni_one",
     "form"
    ],
-   "imageIdea": "a grid of perfectly identical painted tiles"
+   "imageIdea": "a grid of perfectly identical painted tiles",
+   "slots": [
+    "The coating|코팅이",
+    "The color|색이"
+   ]
   },
   {
    "spelling": "unify",
@@ -4174,7 +4554,11 @@
     "uni_one",
     "ify"
    ],
-   "imageIdea": "two streams of data merging into one"
+   "imageIdea": "two streams of data merging into one",
+   "slots": [
+    "the two programs|두 프로그램을",
+    "the formats|형식을"
+   ]
   },
   {
    "spelling": "bidirectional",
@@ -4195,7 +4579,11 @@
     "direction",
     "al"
    ],
-   "imageIdea": "a pipe with arrows flowing both ways"
+   "imageIdea": "a pipe with arrows flowing both ways",
+   "slots": [
+    "The valve|밸브가",
+    "The link|연결이"
+   ]
   },
   {
    "spelling": "tripod",
@@ -4293,7 +4681,11 @@
     "aul",
     "ic"
    ],
-   "imageIdea": "water flowing through a pipe pushing a piston"
+   "imageIdea": "water flowing through a pipe pushing a piston",
+   "slots": [
+    "The press|프레스가",
+    "The lift|리프트가"
+   ]
   },
   {
    "spelling": "monitor",
@@ -4313,7 +4705,11 @@
     "monit",
     "or"
    ],
-   "imageIdea": "a screen with an eye watching gauges"
+   "imageIdea": "a screen with an eye watching gauges",
+   "slots": [
+    "the temperature|온도를",
+    "the line|라인을"
+   ]
   },
   {
    "spelling": "underflow",
@@ -4352,7 +4748,11 @@
     "out_outside",
     "put"
    ],
-   "imageIdea": "a box with an arrow going out of it"
+   "imageIdea": "a box with an arrow going out of it",
+   "slots": [
+    "measure|잰다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "input",
@@ -4393,7 +4793,11 @@
     "date",
     "ed"
    ],
-   "imageIdea": "a dusty manual with an old calendar page"
+   "imageIdea": "a dusty manual with an old calendar page",
+   "slots": [
+    "The manual|설명서가",
+    "The software|소프트웨어가"
+   ]
   },
   {
    "spelling": "update",
@@ -4412,7 +4816,11 @@
     "up_up",
     "date"
    ],
-   "imageIdea": "a calendar page flipping forward with a sparkle"
+   "imageIdea": "a calendar page flipping forward with a sparkle",
+   "slots": [
+    "the firmware|펌웨어를",
+    "the app|앱을"
+   ]
   },
   {
    "spelling": "upgrade",
@@ -4432,7 +4840,11 @@
     "up_up",
     "grade"
    ],
-   "imageIdea": "a step staircase with a device climbing one step"
+   "imageIdea": "a step staircase with a device climbing one step",
+   "slots": [
+    "the old PLC|오래된 PLC를",
+    "the server|서버를"
+   ]
   },
   {
    "spelling": "download",
@@ -4451,7 +4863,11 @@
     "down_down",
     "load"
    ],
-   "imageIdea": "a cloud lowering a box down to a computer"
+   "imageIdea": "a cloud lowering a box down to a computer",
+   "slots": [
+    "the driver|드라이버를",
+    "the manual|설명서를"
+   ]
   },
   {
    "spelling": "upload",
@@ -4471,7 +4887,11 @@
     "up_up",
     "load"
    ],
-   "imageIdea": "a computer lifting a box up to a cloud"
+   "imageIdea": "a computer lifting a box up to a cloud",
+   "slots": [
+    "the report|보고서를",
+    "the photos|사진을"
+   ]
   },
   {
    "spelling": "shutdown",
@@ -4491,7 +4911,11 @@
     "shut",
     "down_down"
    ],
-   "imageIdea": "a factory with a big shutter coming down"
+   "imageIdea": "a factory with a big shutter coming down",
+   "slots": [
+    "plan|계획한다",
+    "start|시작한다"
+   ]
   },
   {
    "spelling": "synchronize",
@@ -4512,7 +4936,11 @@
     "chron",
     "ize"
    ],
-   "imageIdea": "two clocks with hands moving exactly together"
+   "imageIdea": "two clocks with hands moving exactly together",
+   "slots": [
+    "the two motors|두 모터를",
+    "the clocks|시계를"
+   ]
   },
   {
    "spelling": "antivirus",
@@ -4531,7 +4959,11 @@
     "anti_against",
     "virus"
    ],
-   "imageIdea": "a shield blocking a germ from a computer"
+   "imageIdea": "a shield blocking a germ from a computer",
+   "slots": [
+    "run|실행한다",
+    "update|업데이트한다"
+   ]
   },
   {
    "spelling": "antifreeze",
@@ -4569,7 +5001,11 @@
     "counter_against",
     "clockwise"
    ],
-   "imageIdea": "a hand turning a knob with a curved arrow going left"
+   "imageIdea": "a hand turning a knob with a curved arrow going left",
+   "slots": [
+    "turn the knob|손잡이를 돌린다",
+    "rotate the valve|밸브를 돌린다"
+   ]
   },
   {
    "spelling": "circuit",
@@ -4608,7 +5044,11 @@
     "post_after",
     "pone"
    ],
-   "imageIdea": "a box being placed later on a calendar"
+   "imageIdea": "a box being placed later on a calendar",
+   "slots": [
+    "the inspection|점검을",
+    "the meeting|회의를"
+   ]
   },
   {
    "spelling": "component",
@@ -4648,7 +5088,11 @@
     "posit",
     "ion"
    ],
-   "imageIdea": "a pin marking a spot on a machine diagram"
+   "imageIdea": "a pin marking a spot on a machine diagram",
+   "slots": [
+    "check|확인한다",
+    "save|저장한다"
+   ]
   },
   {
    "spelling": "deposit",
@@ -4686,7 +5130,11 @@
     "dia_through",
     "gnose"
    ],
-   "imageIdea": "a stethoscope listening to a motor"
+   "imageIdea": "a stethoscope listening to a motor",
+   "slots": [
+    "the problem|문제를",
+    "the motor|모터를"
+   ]
   },
   {
    "spelling": "diameter",
@@ -4743,7 +5191,11 @@
     "ir_not",
     "regular"
    ],
-   "imageIdea": "a heartbeat line with uneven spikes"
+   "imageIdea": "a heartbeat line with uneven spikes",
+   "slots": [
+    "The sound|소리가",
+    "The signal|신호가"
+   ]
   },
   {
    "spelling": "illegal",
@@ -4762,7 +5214,11 @@
     "il_not",
     "legal"
    ],
-   "imageIdea": "a red stop hand over a computer command"
+   "imageIdea": "a red stop hand over a computer command",
+   "slots": [
+    "The operation|작업이",
+    "The value|값이"
+   ]
   },
   {
    "spelling": "impossible",
@@ -4781,7 +5237,11 @@
     "im_not",
     "possible"
    ],
-   "imageIdea": "a wrench too small for a giant bolt"
+   "imageIdea": "a wrench too small for a giant bolt",
+   "slots": [
+    "The repair|수리가",
+    "The plan|계획이"
+   ]
   },
   {
    "spelling": "inactive",
@@ -4801,7 +5261,11 @@
     "in_not",
     "active"
    ],
-   "imageIdea": "a sleeping sensor with z's"
+   "imageIdea": "a sleeping sensor with z's",
+   "slots": [
+    "The sensor|센서가",
+    "The account|계정이"
+   ]
   },
   {
    "spelling": "incorrect",
@@ -4821,7 +5285,11 @@
     "in_not",
     "correct"
    ],
-   "imageIdea": "a form with a red cross mark"
+   "imageIdea": "a form with a red cross mark",
+   "slots": [
+    "The value|값이",
+    "The setting|설정이"
+   ]
   },
   {
    "spelling": "dependency",
@@ -4841,7 +5309,11 @@
     "pend",
     "ency"
    ],
-   "imageIdea": "small boxes hanging from a bigger box by strings"
+   "imageIdea": "small boxes hanging from a bigger box by strings",
+   "slots": [
+    "install|설치한다",
+    "update|업데이트한다"
+   ]
   },
   {
    "spelling": "suspend",
@@ -4861,7 +5333,11 @@
     "sus_under",
     "pend"
    ],
-   "imageIdea": "a task card hanging paused on a hook"
+   "imageIdea": "a task card hanging paused on a hook",
+   "slots": [
+    "the job|작업을",
+    "the account|계정을"
+   ]
   },
   {
    "spelling": "adapter",
@@ -4901,7 +5377,11 @@
     "ac_to",
     "cess"
    ],
-   "imageIdea": "a person walking toward an open door with a key"
+   "imageIdea": "a person walking toward an open door with a key",
+   "slots": [
+    "the server|서버에",
+    "the menu|메뉴에"
+   ]
   },
   {
    "spelling": "accelerate",
@@ -4921,7 +5401,11 @@
     "celer",
     "ate"
    ],
-   "imageIdea": "a running rabbit with speed lines"
+   "imageIdea": "a running rabbit with speed lines",
+   "slots": [
+    "S:The motor|모터가",
+    "S:The conveyor|컨베이어가"
+   ]
   },
   {
    "spelling": "decelerate",
@@ -4941,7 +5425,11 @@
     "celer",
     "ate"
    ],
-   "imageIdea": "a turtle slowing down a conveyor"
+   "imageIdea": "a turtle slowing down a conveyor",
+   "slots": [
+    "S:The motor|모터가",
+    "S:The conveyor|컨베이어가"
+   ]
   },
   {
    "spelling": "assist",
@@ -4960,7 +5448,11 @@
     "as_to",
     "sist"
    ],
-   "imageIdea": "a robot standing beside a worker holding a part"
+   "imageIdea": "a robot standing beside a worker holding a part",
+   "slots": [
+    "the worker|작업자를",
+    "the team|팀을"
+   ]
   },
   {
    "spelling": "apply",
@@ -4980,7 +5472,11 @@
     "ap_to",
     "ply"
    ],
-   "imageIdea": "a brush applying grease onto a gear"
+   "imageIdea": "a brush applying grease onto a gear",
+   "slots": [
+    "the settings|설정을",
+    "grease|그리스를"
+   ]
   },
   {
    "spelling": "duplicate",
@@ -5000,7 +5496,11 @@
     "plic",
     "ate"
    ],
-   "imageIdea": "a document folding into two identical copies"
+   "imageIdea": "a document folding into two identical copies",
+   "slots": [
+    "the file|파일을",
+    "the program|프로그램을"
+   ]
   },
   {
    "spelling": "complex",
@@ -5020,7 +5520,11 @@
     "com_together",
     "plex"
    ],
-   "imageIdea": "a tangle of colorful wires woven together"
+   "imageIdea": "a tangle of colorful wires woven together",
+   "slots": [
+    "The wiring|배선이",
+    "The code|코드가"
+   ]
   },
   {
    "spelling": "alignment",
@@ -5058,7 +5562,11 @@
     "adjust",
     "ment"
    ],
-   "imageIdea": "a hand turning a small knob slightly"
+   "imageIdea": "a hand turning a small knob slightly",
+   "slots": [
+    "make|한다",
+    "need|필요로 한다"
+   ]
   },
   {
    "spelling": "equipment",
@@ -5097,7 +5605,11 @@
     "measure",
     "ment"
    ],
-   "imageIdea": "a caliper measuring a metal part"
+   "imageIdea": "a caliper measuring a metal part",
+   "slots": [
+    "record|기록한다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "effective",
@@ -5117,7 +5629,11 @@
     "fect",
     "ive"
    ],
-   "imageIdea": "a tool producing a big result with sparkles"
+   "imageIdea": "a tool producing a big result with sparkles",
+   "slots": [
+    "The method|방법이",
+    "The filter|필터가"
+   ]
   },
   {
    "spelling": "defect",
@@ -5138,7 +5654,11 @@
     "de_down",
     "fect"
    ],
-   "imageIdea": "a metal part with a visible crack under a magnifier"
+   "imageIdea": "a metal part with a visible crack under a magnifier",
+   "slots": [
+    "find|발견한다",
+    "report|보고한다"
+   ]
   },
   {
    "spelling": "efficient",
@@ -5159,7 +5679,11 @@
     "fic",
     "ient"
    ],
-   "imageIdea": "a motor with a small battery doing big work"
+   "imageIdea": "a motor with a small battery doing big work",
+   "slots": [
+    "The new motor|새 모터가",
+    "The process|공정이"
+   ]
   },
   {
    "spelling": "sufficient",
@@ -5179,7 +5703,11 @@
     "fic",
     "ient"
    ],
-   "imageIdea": "an oil gauge filled to the right line"
+   "imageIdea": "an oil gauge filled to the right line",
+   "slots": [
+    "The oil level|기름 양이",
+    "The time|시간이"
+   ]
   },
   {
    "spelling": "factor",
@@ -5198,7 +5726,11 @@
     "fact",
     "or"
    ],
-   "imageIdea": "several arrows pointing to one result box"
+   "imageIdea": "several arrows pointing to one result box",
+   "slots": [
+    "find|찾는다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "interactive",
@@ -5218,7 +5750,11 @@
     "act",
     "ive"
    ],
-   "imageIdea": "a finger tapping a screen that responds with ripples"
+   "imageIdea": "a finger tapping a screen that responds with ripples",
+   "slots": [
+    "The screen|화면이",
+    "The manual|설명서가"
+   ]
   },
   {
    "spelling": "react",
@@ -5237,7 +5773,11 @@
     "re_back",
     "act"
    ],
-   "imageIdea": "a sensor jumping when a light beam hits it"
+   "imageIdea": "a sensor jumping when a light beam hits it",
+   "slots": [
+    "S:The sensor|센서가",
+    "S:The system|시스템이"
+   ]
   },
   {
    "spelling": "transaction",
@@ -5257,7 +5797,11 @@
     "act",
     "ion"
    ],
-   "imageIdea": "two hands exchanging a data card across a table"
+   "imageIdea": "two hands exchanging a data card across a table",
+   "slots": [
+    "start|시작한다",
+    "cancel|취소한다"
+   ]
   },
   {
    "spelling": "actuator",
@@ -5297,7 +5841,11 @@
     "act",
     "ive"
    ],
-   "imageIdea": "a green light glowing on a panel"
+   "imageIdea": "a green light glowing on a panel",
+   "slots": [
+    "The alarm|알람이",
+    "The sensor|센서가"
+   ]
   },
   {
    "spelling": "removable",
@@ -5316,7 +5864,11 @@
     "remove",
     "able"
    ],
-   "imageIdea": "a filter sliding out of a machine"
+   "imageIdea": "a filter sliding out of a machine",
+   "slots": [
+    "The filter|필터가",
+    "The cover|덮개가"
+   ]
   },
   {
    "spelling": "durable",
@@ -5335,7 +5887,11 @@
     "dur",
     "able"
    ],
-   "imageIdea": "a strong belt with a hammer bouncing off it"
+   "imageIdea": "a strong belt with a hammer bouncing off it",
+   "slots": [
+    "The belt|벨트가",
+    "The case|케이스가"
+   ]
   },
   {
    "spelling": "duration",
@@ -5355,7 +5911,11 @@
     "dur",
     "ation"
    ],
-   "imageIdea": "an hourglass next to a stopped machine"
+   "imageIdea": "an hourglass next to a stopped machine",
+   "slots": [
+    "record|기록한다",
+    "measure|잰다"
+   ]
   },
   {
    "spelling": "inspection",
@@ -5376,7 +5936,11 @@
     "spect",
     "ion"
    ],
-   "imageIdea": "a clipboard checklist beside an opened machine"
+   "imageIdea": "a clipboard checklist beside an opened machine",
+   "slots": [
+    "start|시작한다",
+    "finish|끝낸다"
+   ]
   },
   {
    "spelling": "expect",
@@ -5395,7 +5959,11 @@
     "ex_out",
     "pect"
    ],
-   "imageIdea": "a person looking out of a window with binoculars"
+   "imageIdea": "a person looking out of a window with binoculars",
+   "slots": [
+    "delays|지연을",
+    "a good result|좋은 결과를"
+   ]
   },
   {
    "spelling": "regulator",
@@ -5435,7 +6003,11 @@
     "lubric",
     "ate"
    ],
-   "imageIdea": "an oil can dripping onto a bearing"
+   "imageIdea": "an oil can dripping onto a bearing",
+   "slots": [
+    "the bearings|베어링에 기름을",
+    "the chain|체인에 기름을"
+   ]
   },
   {
    "spelling": "ventilate",
@@ -5454,7 +6026,11 @@
     "ventil",
     "ate"
    ],
-   "imageIdea": "a fan blowing fresh air through a room"
+   "imageIdea": "a fan blowing fresh air through a room",
+   "slots": [
+    "the room|방을",
+    "the tunnel|터널을"
+   ]
   },
   {
    "spelling": "evacuate",
@@ -5474,7 +6050,11 @@
     "vacu",
     "ate"
    ],
-   "imageIdea": "people walking out of an empty building"
+   "imageIdea": "people walking out of an empty building",
+   "slots": [
+    "the building|건물에서",
+    "the area|구역에서"
+   ]
   },
   {
    "spelling": "alternate",
@@ -5494,7 +6074,10 @@
     "altern",
     "ate"
    ],
-   "imageIdea": "two pumps taking turns with a swapping arrow"
+   "imageIdea": "two pumps taking turns with a swapping arrow",
+   "slots": [
+    "S:+The two pumps|두 펌프가"
+   ]
   },
   {
    "spelling": "current",
@@ -5514,7 +6097,11 @@
     "curr",
     "ent"
    ],
-   "imageIdea": "tiny runners racing along a wire"
+   "imageIdea": "tiny runners racing along a wire",
+   "slots": [
+    "measure|잰다",
+    "limit|제한한다"
+   ]
   },
   {
    "spelling": "occur",
@@ -5534,7 +6121,11 @@
     "oc_against",
     "cur"
    ],
-   "imageIdea": "a warning sign running toward a computer"
+   "imageIdea": "a warning sign running toward a computer",
+   "slots": [
+    "S:The error|오류가",
+    "S:A leak|누설이"
+   ]
   },
   {
    "spelling": "concurrent",
@@ -5554,7 +6145,11 @@
     "curr",
     "ent"
    ],
-   "imageIdea": "several runners running side by side"
+   "imageIdea": "several runners running side by side",
+   "slots": [
+    "The access|접근이",
+    "The task|작업이"
+   ]
   },
   {
    "spelling": "rotate",
@@ -5574,7 +6169,11 @@
     "rot",
     "ate"
    ],
-   "imageIdea": "a wheel spinning with motion lines"
+   "imageIdea": "a wheel spinning with motion lines",
+   "slots": [
+    "S:The shaft|축이",
+    "S:The wheel|바퀴가"
+   ]
   },
   {
    "spelling": "motor",
@@ -5614,7 +6213,11 @@
     "re_back",
     "mote"
    ],
-   "imageIdea": "a person at home controlling a far factory with a tablet"
+   "imageIdea": "a person at home controlling a far factory with a tablet",
+   "slots": [
+    "The site|현장이",
+    "The server|서버가"
+   ]
   },
   {
    "spelling": "mobile",
@@ -5634,7 +6237,11 @@
     "mob",
     "ile"
    ],
-   "imageIdea": "a phone with little legs walking"
+   "imageIdea": "a phone with little legs walking",
+   "slots": [
+    "The robot|로봇이",
+    "The stand|거치대가"
+   ]
   },
   {
    "spelling": "structure",
@@ -5674,7 +6281,11 @@
     "con_together",
     "struct"
    ],
-   "imageIdea": "workers stacking beams together"
+   "imageIdea": "workers stacking beams together",
+   "slots": [
+    "a new line|새 라인을",
+    "the frame|틀을"
+   ]
   },
   {
    "spelling": "instruction",
@@ -5695,7 +6306,11 @@
     "struct",
     "ion"
    ],
-   "imageIdea": "a clipboard with step arrows going into a head"
+   "imageIdea": "a clipboard with step arrows going into a head",
+   "slots": [
+    "follow|따른다",
+    "read|읽는다"
+   ]
   },
   {
    "spelling": "infrastructure",
@@ -5734,7 +6349,11 @@
     "de_down",
     "scribe"
    ],
-   "imageIdea": "a pen writing a long note down a page"
+   "imageIdea": "a pen writing a long note down a page",
+   "slots": [
+    "the problem|문제를",
+    "the noise|소음을"
+   ]
   },
   {
    "spelling": "subscribe",
@@ -5753,7 +6372,11 @@
     "sub_under",
     "scribe"
    ],
-   "imageIdea": "a hand signing at the bottom of a form"
+   "imageIdea": "a hand signing at the bottom of a form",
+   "slots": [
+    "to the alerts|알림을",
+    "to the channel|채널을"
+   ]
   },
   {
    "spelling": "compute",
@@ -5773,7 +6396,11 @@
     "com_together",
     "pute"
    ],
-   "imageIdea": "a computer adding numbers together"
+   "imageIdea": "a computer adding numbers together",
+   "slots": [
+    "the average|평균을",
+    "the total|합계를"
+   ]
   },
   {
    "spelling": "calculate",
@@ -5793,7 +6420,11 @@
     "calcul",
     "ate"
    ],
-   "imageIdea": "small pebbles arranged in rows to count"
+   "imageIdea": "small pebbles arranged in rows to count",
+   "slots": [
+    "the downtime|정지 시간을",
+    "the cost|비용을"
+   ]
   },
   {
    "spelling": "digital",
@@ -5813,7 +6444,11 @@
     "digit",
     "al"
    ],
-   "imageIdea": "a hand counting with fingers turning into numbers"
+   "imageIdea": "a hand counting with fingers turning into numbers",
+   "slots": [
+    "The display|표시창이",
+    "The gauge|게이지가"
+   ]
   },
   {
    "spelling": "binary",
@@ -5832,7 +6467,11 @@
     "bin",
     "ary"
    ],
-   "imageIdea": "rows of 0 and 1 blocks paired in twos"
+   "imageIdea": "rows of 0 and 1 blocks paired in twos",
+   "slots": [
+    "The file|파일이",
+    "The output|출력이"
+   ]
   },
   {
    "spelling": "decimal",
@@ -5852,7 +6491,11 @@
     "decim",
     "al"
    ],
-   "imageIdea": "ten fingers and a number with a decimal point"
+   "imageIdea": "ten fingers and a number with a decimal point",
+   "slots": [
+    "The number|숫자가",
+    "The value|값이"
+   ]
   },
   {
    "spelling": "tolerance",
@@ -5871,7 +6514,11 @@
     "toler",
     "ance"
    ],
-   "imageIdea": "a part measured between two thin limit lines"
+   "imageIdea": "a part measured between two thin limit lines",
+   "slots": [
+    "check|확인한다",
+    "meet|맞춘다"
+   ]
   },
   {
    "spelling": "vibrate",
@@ -5890,7 +6537,11 @@
     "vibr",
     "ate"
    ],
-   "imageIdea": "a fan shaking with zigzag lines"
+   "imageIdea": "a fan shaking with zigzag lines",
+   "slots": [
+    "S:The fan|팬이",
+    "S:The phone|휴대폰이"
+   ]
   },
   {
    "spelling": "fracture",
@@ -5928,7 +6579,11 @@
     "frag",
     "ile"
    ],
-   "imageIdea": "a glass sensor with a fragile label and a cushion"
+   "imageIdea": "a glass sensor with a fragile label and a cushion",
+   "slots": [
+    "The sensor|센서가",
+    "The glass|유리가"
+   ]
   },
   {
    "spelling": "corrode",
@@ -5947,7 +6602,11 @@
     "cor_completely",
     "rode"
    ],
-   "imageIdea": "a pipe with rust spots being nibbled away"
+   "imageIdea": "a pipe with rust spots being nibbled away",
+   "slots": [
+    "the pipes|배관을",
+    "the metal|금속을"
+   ]
   },
   {
    "spelling": "operator",
@@ -5989,7 +6648,11 @@
     "oper",
     "ate"
    ],
-   "imageIdea": "two workers carrying a long pipe together"
+   "imageIdea": "two workers carrying a long pipe together",
+   "slots": [
+    "with the team|팀과",
+    "with the client|고객과"
+   ]
   },
   {
    "spelling": "terminate",
@@ -6008,7 +6671,11 @@
     "termin",
     "ate"
    ],
-   "imageIdea": "a road ending at a stop sign"
+   "imageIdea": "a road ending at a stop sign",
+   "slots": [
+    "the process|프로세스를",
+    "the contract|계약을"
+   ]
   },
   {
    "spelling": "terminal",
@@ -6047,7 +6714,11 @@
     "over_too",
     "time"
    ],
-   "imageIdea": "a worker under a moon while the clock passes closing time"
+   "imageIdea": "a worker under a moon while the clock passes closing time",
+   "slots": [
+    "work|한다",
+    "avoid|피한다"
+   ]
   },
   {
    "spelling": "overhaul",
@@ -6066,7 +6737,11 @@
     "over_too",
     "haul"
    ],
-   "imageIdea": "a machine fully opened with all parts laid out"
+   "imageIdea": "a machine fully opened with all parts laid out",
+   "slots": [
+    "the compressor|압축기를",
+    "the engine|엔진을"
+   ]
   },
   {
    "spelling": "overwrite",
@@ -6085,7 +6760,11 @@
     "over_too",
     "write"
    ],
-   "imageIdea": "a page being written over another page"
+   "imageIdea": "a page being written over another page",
+   "slots": [
+    "the file|파일을",
+    "the backup|백업을"
+   ]
   },
   {
    "spelling": "override",
@@ -6105,7 +6784,11 @@
     "over_too",
     "ride"
    ],
-   "imageIdea": "a big hand pressing down over an automatic switch"
+   "imageIdea": "a big hand pressing down over an automatic switch",
+   "slots": [
+    "the setting|설정을",
+    "the timer|타이머를"
+   ]
   },
   {
    "spelling": "overlap",
@@ -6125,7 +6808,10 @@
     "over_too",
     "lap"
    ],
-   "imageIdea": "two cards partly overlapping"
+   "imageIdea": "two cards partly overlapping",
+   "slots": [
+    "S:+The two schedules|두 일정이"
+   ]
   },
   {
    "spelling": "outlet",
@@ -6163,7 +6849,11 @@
     "out_outside",
     "source"
    ],
-   "imageIdea": "a box of work handed out through a door to another company"
+   "imageIdea": "a box of work handed out through a door to another company",
+   "slots": [
+    "the painting|도장 작업을",
+    "the design|설계를"
+   ]
   },
   {
    "spelling": "underestimate",
@@ -6183,7 +6873,11 @@
     "under_below",
     "estimate"
    ],
-   "imageIdea": "a tiny drip that grows into a puddle behind a person"
+   "imageIdea": "a tiny drip that grows into a puddle behind a person",
+   "slots": [
+    "small leaks|작은 누설을",
+    "the risk|위험을"
+   ]
   },
   {
    "spelling": "timer",
@@ -6202,7 +6896,11 @@
     "time",
     "er"
    ],
-   "imageIdea": "a stopwatch ticking"
+   "imageIdea": "a stopwatch ticking",
+   "slots": [
+    "set|맞춘다",
+    "reset|리셋한다"
+   ]
   },
   {
    "spelling": "controller",
@@ -6260,7 +6958,11 @@
     "minim",
     "ize"
    ],
-   "imageIdea": "a big block shrinking into a tiny block"
+   "imageIdea": "a big block shrinking into a tiny block",
+   "slots": [
+    "downtime|정지 시간을",
+    "the window|창을"
+   ]
   },
   {
    "spelling": "maximize",
@@ -6279,7 +6981,11 @@
     "maxim",
     "ize"
    ],
-   "imageIdea": "a small window stretching to fill a screen"
+   "imageIdea": "a small window stretching to fill a screen",
+   "slots": [
+    "the window|창을",
+    "the output|생산량을"
+   ]
   },
   {
    "spelling": "optimize",
@@ -6299,7 +7005,11 @@
     "optim",
     "ize"
    ],
-   "imageIdea": "a zigzag path straightening into the shortest line"
+   "imageIdea": "a zigzag path straightening into the shortest line",
+   "slots": [
+    "the robot path|로봇 경로를",
+    "the code|코드를"
+   ]
   },
   {
    "spelling": "normalize",
@@ -6318,7 +7028,11 @@
     "normal",
     "ize"
    ],
-   "imageIdea": "messy bars of different heights lining up evenly"
+   "imageIdea": "messy bars of different heights lining up evenly",
+   "slots": [
+    "the data|데이터를",
+    "the values|값을"
+   ]
   },
   {
    "spelling": "initialize",
@@ -6338,7 +7052,11 @@
     "al",
     "ize"
    ],
-   "imageIdea": "a counter rolling back to zero at a start line"
+   "imageIdea": "a counter rolling back to zero at a start line",
+   "slots": [
+    "the variables|변수를",
+    "the counter|계수기를"
+   ]
   },
   {
    "spelling": "extension",
@@ -6359,7 +7077,11 @@
     "tens",
     "ion"
    ],
-   "imageIdea": "a cord stretching out longer"
+   "imageIdea": "a cord stretching out longer",
+   "slots": [
+    "use|쓴다",
+    "need|필요로 한다"
+   ]
   },
   {
    "spelling": "tension",
@@ -6378,7 +7100,11 @@
     "tens",
     "ion"
    ],
-   "imageIdea": "a belt pulled tight between two pulleys"
+   "imageIdea": "a belt pulled tight between two pulleys",
+   "slots": [
+    "adjust|조절한다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "extend",
@@ -6398,7 +7124,11 @@
     "ex_out",
     "tend"
    ],
-   "imageIdea": "a ruler stretching longer"
+   "imageIdea": "a ruler stretching longer",
+   "slots": [
+    "the deadline|마감을",
+    "the cable|케이블을"
+   ]
   },
   {
    "spelling": "conveyor",
@@ -6440,7 +7170,11 @@
     "vi",
     "ate"
    ],
-   "imageIdea": "a car leaving the road line on a graph"
+   "imageIdea": "a car leaving the road line on a graph",
+   "slots": [
+    "S:The value|값이",
+    "S:The robot|로봇이"
+   ]
   },
   {
    "spelling": "previous",
@@ -6460,7 +7194,11 @@
     "vi",
     "ous"
    ],
-   "imageIdea": "footprints earlier on a path"
+   "imageIdea": "footprints earlier on a path",
+   "slots": [
+    "The version|버전이",
+    "The result|결과가"
+   ]
   },
   {
    "spelling": "redundant",
@@ -6481,7 +7219,11 @@
     "und",
     "ant"
    ],
-   "imageIdea": "two identical power units side by side, one as backup"
+   "imageIdea": "two identical power units side by side, one as backup",
+   "slots": [
+    "The power supply|전원이",
+    "The code|코드가"
+   ]
   },
   {
    "spelling": "sequence",
@@ -6501,7 +7243,11 @@
     "sequ",
     "ence"
    ],
-   "imageIdea": "numbered blocks following each other in a line"
+   "imageIdea": "numbered blocks following each other in a line",
+   "slots": [
+    "check|확인한다",
+    "change|바꾼다"
+   ]
   },
   {
    "spelling": "execute",
@@ -6520,7 +7266,11 @@
     "ex_out",
     "ecute"
    ],
-   "imageIdea": "a play button starting a line of commands"
+   "imageIdea": "a play button starting a line of commands",
+   "slots": [
+    "the program|프로그램을",
+    "the command|명령을"
+   ]
   },
   {
    "spelling": "persistent",
@@ -6541,7 +7291,11 @@
     "sist",
     "ent"
    ],
-   "imageIdea": "a warning light still on through day and night"
+   "imageIdea": "a warning light still on through day and night",
+   "slots": [
+    "The error|오류가",
+    "The noise|소음이"
+   ]
   },
   {
    "spelling": "consistent",
@@ -6562,7 +7316,11 @@
     "sist",
     "ent"
    ],
-   "imageIdea": "a row of identical blocks standing firm"
+   "imageIdea": "a row of identical blocks standing firm",
+   "slots": [
+    "The format|형식이",
+    "The quality|품질이"
+   ]
   },
   {
    "spelling": "capacitor",
@@ -6621,7 +7379,11 @@
     "ver",
     "ify"
    ],
-   "imageIdea": "a magnifier over a document with a check stamp"
+   "imageIdea": "a magnifier over a document with a check stamp",
+   "slots": [
+    "the backup|백업을",
+    "the result|결과를"
+   ]
   },
   {
    "spelling": "validate",
@@ -6640,7 +7402,11 @@
     "valid",
     "ate"
    ],
-   "imageIdea": "a form field with a green check"
+   "imageIdea": "a form field with a green check",
+   "slots": [
+    "the input|입력을",
+    "the data|데이터를"
+   ]
   },
   {
    "spelling": "invalid",
@@ -6659,7 +7425,11 @@
     "in_not",
     "valid"
    ],
-   "imageIdea": "a ticket with a red stamp"
+   "imageIdea": "a ticket with a red stamp",
+   "slots": [
+    "The key|키가",
+    "The input|입력이"
+   ]
   },
   {
    "spelling": "simplify",
@@ -6679,7 +7449,11 @@
     "simpl",
     "ify"
    ],
-   "imageIdea": "a tangled line turning into a straight line"
+   "imageIdea": "a tangled line turning into a straight line",
+   "slots": [
+    "the wiring|배선을",
+    "the code|코드를"
+   ]
   },
   {
    "spelling": "specify",
@@ -6699,7 +7473,11 @@
     "spec",
     "ify"
    ],
-   "imageIdea": "a finger pointing to one exact part in a catalog"
+   "imageIdea": "a finger pointing to one exact part in a catalog",
+   "slots": [
+    "the part number|부품 번호를",
+    "the size|크기를"
+   ]
   },
   {
    "spelling": "modify",
@@ -6718,7 +7496,11 @@
     "mod",
     "ify"
    ],
-   "imageIdea": "a hand reshaping a clay block"
+   "imageIdea": "a hand reshaping a clay block",
+   "slots": [
+    "the program|프로그램을",
+    "the setting|설정을"
+   ]
   },
   {
    "spelling": "module",
@@ -6758,7 +7540,11 @@
     "not",
     "ify"
    ],
-   "imageIdea": "a bell ringing over a person's head"
+   "imageIdea": "a bell ringing over a person's head",
+   "slots": [
+    "the manager|관리자에게",
+    "the next shift|다음 근무조에게"
+   ]
   },
   {
    "spelling": "classify",
@@ -6778,7 +7564,11 @@
     "class",
     "ify"
    ],
-   "imageIdea": "parts sorted into labeled bins"
+   "imageIdea": "parts sorted into labeled bins",
+   "slots": [
+    "the defects|결함을",
+    "the parts|부품을"
+   ]
   },
   {
    "spelling": "identify",
@@ -6798,7 +7588,11 @@
     "ident",
     "ify"
    ],
-   "imageIdea": "a detective matching a fingerprint to a machine part"
+   "imageIdea": "a detective matching a fingerprint to a machine part",
+   "slots": [
+    "the cause|원인을",
+    "the problem|문제를"
+   ]
   },
   {
    "spelling": "reconnect",
@@ -6818,7 +7612,11 @@
     "re_again",
     "connect"
    ],
-   "imageIdea": "two cable ends clicking back together"
+   "imageIdea": "two cable ends clicking back together",
+   "slots": [
+    "the cable|케이블을",
+    "the network|네트워크를"
+   ]
   },
   {
    "spelling": "reinstall",
@@ -6837,7 +7635,11 @@
     "re_again",
     "install_word"
    ],
-   "imageIdea": "an app icon going back into a phone"
+   "imageIdea": "an app icon going back into a phone",
+   "slots": [
+    "the driver|드라이버를",
+    "the app|앱을"
+   ]
   },
   {
    "spelling": "rename",
@@ -6856,7 +7658,11 @@
     "re_again",
     "name"
    ],
-   "imageIdea": "a name tag being replaced on a folder"
+   "imageIdea": "a name tag being replaced on a folder",
+   "slots": [
+    "the file|파일 이름을",
+    "the folder|폴더 이름을"
+   ]
   },
   {
    "spelling": "repair",
@@ -6875,7 +7681,11 @@
     "re_again",
     "pair"
    ],
-   "imageIdea": "hands fixing a broken valve back into shape"
+   "imageIdea": "hands fixing a broken valve back into shape",
+   "slots": [
+    "the valve|밸브를",
+    "the pump|펌프를"
+   ]
   },
   {
    "spelling": "prepare",
@@ -6894,7 +7704,11 @@
     "pre_before",
     "pare"
    ],
-   "imageIdea": "tools neatly laid out before a job"
+   "imageIdea": "tools neatly laid out before a job",
+   "slots": [
+    "the tools|공구를",
+    "the report|보고서를"
+   ]
   },
   {
    "spelling": "separate",
@@ -6914,7 +7728,11 @@
     "par_ready",
     "ate"
    ],
-   "imageIdea": "two bins pulling apart metal and plastic pieces"
+   "imageIdea": "two bins pulling apart metal and plastic pieces",
+   "slots": [
+    "the waste|폐기물을",
+    "the parts|부품을"
+   ]
   },
   {
    "spelling": "inform",
@@ -6933,7 +7751,11 @@
     "in_into",
     "form"
    ],
-   "imageIdea": "a speech bubble shaping an idea in a head"
+   "imageIdea": "a speech bubble shaping an idea in a head",
+   "slots": [
+    "the next shift|다음 근무조에게",
+    "the manager|관리자에게"
+   ]
   },
   {
    "spelling": "deform",
@@ -6952,7 +7774,11 @@
     "de_remove",
     "form"
    ],
-   "imageIdea": "a round pipe squashed into an oval"
+   "imageIdea": "a round pipe squashed into an oval",
+   "slots": [
+    "S:The pipe|배관이",
+    "S:The plate|판이"
+   ]
   },
   {
    "spelling": "commit",
@@ -6971,7 +7797,11 @@
     "com_together",
     "mit"
    ],
-   "imageIdea": "changes being sent together into a safe box"
+   "imageIdea": "changes being sent together into a safe box",
+   "slots": [
+    "the changes|변경 사항을",
+    "the code|코드를"
+   ]
   },
   {
    "spelling": "omit",
@@ -6991,7 +7821,11 @@
     "o_toward",
     "mit"
    ],
-   "imageIdea": "a checklist with one step missing"
+   "imageIdea": "a checklist with one step missing",
+   "slots": [
+    "any step|어떤 단계를",
+    "the details|세부 사항을"
+   ]
   },
   {
    "spelling": "dismiss",
@@ -7010,7 +7844,11 @@
     "dis_apart",
     "miss"
    ],
-   "imageIdea": "a popup flying away from a screen"
+   "imageIdea": "a popup flying away from a screen",
+   "slots": [
+    "the alert|알림을",
+    "the popup|팝업을"
+   ]
   },
   {
    "spelling": "permission",
@@ -7031,7 +7869,11 @@
     "miss",
     "ion"
    ],
-   "imageIdea": "a gate opening for a person with a badge"
+   "imageIdea": "a gate opening for a person with a badge",
+   "slots": [
+    "need|필요로 한다",
+    "get|얻는다"
+   ]
   },
   {
    "spelling": "transmission",
@@ -7090,7 +7932,11 @@
     "pro_forward",
     "vide"
    ],
-   "imageIdea": "a hand offering a box ahead of time"
+   "imageIdea": "a hand offering a box ahead of time",
+   "slots": [
+    "spare parts|예비 부품을",
+    "support|지원을"
+   ]
   },
   {
    "spelling": "suspect",
@@ -7109,7 +7955,11 @@
     "su_under",
     "spect"
    ],
-   "imageIdea": "a person peeking up at a loose wire with narrow eyes"
+   "imageIdea": "a person peeking up at a loose wire with narrow eyes",
+   "slots": [
+    "a loose wire|느슨한 전선을",
+    "a leak|누설을"
+   ]
   },
   {
    "spelling": "detector",
@@ -7170,7 +8020,11 @@
     "press",
     "ure"
    ],
-   "imageIdea": "a hand pressing down on a gauge"
+   "imageIdea": "a hand pressing down on a gauge",
+   "slots": [
+    "check|확인한다",
+    "lower|낮춘다"
+   ]
   },
   {
    "spelling": "compressor",
@@ -7209,7 +8063,11 @@
     "main_hand",
     "tain"
    ],
-   "imageIdea": "two hands holding a thermometer level"
+   "imageIdea": "two hands holding a thermometer level",
+   "slots": [
+    "the temperature|온도를",
+    "the machines|기계를"
+   ]
   },
   {
    "spelling": "retain",
@@ -7229,7 +8087,11 @@
     "re_back",
     "tain"
    ],
-   "imageIdea": "a hand holding back papers from flying away"
+   "imageIdea": "a hand holding back papers from flying away",
+   "slots": [
+    "the logs|기록을",
+    "the heat|열을"
+   ]
   },
   {
    "spelling": "obtain",
@@ -7248,7 +8110,11 @@
     "ob_against",
     "tain"
    ],
-   "imageIdea": "a hand catching an approval stamp"
+   "imageIdea": "a hand catching an approval stamp",
+   "slots": [
+    "approval|승인을",
+    "the data|데이터를"
+   ]
   },
   {
    "spelling": "sustain",
@@ -7267,7 +8133,11 @@
     "sus_under",
     "tain"
    ],
-   "imageIdea": "a person holding up a heavy beam from below"
+   "imageIdea": "a person holding up a heavy beam from below",
+   "slots": [
+    "this speed|이 속도를",
+    "the quality|품질을"
+   ]
   },
   {
    "spelling": "attract",
@@ -7286,7 +8156,11 @@
     "at_to",
     "tract"
    ],
-   "imageIdea": "a magnet pulling iron chips toward it"
+   "imageIdea": "a magnet pulling iron chips toward it",
+   "slots": [
+    "iron chips|쇳가루를",
+    "dust|먼지를"
+   ]
   },
   {
    "spelling": "subtract",
@@ -7306,7 +8180,11 @@
     "sub_under",
     "tract"
    ],
-   "imageIdea": "a block being pulled down out of a stack"
+   "imageIdea": "a block being pulled down out of a stack",
+   "slots": [
+    "the weight|무게를",
+    "the cost|비용을"
+   ]
   },
   {
    "spelling": "abstract",
@@ -7325,7 +8203,11 @@
     "abs_away",
     "tract"
    ],
-   "imageIdea": "a simple shape pulled out of a complex picture"
+   "imageIdea": "a simple shape pulled out of a complex picture",
+   "slots": [
+    "The class|클래스가",
+    "The idea|아이디어가"
+   ]
   },
   {
    "spelling": "contract",
@@ -7344,7 +8226,11 @@
     "con_together",
     "tract"
    ],
-   "imageIdea": "two hands pulling a rope together over a paper"
+   "imageIdea": "two hands pulling a rope together over a paper",
+   "slots": [
+    "sign|서명한다",
+    "read|읽는다"
+   ]
   },
   {
    "spelling": "conclude",
@@ -7363,7 +8249,11 @@
     "con_together",
     "clude"
    ],
-   "imageIdea": "a report folder being closed with a final stamp"
+   "imageIdea": "a report folder being closed with a final stamp",
+   "slots": [
+    "the meeting|회의를",
+    "the report|보고서를"
+   ]
   },
   {
    "spelling": "transparent",
@@ -7383,7 +8273,11 @@
     "par_appear",
     "ent"
    ],
-   "imageIdea": "seeing a machine clearly through a clear cover"
+   "imageIdea": "seeing a machine clearly through a clear cover",
+   "slots": [
+    "The cover|덮개가",
+    "The pipe|관이"
+   ]
   },
   {
    "spelling": "revert",
@@ -7402,7 +8296,11 @@
     "re_back",
     "vert"
    ],
-   "imageIdea": "a timeline arrow turning back"
+   "imageIdea": "a timeline arrow turning back",
+   "slots": [
+    "the change|변경을",
+    "to the old version|예전 버전으로"
+   ]
   },
   {
    "spelling": "absorb",
@@ -7421,7 +8319,11 @@
     "ab_away",
     "sorb"
    ],
-   "imageIdea": "a sponge soaking up oil drops"
+   "imageIdea": "a sponge soaking up oil drops",
+   "slots": [
+    "the oil|기름을",
+    "the shock|충격을"
+   ]
   },
   {
    "spelling": "autonomous",
@@ -7441,7 +8343,11 @@
     "nom",
     "ous"
    ],
-   "imageIdea": "a robot driving itself with a rule book"
+   "imageIdea": "a robot driving itself with a rule book",
+   "slots": [
+    "The robot|로봇이",
+    "The vehicle|차량이"
+   ]
   },
   {
    "spelling": "autocomplete",
@@ -7479,7 +8385,11 @@
     "multi_many",
     "task"
    ],
-   "imageIdea": "one person juggling several task cards"
+   "imageIdea": "one person juggling several task cards",
+   "slots": [
+    "S:The OS|운영체제가",
+    "S:My phone|내 휴대폰이"
+   ]
   },
   {
    "spelling": "multiply",
@@ -7498,7 +8408,11 @@
     "multi_many",
     "ply"
    ],
-   "imageIdea": "a paper folded into many layers"
+   "imageIdea": "a paper folded into many layers",
+   "slots": [
+    "the numbers|숫자를",
+    "the length|길이를"
+   ]
   },
   {
    "spelling": "thermostat",
@@ -7537,7 +8451,11 @@
     "stat",
     "ic"
    ],
-   "imageIdea": "a tiny spark jumping from a finger to a board"
+   "imageIdea": "a tiny spark jumping from a finger to a board",
+   "slots": [
+    "prevent|막는다",
+    "remove|없앤다"
+   ]
   },
   {
    "spelling": "dehydrate",
@@ -7557,7 +8475,11 @@
     "hydr_water",
     "ate"
    ],
-   "imageIdea": "water drops leaving a material under heat"
+   "imageIdea": "water drops leaving a material under heat",
+   "slots": [
+    "the material|재료를",
+    "the food|음식을"
+   ]
   },
   {
    "spelling": "microcontroller",
@@ -7615,7 +8537,11 @@
     "od",
     "ic"
    ],
-   "imageIdea": "a calendar loop with check marks at regular spots"
+   "imageIdea": "a calendar loop with check marks at regular spots",
+   "slots": [
+    "The check|점검이",
+    "The backup|백업이"
+   ]
   },
   {
    "spelling": "method",
@@ -7634,7 +8560,11 @@
     "met_after",
     "hod"
    ],
-   "imageIdea": "footsteps following a clear path"
+   "imageIdea": "footsteps following a clear path",
+   "slots": [
+    "call|호출한다",
+    "write|작성한다"
+   ]
   },
   {
    "spelling": "system",
@@ -7654,7 +8584,11 @@
     "sy_together",
     "stem"
    ],
-   "imageIdea": "many parts standing together as one machine"
+   "imageIdea": "many parts standing together as one machine",
+   "slots": [
+    "restart|재시작한다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "symptom",
@@ -7673,7 +8607,11 @@
     "sym_together",
     "ptom"
    ],
-   "imageIdea": "a machine with a thermometer and a worried face"
+   "imageIdea": "a machine with a thermometer and a worried face",
+   "slots": [
+    "find|발견한다",
+    "describe|설명한다"
+   ]
   },
   {
    "spelling": "symbol",
@@ -7692,7 +8630,11 @@
     "sym_together",
     "bol"
    ],
-   "imageIdea": "two halves of a token fitting together"
+   "imageIdea": "two halves of a token fitting together",
+   "slots": [
+    "check|확인한다",
+    "draw|그린다"
+   ]
   },
   {
    "spelling": "parameter",
@@ -7712,7 +8654,11 @@
     "para_beside",
     "meter"
    ],
-   "imageIdea": "sliders beside a machine adjusting values"
+   "imageIdea": "sliders beside a machine adjusting values",
+   "slots": [
+    "change|바꾼다",
+    "check|확인한다"
+   ]
   },
   {
    "spelling": "parallel",
@@ -7732,7 +8678,11 @@
     "para_beside",
     "allel"
    ],
-   "imageIdea": "two straight lines running side by side"
+   "imageIdea": "two straight lines running side by side",
+   "slots": [
+    "+The lines|선들이",
+    "The process|처리가"
+   ]
   },
   {
    "spelling": "diagram",
@@ -7752,7 +8702,11 @@
     "dia_through",
     "gram"
    ],
-   "imageIdea": "a clear wiring drawing on paper"
+   "imageIdea": "a clear wiring drawing on paper",
+   "slots": [
+    "draw|그린다",
+    "follow|따른다"
+   ]
   },
   {
    "spelling": "program",
@@ -7771,7 +8725,11 @@
     "pro_forward",
     "gram"
    ],
-   "imageIdea": "a written list of steps that a robot follows"
+   "imageIdea": "a written list of steps that a robot follows",
+   "slots": [
+    "run|실행한다",
+    "write|작성한다"
+   ]
   },
   {
    "spelling": "hexagon",
@@ -7847,7 +8805,11 @@
     "dict",
     "ive"
    ],
-   "imageIdea": "a gauge with a crystal ball showing a future warning"
+   "imageIdea": "a gauge with a crystal ball showing a future warning",
+   "slots": [
+    "The model|모델이",
+    "The system|시스템이"
+   ]
   },
   {
    "spelling": "contradict",
@@ -7866,7 +8828,11 @@
     "contra_against",
     "dict"
    ],
-   "imageIdea": "two speech bubbles pointing opposite ways"
+   "imageIdea": "two speech bubbles pointing opposite ways",
+   "slots": [
+    "the report|보고서와",
+    "the data|데이터와"
+   ]
   },
   {
    "spelling": "microwave",
@@ -7959,7 +8925,11 @@
     "ex_out",
     "pire"
    ],
-   "imageIdea": "a calendar breathing out its last breath on a date"
+   "imageIdea": "a calendar breathing out its last breath on a date",
+   "slots": [
+    "S:The license|라이선스가",
+    "S:The password|비밀번호가"
+   ]
   },
   {
    "spelling": "unbalanced",
@@ -7979,7 +8949,11 @@
     "balance",
     "ed"
    ],
-   "imageIdea": "a seesaw tilted with weights on one side"
+   "imageIdea": "a seesaw tilted with weights on one side",
+   "slots": [
+    "The fan|팬이",
+    "The wheel|바퀴가"
+   ]
   }
  ]
 }
