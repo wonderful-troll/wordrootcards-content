@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2144,7 +2144,8 @@
     "report|보고한다",
     "find|발견한다"
    ],
-   "pronKo": "맬**펑**션"
+   "pronKo": "맬**펑**션",
+   "hasImage": true
   },
   {
    "spelling": "inspect",
@@ -2168,7 +2169,8 @@
     "the conveyor|컨베이어를",
     "the pump|펌프를"
    ],
-   "pronKo": "인**스펙**트"
+   "pronKo": "인**스펙**트",
+   "hasImage": true
   },
   {
    "spelling": "replace",
@@ -2192,7 +2194,8 @@
     "the fuse|퓨즈를",
     "the filter|필터를"
    ],
-   "pronKo": "리**플레**이스"
+   "pronKo": "리**플레**이스",
+   "hasImage": true
   },
   {
    "spelling": "interrupt",
