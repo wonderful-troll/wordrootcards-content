@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "morphemes": [
   {
    "key": "ab_away",
@@ -1561,6 +1561,538 @@
    "kind": "suffix",
    "meaningKo": "~의, ~에 관한",
    "explanationKo": "명사 뒤에 붙어 형용사를 만들어요."
+  },
+  {
+   "key": "se_apart",
+   "form": "se-",
+   "kind": "prefix",
+   "meaningKo": "따로, 떼어",
+   "explanationKo": "라틴어 se-(따로). secret(따로 떼어 둔 것 → 비밀)."
+  },
+  {
+   "key": "abs_away",
+   "form": "abs-",
+   "kind": "prefix",
+   "meaningKo": "떨어져, 떼어",
+   "explanationKo": "ab-가 t, c 앞에서 abs-로 바뀐 모양이에요."
+  },
+  {
+   "key": "at_to",
+   "form": "at-",
+   "kind": "prefix",
+   "meaningKo": "~쪽으로",
+   "explanationKo": "ad-가 t 앞에서 at-으로 바뀐 모양이에요."
+  },
+  {
+   "key": "o_toward",
+   "form": "o-",
+   "kind": "prefix",
+   "meaningKo": "~을 향해, 막아서",
+   "explanationKo": "ob-가 m 앞에서 o-로 줄어든 모양이에요."
+  },
+  {
+   "key": "su_under",
+   "form": "su-",
+   "kind": "prefix",
+   "meaningKo": "아래에서",
+   "explanationKo": "sub-가 s 앞에서 su-로 줄어든 모양이에요."
+  },
+  {
+   "key": "contra_against",
+   "form": "contra-",
+   "kind": "prefix",
+   "meaningKo": "반대로, 맞서",
+   "explanationKo": "라틴어 contra(반대로). counter-와 같은 뿌리예요."
+  },
+  {
+   "key": "para_beside",
+   "form": "para-",
+   "kind": "prefix",
+   "meaningKo": "나란히, 곁에",
+   "explanationKo": "그리스어 para(곁에). parachute의 para와는 다른 말이에요."
+  },
+  {
+   "key": "sy_together",
+   "form": "sy-",
+   "kind": "prefix",
+   "meaningKo": "함께",
+   "explanationKo": "syn-이 s 앞에서 sy-로 줄어든 모양이에요."
+  },
+  {
+   "key": "sym_together",
+   "form": "sym-",
+   "kind": "prefix",
+   "meaningKo": "함께",
+   "explanationKo": "syn-이 b, p, m 앞에서 sym-으로 바뀐 모양이에요."
+  },
+  {
+   "key": "met_after",
+   "form": "met-",
+   "kind": "prefix",
+   "meaningKo": "뒤따라, 좇아",
+   "explanationKo": "그리스어 meta(뒤에, 따라서)가 모음 앞에서 met-으로 줄어든 모양이에요."
+  },
+  {
+   "key": "hex_six",
+   "form": "hex-",
+   "kind": "prefix",
+   "meaningKo": "여섯",
+   "explanationKo": "그리스어 hex(여섯)."
+  },
+  {
+   "key": "kilo_thousand",
+   "form": "kilo-",
+   "kind": "prefix",
+   "meaningKo": "천(1,000)",
+   "explanationKo": "그리스어 khilioi(천)."
+  },
+  {
+   "key": "milli_thousandth",
+   "form": "milli-",
+   "kind": "prefix",
+   "meaningKo": "천분의 1",
+   "explanationKo": "라틴어 mille(천)에서 왔고, 단위 앞에서는 '1,000분의 1'이에요."
+  },
+  {
+   "key": "red_again",
+   "form": "red-",
+   "kind": "prefix",
+   "meaningKo": "다시, 되돌아",
+   "explanationKo": "re-가 모음 앞에서 red-로 바뀐 모양이에요."
+  },
+  {
+   "key": "time",
+   "form": "time",
+   "kind": "root",
+   "meaningKo": "시간",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "write",
+   "form": "write",
+   "kind": "root",
+   "meaningKo": "쓰다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "ride",
+   "form": "ride",
+   "kind": "root",
+   "meaningKo": "올라타다",
+   "explanationKo": "그 자체로 쓰이는 단어예요. 위에 올라타서 누른다는 느낌이에요."
+  },
+  {
+   "key": "haul",
+   "form": "haul",
+   "kind": "root",
+   "meaningKo": "끌다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "lap",
+   "form": "lap",
+   "kind": "root",
+   "meaningKo": "접힌 부분, 겹침",
+   "explanationKo": "옛 영어 læppa(옷자락)."
+  },
+  {
+   "key": "let",
+   "form": "let",
+   "kind": "root",
+   "meaningKo": "내보내다, 두다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "source",
+   "form": "source",
+   "kind": "root",
+   "meaningKo": "원천, 출처",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "estimate",
+   "form": "estimate",
+   "kind": "root",
+   "meaningKo": "어림잡다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "control",
+   "form": "control",
+   "kind": "root",
+   "meaningKo": "제어하다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "cool",
+   "form": "cool",
+   "kind": "root",
+   "meaningKo": "식히다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "count",
+   "form": "count",
+   "kind": "root",
+   "meaningKo": "세다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "minim",
+   "form": "minim",
+   "kind": "root",
+   "meaningKo": "가장 작은",
+   "explanationKo": "라틴어 minimus(가장 작은)."
+  },
+  {
+   "key": "maxim",
+   "form": "maxim",
+   "kind": "root",
+   "meaningKo": "가장 큰",
+   "explanationKo": "라틴어 maximus(가장 큰)."
+  },
+  {
+   "key": "optim",
+   "form": "optim",
+   "kind": "root",
+   "meaningKo": "가장 좋은",
+   "explanationKo": "라틴어 optimus(가장 좋은)."
+  },
+  {
+   "key": "initi",
+   "form": "initi",
+   "kind": "root",
+   "meaningKo": "시작",
+   "explanationKo": "라틴어 initium(시작)."
+  },
+  {
+   "key": "tens",
+   "form": "tens",
+   "kind": "root",
+   "meaningKo": "당기다, 늘이다",
+   "explanationKo": "라틴어 tendere/tensus(늘이다)."
+  },
+  {
+   "key": "tend",
+   "form": "tend",
+   "kind": "root",
+   "meaningKo": "늘이다, 뻗다",
+   "explanationKo": "tens와 같은 라틴어 tendere(늘이다)에서 왔어요."
+  },
+  {
+   "key": "vey",
+   "form": "vey",
+   "kind": "root",
+   "meaningKo": "길",
+   "explanationKo": "라틴어 via(길)가 프랑스어를 거쳐 바뀐 모양이에요."
+  },
+  {
+   "key": "vi",
+   "form": "vi",
+   "kind": "root",
+   "meaningKo": "길",
+   "explanationKo": "라틴어 via(길)."
+  },
+  {
+   "key": "und",
+   "form": "und",
+   "kind": "root",
+   "meaningKo": "물결",
+   "explanationKo": "라틴어 unda(물결)."
+  },
+  {
+   "key": "sequ",
+   "form": "sequ",
+   "kind": "root",
+   "meaningKo": "따라가다",
+   "explanationKo": "라틴어 sequi(따르다). second(뒤따르는 → 두 번째)."
+  },
+  {
+   "key": "ecute",
+   "form": "ecute",
+   "kind": "root",
+   "meaningKo": "따라가다",
+   "explanationKo": "sequ(따르다)가 ex- 뒤에서 바뀐 모양이에요."
+  },
+  {
+   "key": "capac",
+   "form": "capac",
+   "kind": "root",
+   "meaningKo": "담을 수 있는",
+   "explanationKo": "라틴어 capax(많이 담는). capture(붙잡다)와 같은 뿌리예요."
+  },
+  {
+   "key": "ver",
+   "form": "ver",
+   "kind": "root",
+   "meaningKo": "참된",
+   "explanationKo": "라틴어 verus(참된). very(정말)도 같은 뿌리예요."
+  },
+  {
+   "key": "valid",
+   "form": "valid",
+   "kind": "root",
+   "meaningKo": "유효한",
+   "explanationKo": "그 자체로 쓰이는 단어예요. 라틴어 validus(힘센)."
+  },
+  {
+   "key": "simpl",
+   "form": "simpl",
+   "kind": "root",
+   "meaningKo": "단순한",
+   "explanationKo": "simple(단순한)에서 e가 빠진 모양이에요."
+  },
+  {
+   "key": "spec",
+   "form": "spec",
+   "kind": "root",
+   "meaningKo": "보다, 종류",
+   "explanationKo": "라틴어 specere(보다), species(종류)."
+  },
+  {
+   "key": "mod",
+   "form": "mod",
+   "kind": "root",
+   "meaningKo": "틀, 방식",
+   "explanationKo": "라틴어 modus(척도, 방식). mode(모드)."
+  },
+  {
+   "key": "not",
+   "form": "not",
+   "kind": "root",
+   "meaningKo": "알다",
+   "explanationKo": "라틴어 notus(알려진). note(메모)."
+  },
+  {
+   "key": "class",
+   "form": "class",
+   "kind": "root",
+   "meaningKo": "종류, 등급",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "ident",
+   "form": "ident",
+   "kind": "root",
+   "meaningKo": "같은",
+   "explanationKo": "라틴어 idem(같은 것)."
+  },
+  {
+   "key": "name",
+   "form": "name",
+   "kind": "root",
+   "meaningKo": "이름",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "pair",
+   "form": "pair",
+   "kind": "root",
+   "meaningKo": "준비하다, 갖추다",
+   "explanationKo": "라틴어 parare(준비하다)가 프랑스어를 거쳐 바뀐 모양이에요. '짝'의 pair와는 다른 말이에요."
+  },
+  {
+   "key": "pare",
+   "form": "pare",
+   "kind": "root",
+   "meaningKo": "준비하다",
+   "explanationKo": "라틴어 parare(준비하다)."
+  },
+  {
+   "key": "par_ready",
+   "form": "par",
+   "kind": "root",
+   "meaningKo": "준비하다, 마련하다",
+   "explanationKo": "라틴어 parare(준비하다)."
+  },
+  {
+   "key": "par_appear",
+   "form": "par",
+   "kind": "root",
+   "meaningKo": "보이다, 나타나다",
+   "explanationKo": "라틴어 parere(나타나다). '준비하다'의 par와 모양은 같지만 다른 조각이에요."
+  },
+  {
+   "key": "miss",
+   "form": "miss",
+   "kind": "root",
+   "meaningKo": "보내다",
+   "explanationKo": "mit(보내다)와 같은 라틴어 mittere의 다른 모양이에요."
+  },
+  {
+   "key": "duit",
+   "form": "duit",
+   "kind": "root",
+   "meaningKo": "이끌다",
+   "explanationKo": "duct(이끌다)가 프랑스어를 거쳐 바뀐 모양이에요."
+  },
+  {
+   "key": "vide",
+   "form": "vide",
+   "kind": "root",
+   "meaningKo": "보다",
+   "explanationKo": "라틴어 videre(보다). video(나는 본다)."
+  },
+  {
+   "key": "sorb",
+   "form": "sorb",
+   "kind": "root",
+   "meaningKo": "빨아들이다",
+   "explanationKo": "라틴어 sorbere(빨아들이다)."
+  },
+  {
+   "key": "nom",
+   "form": "nom",
+   "kind": "root",
+   "meaningKo": "법칙, 규칙",
+   "explanationKo": "그리스어 nomos(법)."
+  },
+  {
+   "key": "complete",
+   "form": "complete",
+   "kind": "root",
+   "meaningKo": "완성하다",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "task",
+   "form": "task",
+   "kind": "root",
+   "meaningKo": "일, 작업",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "stat",
+   "form": "stat",
+   "kind": "root",
+   "meaningKo": "서 있다, 멈춰 있다",
+   "explanationKo": "그리스어·라틴어 sta-(서다). stand(서다)와 같은 뿌리예요."
+  },
+  {
+   "key": "phone",
+   "form": "phone",
+   "kind": "root",
+   "meaningKo": "소리",
+   "explanationKo": "그리스어 phōnē(소리). telephone(멀리서 오는 소리)."
+  },
+  {
+   "key": "od",
+   "form": "od",
+   "kind": "root",
+   "meaningKo": "길",
+   "explanationKo": "그리스어 hodos(길)."
+  },
+  {
+   "key": "hod",
+   "form": "hod",
+   "kind": "root",
+   "meaningKo": "길",
+   "explanationKo": "od와 같은 그리스어 hodos(길)."
+  },
+  {
+   "key": "stem",
+   "form": "stem",
+   "kind": "root",
+   "meaningKo": "세우다",
+   "explanationKo": "그리스어 histanai(세우다)에서 온 모양이에요."
+  },
+  {
+   "key": "ptom",
+   "form": "ptom",
+   "kind": "root",
+   "meaningKo": "떨어지다, 일어나다",
+   "explanationKo": "그리스어 piptein(떨어지다)."
+  },
+  {
+   "key": "bol",
+   "form": "bol",
+   "kind": "root",
+   "meaningKo": "던지다",
+   "explanationKo": "그리스어 ballein(던지다). ball(공)과 먼 친척이에요."
+  },
+  {
+   "key": "allel",
+   "form": "allel",
+   "kind": "root",
+   "meaningKo": "서로",
+   "explanationKo": "그리스어 allēlōn(서로)."
+  },
+  {
+   "key": "gram",
+   "form": "gram",
+   "kind": "root",
+   "meaningKo": "쓴 것, 그린 것",
+   "explanationKo": "그리스어 gramma(쓴 것). grammar(문법)."
+  },
+  {
+   "key": "gon",
+   "form": "gon",
+   "kind": "root",
+   "meaningKo": "각, 모서리",
+   "explanationKo": "그리스어 gōnia(각). polygon(다각형)."
+  },
+  {
+   "key": "wave",
+   "form": "wave",
+   "kind": "root",
+   "meaningKo": "파동, 물결",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "pire",
+   "form": "pire",
+   "kind": "root",
+   "meaningKo": "숨 쉬다",
+   "explanationKo": "라틴어 spirare(숨 쉬다)에서 s가 빠진 모양이에요. spirit(숨 → 정신)."
+  },
+  {
+   "key": "balance",
+   "form": "balance",
+   "kind": "root",
+   "meaningKo": "균형",
+   "explanationKo": "그 자체로 쓰이는 단어예요."
+  },
+  {
+   "key": "ence",
+   "form": "-ence",
+   "kind": "suffix",
+   "meaningKo": "~한 상태, ~하는 것",
+   "explanationKo": "-ance와 같은 뜻이에요."
+  },
+  {
+   "key": "ule",
+   "form": "-ule",
+   "kind": "suffix",
+   "meaningKo": "작은 것",
+   "explanationKo": "명사 뒤에 붙어 '작은 ~'을 만들어요. capsule(작은 상자)."
+  },
+  {
+   "key": "ous",
+   "form": "-ous",
+   "kind": "suffix",
+   "meaningKo": "~한 성질의",
+   "explanationKo": "명사 뒤에 붙어 형용사를 만들어요. dangerous(위험한)."
+  },
+  {
+   "key": "ity",
+   "form": "-ity",
+   "kind": "suffix",
+   "meaningKo": "~한 성질, ~함",
+   "explanationKo": "형용사를 명사로 만들어요. quality(질)."
+  },
+  {
+   "key": "ant",
+   "form": "-ant",
+   "kind": "suffix",
+   "meaningKo": "~하는 (상태의)",
+   "explanationKo": "-ent와 같은 뜻이에요."
+  },
+  {
+   "key": "vert",
+   "form": "vert",
+   "kind": "root",
+   "meaningKo": "돌리다",
+   "explanationKo": "vers(돌리다)와 같은 라틴어 vertere에서 왔어요. convert(바꾸다)."
   }
  ],
  "words": [
@@ -5497,6 +6029,1957 @@
     "al"
    ],
    "imageIdea": "a wire end screwed into a terminal block"
+  },
+  {
+   "spelling": "overtime",
+   "meaningKo": "잔업, 초과 근무",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "overtime",
+   "placeholderSymbol": "clock.badge.exclamationmark",
+   "exampleEn": "I worked overtime yesterday.",
+   "exampleKo": "나는 어제 잔업을 했다.",
+   "breakdownKo": "정해진 시간(time)을 넘어선(over-) → 잔업",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "over_too",
+    "time"
+   ],
+   "imageIdea": "a worker under a moon while the clock passes closing time"
+  },
+  {
+   "spelling": "overhaul",
+   "meaningKo": "분해 점검하다; 오버홀",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "overhaul",
+   "placeholderSymbol": "wrench.and.screwdriver",
+   "exampleEn": "We overhaul the compressor every year.",
+   "exampleKo": "매년 압축기를 분해 점검한다.",
+   "breakdownKo": "전체를 넘겨(over-) 끌어내다(haul) → 다 뜯어 점검하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "over_too",
+    "haul"
+   ],
+   "imageIdea": "a machine fully opened with all parts laid out"
+  },
+  {
+   "spelling": "overwrite",
+   "meaningKo": "덮어쓰다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "overwrite",
+   "placeholderSymbol": "doc.on.doc",
+   "exampleEn": "Don't overwrite the backup file.",
+   "exampleKo": "백업 파일을 덮어쓰지 마세요.",
+   "breakdownKo": "위에(over-) 다시 쓰다(write) → 덮어쓰다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "over_too",
+    "write"
+   ],
+   "imageIdea": "a page being written over another page"
+  },
+  {
+   "spelling": "override",
+   "meaningKo": "무시하고 우선하다, 수동 조작",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "override",
+   "placeholderSymbol": "hand.raised.fill",
+   "exampleEn": "The operator can override the setting.",
+   "exampleKo": "작업자가 설정을 무시하고 바꿀 수 있다.",
+   "breakdownKo": "위에(over-) 올라타다(ride) → 덮어 누르다",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "over_too",
+    "ride"
+   ],
+   "imageIdea": "a big hand pressing down over an automatic switch"
+  },
+  {
+   "spelling": "overlap",
+   "meaningKo": "겹치다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "overlap",
+   "placeholderSymbol": "square.on.square",
+   "exampleEn": "The two schedules overlap.",
+   "exampleKo": "두 일정이 겹친다.",
+   "breakdownKo": "위로(over-) 접혀 겹치다(lap) → 겹치다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "over_too",
+    "lap"
+   ],
+   "imageIdea": "two cards partly overlapping"
+  },
+  {
+   "spelling": "outlet",
+   "meaningKo": "콘센트, 배출구",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "outlet",
+   "placeholderSymbol": "poweroutlet.type.b",
+   "exampleEn": "Plug it into the outlet.",
+   "exampleKo": "콘센트에 꽂으세요.",
+   "breakdownKo": "밖으로(out-) 내보내는 곳(let) → 출구, 콘센트",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "out_outside",
+    "let"
+   ],
+   "imageIdea": "electricity coming out of a wall socket"
+  },
+  {
+   "spelling": "outsource",
+   "meaningKo": "외주를 주다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "outsource",
+   "placeholderSymbol": "person.2.badge.gearshape",
+   "exampleEn": "We outsource the painting work.",
+   "exampleKo": "도장 작업은 외주를 준다.",
+   "breakdownKo": "원천(source)을 밖으로(out-) → 외부에 맡기다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "out_outside",
+    "source"
+   ],
+   "imageIdea": "a box of work handed out through a door to another company"
+  },
+  {
+   "spelling": "underestimate",
+   "meaningKo": "과소평가하다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "underestimate",
+   "placeholderSymbol": "chart.bar.xaxis",
+   "exampleEn": "Don't underestimate small leaks.",
+   "exampleKo": "작은 누설을 과소평가하지 마세요.",
+   "breakdownKo": "모자라게(under-) 어림잡다(estimate) → 과소평가하다",
+   "tags": [
+    "설비 유지보수",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "under_below",
+    "estimate"
+   ],
+   "imageIdea": "a tiny drip that grows into a puddle behind a person"
+  },
+  {
+   "spelling": "timer",
+   "meaningKo": "타이머",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "timer",
+   "placeholderSymbol": "timer",
+   "exampleEn": "Set the timer to ten seconds.",
+   "exampleKo": "타이머를 10초로 맞추세요.",
+   "breakdownKo": "시간(time)을 재는 장치(-er) → 타이머",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "time",
+    "er"
+   ],
+   "imageIdea": "a stopwatch ticking"
+  },
+  {
+   "spelling": "controller",
+   "meaningKo": "제어기, 컨트롤러",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "controller",
+   "placeholderSymbol": "cpu.fill",
+   "exampleEn": "Reset the controller first.",
+   "exampleKo": "먼저 제어기를 리셋하세요.",
+   "breakdownKo": "제어하는(control) 장치(-er) → 제어기",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "control",
+    "er"
+   ],
+   "imageIdea": "a control box with wires to motors"
+  },
+  {
+   "spelling": "heater",
+   "meaningKo": "히터, 가열기",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "heater",
+   "placeholderSymbol": "heater.vertical",
+   "exampleEn": "Turn off the heater after work.",
+   "exampleKo": "작업 후 히터를 끄세요.",
+   "breakdownKo": "데우는(heat) 장치(-er) → 히터",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "heat",
+    "er"
+   ],
+   "imageIdea": "a glowing heater warming a pipe"
+  },
+  {
+   "spelling": "minimize",
+   "meaningKo": "최소화하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "minimize",
+   "placeholderSymbol": "arrow.down.right.and.arrow.up.left",
+   "exampleEn": "We must minimize downtime.",
+   "exampleKo": "정지 시간을 최소화해야 한다.",
+   "breakdownKo": "가장 작게(minim) 만들다(-ize) → 최소화하다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "minim",
+    "ize"
+   ],
+   "imageIdea": "a big block shrinking into a tiny block"
+  },
+  {
+   "spelling": "maximize",
+   "meaningKo": "최대화하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "maximize",
+   "placeholderSymbol": "arrow.up.left.and.arrow.down.right",
+   "exampleEn": "Maximize the window on the screen.",
+   "exampleKo": "화면에서 창을 최대화하세요.",
+   "breakdownKo": "가장 크게(maxim) 만들다(-ize) → 최대화하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "maxim",
+    "ize"
+   ],
+   "imageIdea": "a small window stretching to fill a screen"
+  },
+  {
+   "spelling": "optimize",
+   "meaningKo": "최적화하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "optimize",
+   "placeholderSymbol": "slider.horizontal.below.square.filled.and.square",
+   "exampleEn": "Optimize the robot path.",
+   "exampleKo": "로봇 경로를 최적화하세요.",
+   "breakdownKo": "가장 좋게(optim) 만들다(-ize) → 최적화하다",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "optim",
+    "ize"
+   ],
+   "imageIdea": "a zigzag path straightening into the shortest line"
+  },
+  {
+   "spelling": "normalize",
+   "meaningKo": "정규화하다, 정상화하다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "normalize",
+   "placeholderSymbol": "equal.circle",
+   "exampleEn": "Normalize the data before saving.",
+   "exampleKo": "저장 전에 데이터를 정규화하세요.",
+   "breakdownKo": "보통(normal)으로 만들다(-ize) → 정규화하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "normal",
+    "ize"
+   ],
+   "imageIdea": "messy bars of different heights lining up evenly"
+  },
+  {
+   "spelling": "initialize",
+   "meaningKo": "초기화하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "initialize",
+   "placeholderSymbol": "restart.circle",
+   "exampleEn": "Initialize the variables first.",
+   "exampleKo": "먼저 변수를 초기화하세요.",
+   "breakdownKo": "시작(initi)의(-al) 상태로 만들다(-ize) → 초기화하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "initi",
+    "al",
+    "ize"
+   ],
+   "imageIdea": "a counter rolling back to zero at a start line"
+  },
+  {
+   "spelling": "extension",
+   "meaningKo": "연장, 확장; 내선",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "extension",
+   "placeholderSymbol": "cable.coaxial",
+   "exampleEn": "Use an extension cord.",
+   "exampleKo": "연장선을 쓰세요.",
+   "breakdownKo": "밖으로(ex-) 늘인(tens) 것(-ion) → 연장",
+   "tags": [
+    "설비 유지보수",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "ex_out",
+    "tens",
+    "ion"
+   ],
+   "imageIdea": "a cord stretching out longer"
+  },
+  {
+   "spelling": "tension",
+   "meaningKo": "장력, 긴장",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "tension",
+   "placeholderSymbol": "arrow.left.and.right.righttriangle.left.righttriangle.right",
+   "exampleEn": "Adjust the belt tension.",
+   "exampleKo": "벨트 장력을 조절하세요.",
+   "breakdownKo": "당긴(tens) 상태(-ion) → 장력",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "tens",
+    "ion"
+   ],
+   "imageIdea": "a belt pulled tight between two pulleys"
+  },
+  {
+   "spelling": "extend",
+   "meaningKo": "늘이다, 연장하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "extend",
+   "placeholderSymbol": "arrow.left.and.right.square",
+   "exampleEn": "Extend the deadline by a week.",
+   "exampleKo": "마감을 일주일 연장하세요.",
+   "breakdownKo": "밖으로(ex-) 늘이다(tend) → 연장하다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "ex_out",
+    "tend"
+   ],
+   "imageIdea": "a ruler stretching longer"
+  },
+  {
+   "spelling": "conveyor",
+   "meaningKo": "컨베이어",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "conveyor",
+   "placeholderSymbol": "arrow.right.circle",
+   "exampleEn": "The conveyor stopped suddenly.",
+   "exampleKo": "컨베이어가 갑자기 멈췄다.",
+   "breakdownKo": "함께(con-) 길(vey)로 나르는 장치(-or) → 컨베이어",
+   "tags": [
+    "자동화·제어",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "con_together",
+    "vey",
+    "or"
+   ],
+   "imageIdea": "a conveyor belt carrying boxes along a road"
+  },
+  {
+   "spelling": "deviate",
+   "meaningKo": "벗어나다, 편차가 생기다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "deviate",
+   "placeholderSymbol": "point.topleft.down.to.point.bottomright.curvepath",
+   "exampleEn": "The value deviated from the target.",
+   "exampleKo": "값이 목표에서 벗어났다.",
+   "breakdownKo": "길(vi)에서 떨어져(de-) 나가다(-ate) → 벗어나다",
+   "tags": [
+    "자동화·제어",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "de_remove",
+    "vi",
+    "ate"
+   ],
+   "imageIdea": "a car leaving the road line on a graph"
+  },
+  {
+   "spelling": "previous",
+   "meaningKo": "이전의",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "previous",
+   "placeholderSymbol": "backward.end",
+   "exampleEn": "Go back to the previous screen.",
+   "exampleKo": "이전 화면으로 돌아가세요.",
+   "breakdownKo": "길(vi)의 앞쪽(pre-)에 있는(-ous) → 이전의",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "pre_before",
+    "vi",
+    "ous"
+   ],
+   "imageIdea": "footprints earlier on a path"
+  },
+  {
+   "spelling": "redundant",
+   "meaningKo": "이중화된, 중복된",
+   "partOfSpeech": "adjective",
+   "level": 4,
+   "imageName": "redundant",
+   "placeholderSymbol": "square.stack",
+   "exampleEn": "We use redundant power supplies.",
+   "exampleKo": "우리는 이중화된 전원을 쓴다.",
+   "breakdownKo": "다시(red-) 물결(und)쳐 넘치는(-ant) → 남아도는, 예비의",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "red_again",
+    "und",
+    "ant"
+   ],
+   "imageIdea": "two identical power units side by side, one as backup"
+  },
+  {
+   "spelling": "sequence",
+   "meaningKo": "순서, 시퀀스",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "sequence",
+   "placeholderSymbol": "list.number",
+   "exampleEn": "Check the start sequence.",
+   "exampleKo": "시작 순서를 확인하세요.",
+   "breakdownKo": "따라가는(sequ) 것(-ence) → 순서",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "sequ",
+    "ence"
+   ],
+   "imageIdea": "numbered blocks following each other in a line"
+  },
+  {
+   "spelling": "execute",
+   "meaningKo": "실행하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "execute",
+   "placeholderSymbol": "play.rectangle",
+   "exampleEn": "Execute the program step by step.",
+   "exampleKo": "프로그램을 한 단계씩 실행하세요.",
+   "breakdownKo": "끝까지(ex-) 따라가다(ecute) → 해내다, 실행하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "ex_out",
+    "ecute"
+   ],
+   "imageIdea": "a play button starting a line of commands"
+  },
+  {
+   "spelling": "persistent",
+   "meaningKo": "지속되는, 끈질긴",
+   "partOfSpeech": "adjective",
+   "level": 4,
+   "imageName": "persistent",
+   "placeholderSymbol": "arrow.clockwise.icloud",
+   "exampleEn": "The error is persistent.",
+   "exampleKo": "오류가 계속된다.",
+   "breakdownKo": "끝까지(per-) 버티고 서 있는(sist, -ent) → 지속되는",
+   "tags": [
+    "프로그래밍",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "per_through",
+    "sist",
+    "ent"
+   ],
+   "imageIdea": "a warning light still on through day and night"
+  },
+  {
+   "spelling": "consistent",
+   "meaningKo": "일관된",
+   "partOfSpeech": "adjective",
+   "level": 3,
+   "imageName": "consistent",
+   "placeholderSymbol": "equal.square.fill",
+   "exampleEn": "Keep the format consistent.",
+   "exampleKo": "형식을 일관되게 유지하세요.",
+   "breakdownKo": "함께(con-) 버티고 서 있는(sist, -ent) → 흔들림 없는",
+   "tags": [
+    "프로그래밍",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "con_together",
+    "sist",
+    "ent"
+   ],
+   "imageIdea": "a row of identical blocks standing firm"
+  },
+  {
+   "spelling": "capacitor",
+   "meaningKo": "커패시터, 축전기",
+   "partOfSpeech": "noun",
+   "level": 4,
+   "imageName": "capacitor",
+   "placeholderSymbol": "battery.25percent",
+   "exampleEn": "The capacitor is swollen.",
+   "exampleKo": "커패시터가 부풀어 있다.",
+   "breakdownKo": "담을 수 있는(capac) 장치(-or)… 전기를 담아 두는 부품",
+   "tags": [
+    "자동화·제어",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "capac",
+    "or"
+   ],
+   "imageIdea": "a small cylinder storing sparks inside like a jar"
+  },
+  {
+   "spelling": "capacity",
+   "meaningKo": "용량, 능력",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "capacity",
+   "placeholderSymbol": "gauge.with.dots.needle.67percent",
+   "exampleEn": "The tank capacity is 500 liters.",
+   "exampleKo": "탱크 용량은 500리터다.",
+   "breakdownKo": "담을 수 있는(capac) 정도(-ity) → 용량",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "capac",
+    "ity"
+   ],
+   "imageIdea": "a tank with a level scale up to full"
+  },
+  {
+   "spelling": "verify",
+   "meaningKo": "검증하다, 확인하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "verify",
+   "placeholderSymbol": "checkmark.shield",
+   "exampleEn": "Verify the backup before deleting.",
+   "exampleKo": "삭제 전에 백업을 확인하세요.",
+   "breakdownKo": "참되게(ver) 만들다(-ify) → 참인지 확인하다",
+   "tags": [
+    "프로그래밍",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "ver",
+    "ify"
+   ],
+   "imageIdea": "a magnifier over a document with a check stamp"
+  },
+  {
+   "spelling": "validate",
+   "meaningKo": "유효성을 검사하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "validate",
+   "placeholderSymbol": "checkmark.seal.fill",
+   "exampleEn": "Validate the user input.",
+   "exampleKo": "사용자 입력을 검사하세요.",
+   "breakdownKo": "유효하게(valid) 하다(-ate) → 유효한지 검사하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "valid",
+    "ate"
+   ],
+   "imageIdea": "a form field with a green check"
+  },
+  {
+   "spelling": "invalid",
+   "meaningKo": "유효하지 않은",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "invalid",
+   "placeholderSymbol": "xmark.seal",
+   "exampleEn": "The license key is invalid.",
+   "exampleKo": "라이선스 키가 유효하지 않다.",
+   "breakdownKo": "유효하지(valid) 않은(in-) → 무효의",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "in_not",
+    "valid"
+   ],
+   "imageIdea": "a ticket with a red stamp"
+  },
+  {
+   "spelling": "simplify",
+   "meaningKo": "단순화하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "simplify",
+   "placeholderSymbol": "wand.and.rays",
+   "exampleEn": "Simplify the wiring layout.",
+   "exampleKo": "배선 배치를 단순화하세요.",
+   "breakdownKo": "단순하게(simpl) 만들다(-ify) → 단순화하다",
+   "tags": [
+    "설비 유지보수",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "simpl",
+    "ify"
+   ],
+   "imageIdea": "a tangled line turning into a straight line"
+  },
+  {
+   "spelling": "specify",
+   "meaningKo": "구체적으로 정하다, 명시하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "specify",
+   "placeholderSymbol": "list.bullet.rectangle",
+   "exampleEn": "Specify the part number.",
+   "exampleKo": "부품 번호를 명시하세요.",
+   "breakdownKo": "종류(spec)를 정하다(-ify) → 명시하다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "spec",
+    "ify"
+   ],
+   "imageIdea": "a finger pointing to one exact part in a catalog"
+  },
+  {
+   "spelling": "modify",
+   "meaningKo": "수정하다, 변경하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "modify",
+   "placeholderSymbol": "pencil.circle",
+   "exampleEn": "Do not modify the safety program.",
+   "exampleKo": "안전 프로그램을 수정하지 마세요.",
+   "breakdownKo": "틀(mod)을 다르게 만들다(-ify) → 수정하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "mod",
+    "ify"
+   ],
+   "imageIdea": "a hand reshaping a clay block"
+  },
+  {
+   "spelling": "module",
+   "meaningKo": "모듈",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "module",
+   "placeholderSymbol": "square.grid.2x2",
+   "exampleEn": "Replace the input module.",
+   "exampleKo": "입력 모듈을 교체하세요.",
+   "breakdownKo": "작은(-ule) 틀(mod) → 끼워 넣는 단위",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "mod",
+    "ule"
+   ],
+   "imageIdea": "small blocks clicking into a rack"
+  },
+  {
+   "spelling": "notify",
+   "meaningKo": "알리다, 통지하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "notify",
+   "placeholderSymbol": "bell.fill",
+   "exampleEn": "Notify the manager immediately.",
+   "exampleKo": "즉시 관리자에게 알리세요.",
+   "breakdownKo": "알게(not) 만들다(-ify) → 알리다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "not",
+    "ify"
+   ],
+   "imageIdea": "a bell ringing over a person's head"
+  },
+  {
+   "spelling": "classify",
+   "meaningKo": "분류하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "classify",
+   "placeholderSymbol": "tray.2",
+   "exampleEn": "Classify the defects by type.",
+   "exampleKo": "결함을 종류별로 분류하세요.",
+   "breakdownKo": "종류(class)로 만들다(-ify) → 분류하다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "class",
+    "ify"
+   ],
+   "imageIdea": "parts sorted into labeled bins"
+  },
+  {
+   "spelling": "identify",
+   "meaningKo": "확인하다, 식별하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "identify",
+   "placeholderSymbol": "person.text.rectangle",
+   "exampleEn": "Identify the cause of the noise.",
+   "exampleKo": "소음의 원인을 확인하세요.",
+   "breakdownKo": "같은 것(ident)인지 만들어 보다(-ify) → 알아보다",
+   "tags": [
+    "설비 유지보수",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "ident",
+    "ify"
+   ],
+   "imageIdea": "a detective matching a fingerprint to a machine part"
+  },
+  {
+   "spelling": "reconnect",
+   "meaningKo": "다시 연결하다",
+   "partOfSpeech": "verb",
+   "level": 1,
+   "imageName": "reconnect",
+   "placeholderSymbol": "link.badge.plus",
+   "exampleEn": "Reconnect the network cable.",
+   "exampleKo": "네트워크 케이블을 다시 연결하세요.",
+   "breakdownKo": "다시(re-) 연결하다(connect) → 재연결하다",
+   "tags": [
+    "프로그래밍",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_again",
+    "connect"
+   ],
+   "imageIdea": "two cable ends clicking back together"
+  },
+  {
+   "spelling": "reinstall",
+   "meaningKo": "다시 설치하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "reinstall",
+   "placeholderSymbol": "arrow.down.app",
+   "exampleEn": "Reinstall the driver.",
+   "exampleKo": "드라이버를 다시 설치하세요.",
+   "breakdownKo": "다시(re-) 설치하다(install) → 재설치하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "re_again",
+    "install_word"
+   ],
+   "imageIdea": "an app icon going back into a phone"
+  },
+  {
+   "spelling": "rename",
+   "meaningKo": "이름을 바꾸다",
+   "partOfSpeech": "verb",
+   "level": 1,
+   "imageName": "rename",
+   "placeholderSymbol": "character.cursor.ibeam",
+   "exampleEn": "Rename the file with today's date.",
+   "exampleKo": "파일 이름을 오늘 날짜로 바꾸세요.",
+   "breakdownKo": "다시(re-) 이름 짓다(name) → 이름을 바꾸다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "re_again",
+    "name"
+   ],
+   "imageIdea": "a name tag being replaced on a folder"
+  },
+  {
+   "spelling": "repair",
+   "meaningKo": "수리하다",
+   "partOfSpeech": "verb",
+   "level": 1,
+   "imageName": "repair",
+   "placeholderSymbol": "hammer.fill",
+   "exampleEn": "Repair the broken valve.",
+   "exampleKo": "고장 난 밸브를 수리하세요.",
+   "breakdownKo": "다시(re-) 갖추다(pair) → 수리하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_again",
+    "pair"
+   ],
+   "imageIdea": "hands fixing a broken valve back into shape"
+  },
+  {
+   "spelling": "prepare",
+   "meaningKo": "준비하다",
+   "partOfSpeech": "verb",
+   "level": 1,
+   "imageName": "prepare",
+   "placeholderSymbol": "checklist.checked",
+   "exampleEn": "Prepare the tools before work.",
+   "exampleKo": "작업 전에 공구를 준비하세요.",
+   "breakdownKo": "미리(pre-) 갖추다(pare) → 준비하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "pre_before",
+    "pare"
+   ],
+   "imageIdea": "tools neatly laid out before a job"
+  },
+  {
+   "spelling": "separate",
+   "meaningKo": "분리하다; 별개의",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "separate",
+   "placeholderSymbol": "rectangle.split.2x1",
+   "exampleEn": "Separate the metal and plastic waste.",
+   "exampleKo": "금속과 플라스틱 폐기물을 분리하세요.",
+   "breakdownKo": "따로(se-) 마련해 두다(par, -ate) → 분리하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "se_apart",
+    "par_ready",
+    "ate"
+   ],
+   "imageIdea": "two bins pulling apart metal and plastic pieces"
+  },
+  {
+   "spelling": "inform",
+   "meaningKo": "알리다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "inform",
+   "placeholderSymbol": "info.circle",
+   "exampleEn": "Please inform the next shift.",
+   "exampleKo": "다음 근무조에게 알려 주세요.",
+   "breakdownKo": "안에(in-) 모양(form)을 만들어 주다 → 알려 주다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "in_into",
+    "form"
+   ],
+   "imageIdea": "a speech bubble shaping an idea in a head"
+  },
+  {
+   "spelling": "deform",
+   "meaningKo": "변형되다, 찌그러지다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "deform",
+   "placeholderSymbol": "scribble.variable",
+   "exampleEn": "The pipe deformed under pressure.",
+   "exampleKo": "배관이 압력 때문에 찌그러졌다.",
+   "breakdownKo": "모양(form)을 잃다(de-) → 변형되다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "de_remove",
+    "form"
+   ],
+   "imageIdea": "a round pipe squashed into an oval"
+  },
+  {
+   "spelling": "commit",
+   "meaningKo": "커밋하다; 저지르다, 맡기다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "commit",
+   "placeholderSymbol": "externaldrive.badge.checkmark",
+   "exampleEn": "Commit your changes every day.",
+   "exampleKo": "변경 사항을 매일 커밋하세요.",
+   "breakdownKo": "함께(com-) 보내다(mit) → 맡기다, 기록에 넘기다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "com_together",
+    "mit"
+   ],
+   "imageIdea": "changes being sent together into a safe box"
+  },
+  {
+   "spelling": "omit",
+   "meaningKo": "빠뜨리다, 생략하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "omit",
+   "placeholderSymbol": "minus.circle.fill",
+   "exampleEn": "Don't omit any step.",
+   "exampleKo": "어떤 단계도 빠뜨리지 마세요.",
+   "breakdownKo": "막아서(o-) 보내 버리다(mit) → 빼 버리다",
+   "tags": [
+    "작업 보고",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "o_toward",
+    "mit"
+   ],
+   "imageIdea": "a checklist with one step missing"
+  },
+  {
+   "spelling": "dismiss",
+   "meaningKo": "닫다, 무시하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "dismiss",
+   "placeholderSymbol": "xmark.app",
+   "exampleEn": "Dismiss the alert after checking.",
+   "exampleKo": "확인 후 알림을 닫으세요.",
+   "breakdownKo": "떨어져(dis-) 보내다(miss) → 내보내다, 닫다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "dis_apart",
+    "miss"
+   ],
+   "imageIdea": "a popup flying away from a screen"
+  },
+  {
+   "spelling": "permission",
+   "meaningKo": "허가, 권한",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "permission",
+   "placeholderSymbol": "lock.shield",
+   "exampleEn": "You need admin permission.",
+   "exampleKo": "관리자 권한이 필요하다.",
+   "breakdownKo": "통과해(per-) 보내 주는(miss) 것(-ion) → 허가",
+   "tags": [
+    "프로그래밍",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "per_through",
+    "miss",
+    "ion"
+   ],
+   "imageIdea": "a gate opening for a person with a badge"
+  },
+  {
+   "spelling": "transmission",
+   "meaningKo": "변속기; 전송",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "transmission",
+   "placeholderSymbol": "gearshape.2.fill",
+   "exampleEn": "The transmission makes noise.",
+   "exampleKo": "변속기에서 소리가 난다.",
+   "breakdownKo": "건너편으로(trans-) 보내는(miss) 것(-ion) → 동력·신호 전달",
+   "tags": [
+    "설비 유지보수",
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "trans_across",
+    "miss",
+    "ion"
+   ],
+   "imageIdea": "gears passing power from one shaft to another"
+  },
+  {
+   "spelling": "conduit",
+   "meaningKo": "전선관, 도관",
+   "partOfSpeech": "noun",
+   "level": 4,
+   "imageName": "conduit",
+   "placeholderSymbol": "cable.connector.horizontal",
+   "exampleEn": "Pull the cable through the conduit.",
+   "exampleKo": "전선을 전선관으로 통과시키세요.",
+   "breakdownKo": "함께(con-) 이끄는(duit) 관 → 전선관",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "con_together",
+    "duit"
+   ],
+   "imageIdea": "cables traveling inside a metal tube"
+  },
+  {
+   "spelling": "provide",
+   "meaningKo": "제공하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "provide",
+   "placeholderSymbol": "gift",
+   "exampleEn": "We provide spare parts.",
+   "exampleKo": "우리는 예비 부품을 제공한다.",
+   "breakdownKo": "미리(pro-) 보고(vide) 마련해 두다 → 제공하다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "pro_forward",
+    "vide"
+   ],
+   "imageIdea": "a hand offering a box ahead of time"
+  },
+  {
+   "spelling": "suspect",
+   "meaningKo": "의심하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "suspect",
+   "placeholderSymbol": "eye.trianglebadge.exclamationmark",
+   "exampleEn": "I suspect a loose connection.",
+   "exampleKo": "접촉 불량을 의심한다.",
+   "breakdownKo": "아래에서(su-) 올려다보다(spect) → 수상히 보다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "su_under",
+    "spect"
+   ],
+   "imageIdea": "a person peeking up at a loose wire with narrow eyes"
+  },
+  {
+   "spelling": "detector",
+   "meaningKo": "감지기, 탐지기",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "detector",
+   "placeholderSymbol": "smoke",
+   "exampleEn": "The smoke detector is beeping.",
+   "exampleKo": "연기 감지기가 울리고 있다.",
+   "breakdownKo": "덮인 것을 벗겨(de-, tect) 찾는 장치(-or) → 감지기",
+   "tags": [
+    "설비 유지보수",
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "de_remove",
+    "tect",
+    "or"
+   ],
+   "imageIdea": "a smoke detector lifting a blanket to find smoke"
+  },
+  {
+   "spelling": "resistance",
+   "meaningKo": "저항",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "resistance",
+   "placeholderSymbol": "bolt.slash.circle",
+   "exampleEn": "Measure the coil resistance.",
+   "exampleKo": "코일 저항을 재세요.",
+   "breakdownKo": "맞서(re-) 버티는(sist) 것(-ance) → 저항",
+   "tags": [
+    "자동화·제어",
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_against",
+    "sist",
+    "ance"
+   ],
+   "imageIdea": "a wall pushing back against a crowd of electrons"
+  },
+  {
+   "spelling": "pressure",
+   "meaningKo": "압력",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "pressure",
+   "placeholderSymbol": "gauge.with.dots.needle.50percent",
+   "exampleEn": "The pressure is too low.",
+   "exampleKo": "압력이 너무 낮다.",
+   "breakdownKo": "누르는(press) 것(-ure) → 압력",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "press",
+    "ure"
+   ],
+   "imageIdea": "a hand pressing down on a gauge"
+  },
+  {
+   "spelling": "compressor",
+   "meaningKo": "압축기, 컴프레서",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "compressor",
+   "placeholderSymbol": "wind.circle",
+   "exampleEn": "The air compressor is running.",
+   "exampleKo": "공기 압축기가 돌아가고 있다.",
+   "breakdownKo": "한데(com-) 누르는(press) 장치(-or) → 압축기",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "com_together",
+    "press",
+    "or"
+   ],
+   "imageIdea": "a machine squeezing air into a tank"
+  },
+  {
+   "spelling": "maintain",
+   "meaningKo": "유지하다, 정비하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "maintain",
+   "placeholderSymbol": "wrench.adjustable.fill",
+   "exampleEn": "Maintain the temperature at 60 degrees.",
+   "exampleKo": "온도를 60도로 유지하세요.",
+   "breakdownKo": "손(main)으로 붙잡다(tain) → 유지하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "main_hand",
+    "tain"
+   ],
+   "imageIdea": "two hands holding a thermometer level"
+  },
+  {
+   "spelling": "retain",
+   "meaningKo": "유지하다, 보존하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "retain",
+   "placeholderSymbol": "archivebox.fill",
+   "exampleEn": "Retain the logs for one year.",
+   "exampleKo": "기록을 1년 동안 보관하세요.",
+   "breakdownKo": "뒤에(re-) 붙잡아 두다(tain) → 보존하다",
+   "tags": [
+    "프로그래밍",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "re_back",
+    "tain"
+   ],
+   "imageIdea": "a hand holding back papers from flying away"
+  },
+  {
+   "spelling": "obtain",
+   "meaningKo": "얻다, 획득하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "obtain",
+   "placeholderSymbol": "hand.point.up.left",
+   "exampleEn": "Obtain approval before starting.",
+   "exampleKo": "시작 전에 승인을 받으세요.",
+   "breakdownKo": "앞에서(ob-) 붙잡다(tain) → 얻다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "ob_against",
+    "tain"
+   ],
+   "imageIdea": "a hand catching an approval stamp"
+  },
+  {
+   "spelling": "sustain",
+   "meaningKo": "지속하다, 떠받치다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "sustain",
+   "placeholderSymbol": "figure.strengthtraining.traditional",
+   "exampleEn": "We can't sustain this speed.",
+   "exampleKo": "이 속도를 계속 유지할 수 없다.",
+   "breakdownKo": "아래에서(sus-) 붙잡다(tain) → 떠받치다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "sus_under",
+    "tain"
+   ],
+   "imageIdea": "a person holding up a heavy beam from below"
+  },
+  {
+   "spelling": "attract",
+   "meaningKo": "끌어당기다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "attract",
+   "placeholderSymbol": "arrow.down.forward.and.arrow.up.backward",
+   "exampleEn": "The magnet attracts iron chips.",
+   "exampleKo": "자석이 쇳가루를 끌어당긴다.",
+   "breakdownKo": "~쪽으로(at-) 끌다(tract) → 끌어당기다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "at_to",
+    "tract"
+   ],
+   "imageIdea": "a magnet pulling iron chips toward it"
+  },
+  {
+   "spelling": "subtract",
+   "meaningKo": "빼다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "subtract",
+   "placeholderSymbol": "minus",
+   "exampleEn": "Subtract the tare weight.",
+   "exampleKo": "용기 무게를 빼세요.",
+   "breakdownKo": "아래로(sub-) 끌어내다(tract) → 빼다",
+   "tags": [
+    "프로그래밍",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "sub_under",
+    "tract"
+   ],
+   "imageIdea": "a block being pulled down out of a stack"
+  },
+  {
+   "spelling": "abstract",
+   "meaningKo": "추상적인; 요약",
+   "partOfSpeech": "adjective",
+   "level": 4,
+   "imageName": "abstract",
+   "placeholderSymbol": "scribble",
+   "exampleEn": "This is an abstract class.",
+   "exampleKo": "이것은 추상 클래스다.",
+   "breakdownKo": "떼어(abs-) 끌어낸(tract) → 핵심만 뽑아낸 → 추상적인",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "abs_away",
+    "tract"
+   ],
+   "imageIdea": "a simple shape pulled out of a complex picture"
+  },
+  {
+   "spelling": "contract",
+   "meaningKo": "계약; 수축하다",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "contract",
+   "placeholderSymbol": "signature",
+   "exampleEn": "Read the service contract.",
+   "exampleKo": "서비스 계약서를 읽으세요.",
+   "breakdownKo": "함께(con-) 끌어당기다(tract) → 서로 묶다 → 계약",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "con_together",
+    "tract"
+   ],
+   "imageIdea": "two hands pulling a rope together over a paper"
+  },
+  {
+   "spelling": "conclude",
+   "meaningKo": "결론을 내리다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "conclude",
+   "placeholderSymbol": "flag.checkered",
+   "exampleEn": "We concluded that the sensor failed.",
+   "exampleKo": "센서 고장으로 결론을 내렸다.",
+   "breakdownKo": "함께(con-) 닫다(clude) → 마무리 짓다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "con_together",
+    "clude"
+   ],
+   "imageIdea": "a report folder being closed with a final stamp"
+  },
+  {
+   "spelling": "transparent",
+   "meaningKo": "투명한",
+   "partOfSpeech": "adjective",
+   "level": 3,
+   "imageName": "transparent",
+   "placeholderSymbol": "square.dashed.inset.filled",
+   "exampleEn": "Use a transparent cover.",
+   "exampleKo": "투명 덮개를 쓰세요.",
+   "breakdownKo": "건너편까지(trans-) 보이는(par, -ent) → 투명한",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "trans_across",
+    "par_appear",
+    "ent"
+   ],
+   "imageIdea": "seeing a machine clearly through a clear cover"
+  },
+  {
+   "spelling": "revert",
+   "meaningKo": "되돌리다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "revert",
+   "placeholderSymbol": "arrow.uturn.left.circle",
+   "exampleEn": "Revert to the old version.",
+   "exampleKo": "예전 버전으로 되돌리세요.",
+   "breakdownKo": "뒤로(re-) 돌리다(vert) → 되돌리다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "re_back",
+    "vert"
+   ],
+   "imageIdea": "a timeline arrow turning back"
+  },
+  {
+   "spelling": "absorb",
+   "meaningKo": "흡수하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "absorb",
+   "placeholderSymbol": "drop.circle",
+   "exampleEn": "The pad absorbs the oil.",
+   "exampleKo": "패드가 기름을 흡수한다.",
+   "breakdownKo": "떨어진 것을(ab-) 빨아들이다(sorb) → 흡수하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "ab_away",
+    "sorb"
+   ],
+   "imageIdea": "a sponge soaking up oil drops"
+  },
+  {
+   "spelling": "autonomous",
+   "meaningKo": "자율적인",
+   "partOfSpeech": "adjective",
+   "level": 4,
+   "imageName": "autonomous",
+   "placeholderSymbol": "car.side.rear.and.collision.and.car.side.front",
+   "exampleEn": "The factory uses autonomous robots.",
+   "exampleKo": "그 공장은 자율 로봇을 쓴다.",
+   "breakdownKo": "스스로(auto-) 법칙(nom)을 정하는(-ous) → 자율적인",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "auto_self",
+    "nom",
+    "ous"
+   ],
+   "imageIdea": "a robot driving itself with a rule book"
+  },
+  {
+   "spelling": "autocomplete",
+   "meaningKo": "자동 완성",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "autocomplete",
+   "placeholderSymbol": "text.badge.checkmark",
+   "exampleEn": "Turn off autocomplete in the editor.",
+   "exampleKo": "편집기에서 자동 완성을 끄세요.",
+   "breakdownKo": "스스로(auto-) 완성하다(complete) → 자동 완성",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "auto_self",
+    "complete"
+   ],
+   "imageIdea": "a half typed word finishing itself"
+  },
+  {
+   "spelling": "multitask",
+   "meaningKo": "여러 일을 동시에 하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "multitask",
+   "placeholderSymbol": "square.split.2x2.fill",
+   "exampleEn": "The OS can multitask.",
+   "exampleKo": "운영체제는 여러 일을 동시에 할 수 있다.",
+   "breakdownKo": "여러(multi-) 일(task)을 하다 → 멀티태스킹",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "multi_many",
+    "task"
+   ],
+   "imageIdea": "one person juggling several task cards"
+  },
+  {
+   "spelling": "multiply",
+   "meaningKo": "곱하다, 늘리다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "multiply",
+   "placeholderSymbol": "multiply",
+   "exampleEn": "Multiply the length by the width.",
+   "exampleKo": "길이에 폭을 곱하세요.",
+   "breakdownKo": "여러(multi-) 겹으로 접다(ply) → 곱하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "multi_many",
+    "ply"
+   ],
+   "imageIdea": "a paper folded into many layers"
+  },
+  {
+   "spelling": "thermostat",
+   "meaningKo": "온도 조절기",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "thermostat",
+   "placeholderSymbol": "thermometer.and.liquid.waves",
+   "exampleEn": "Set the thermostat to 25 degrees.",
+   "exampleKo": "온도 조절기를 25도로 맞추세요.",
+   "breakdownKo": "열(thermo-)을 서 있게(stat) 하는 장치 → 온도 유지기",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "thermo_heat",
+    "stat"
+   ],
+   "imageIdea": "a dial keeping a thermometer needle standing still"
+  },
+  {
+   "spelling": "static",
+   "meaningKo": "정전기; 정적인",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "static",
+   "placeholderSymbol": "bolt.trianglebadge.exclamationmark.fill",
+   "exampleEn": "Static can damage the board.",
+   "exampleKo": "정전기가 기판을 망가뜨릴 수 있다.",
+   "breakdownKo": "멈춰 서 있는(stat) 것의(-ic) → 정적인, 흐르지 않는 전기",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "stat",
+    "ic"
+   ],
+   "imageIdea": "a tiny spark jumping from a finger to a board"
+  },
+  {
+   "spelling": "dehydrate",
+   "meaningKo": "건조시키다, 탈수하다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "dehydrate",
+   "placeholderSymbol": "sun.dust",
+   "exampleEn": "The dryer dehydrates the material.",
+   "exampleKo": "건조기가 재료를 건조시킨다.",
+   "breakdownKo": "물(hydr)을 없애다(de-, -ate) → 건조시키다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "de_remove",
+    "hydr_water",
+    "ate"
+   ],
+   "imageIdea": "water drops leaving a material under heat"
+  },
+  {
+   "spelling": "microcontroller",
+   "meaningKo": "마이크로컨트롤러",
+   "partOfSpeech": "noun",
+   "level": 4,
+   "imageName": "microcontroller",
+   "placeholderSymbol": "memorychip",
+   "exampleEn": "The microcontroller reads the sensor.",
+   "exampleKo": "마이크로컨트롤러가 센서를 읽는다.",
+   "breakdownKo": "아주 작은(micro-) 제어기(control, -er) → 작은 제어 칩",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "micro_small",
+    "control",
+    "er"
+   ],
+   "imageIdea": "a tiny chip with wires to a sensor"
+  },
+  {
+   "spelling": "microphone",
+   "meaningKo": "마이크",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "microphone",
+   "placeholderSymbol": "mic",
+   "exampleEn": "Speak into the microphone.",
+   "exampleKo": "마이크에 대고 말하세요.",
+   "breakdownKo": "작은(micro-) 소리(phone)를 키우는 것 → 마이크",
+   "tags": [],
+   "morphemes": [
+    "micro_small",
+    "phone"
+   ],
+   "imageIdea": "a microphone catching small sound waves"
+  },
+  {
+   "spelling": "periodic",
+   "meaningKo": "주기적인",
+   "partOfSpeech": "adjective",
+   "level": 3,
+   "imageName": "periodic",
+   "placeholderSymbol": "calendar.circle",
+   "exampleEn": "Do periodic checks on the pump.",
+   "exampleKo": "펌프를 주기적으로 점검하세요.",
+   "breakdownKo": "둘레(peri-) 길(od)을 도는(-ic) → 주기적인",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "peri_around",
+    "od",
+    "ic"
+   ],
+   "imageIdea": "a calendar loop with check marks at regular spots"
+  },
+  {
+   "spelling": "method",
+   "meaningKo": "방법; 메서드",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "method",
+   "placeholderSymbol": "function",
+   "exampleEn": "Call the save method.",
+   "exampleKo": "save 메서드를 호출하세요.",
+   "breakdownKo": "뒤따라(met-) 가는 길(hod) → 방법",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "met_after",
+    "hod"
+   ],
+   "imageIdea": "footsteps following a clear path"
+  },
+  {
+   "spelling": "system",
+   "meaningKo": "시스템, 체계",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "system",
+   "placeholderSymbol": "square.3.layers.3d",
+   "exampleEn": "The system restarted at night.",
+   "exampleKo": "시스템이 밤에 재시작했다.",
+   "breakdownKo": "함께(sy-) 세워 놓은(stem) 것 → 체계",
+   "tags": [
+    "프로그래밍",
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "sy_together",
+    "stem"
+   ],
+   "imageIdea": "many parts standing together as one machine"
+  },
+  {
+   "spelling": "symptom",
+   "meaningKo": "증상",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "symptom",
+   "placeholderSymbol": "waveform.path.ecg.rectangle",
+   "exampleEn": "Noise is a symptom of wear.",
+   "exampleKo": "소음은 마모의 증상이다.",
+   "breakdownKo": "함께(sym-) 떨어져 나타난(ptom) 것 → 증상",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "sym_together",
+    "ptom"
+   ],
+   "imageIdea": "a machine with a thermometer and a worried face"
+  },
+  {
+   "spelling": "symbol",
+   "meaningKo": "기호, 상징",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "symbol",
+   "placeholderSymbol": "triangle.circle",
+   "exampleEn": "Check the warning symbol.",
+   "exampleKo": "경고 기호를 확인하세요.",
+   "breakdownKo": "함께(sym-) 던져 맞춰 보는(bol) 것 → 표시, 기호",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "sym_together",
+    "bol"
+   ],
+   "imageIdea": "two halves of a token fitting together"
+  },
+  {
+   "spelling": "parameter",
+   "meaningKo": "매개변수, 파라미터",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "parameter",
+   "placeholderSymbol": "slider.vertical.3",
+   "exampleEn": "Change the speed parameter.",
+   "exampleKo": "속도 파라미터를 바꾸세요.",
+   "breakdownKo": "곁에서(para-) 재는(meter) 값 → 매개변수",
+   "tags": [
+    "프로그래밍",
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "para_beside",
+    "meter"
+   ],
+   "imageIdea": "sliders beside a machine adjusting values"
+  },
+  {
+   "spelling": "parallel",
+   "meaningKo": "평행한, 병렬의",
+   "partOfSpeech": "adjective",
+   "level": 3,
+   "imageName": "parallel",
+   "placeholderSymbol": "equal",
+   "exampleEn": "Connect the batteries in parallel.",
+   "exampleKo": "배터리를 병렬로 연결하세요.",
+   "breakdownKo": "서로(allel) 나란히(para-) → 평행한",
+   "tags": [
+    "자동화·제어",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "para_beside",
+    "allel"
+   ],
+   "imageIdea": "two straight lines running side by side"
+  },
+  {
+   "spelling": "diagram",
+   "meaningKo": "도표, 다이어그램",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "diagram",
+   "placeholderSymbol": "chart.bar.doc.horizontal",
+   "exampleEn": "Follow the wiring diagram.",
+   "exampleKo": "배선도를 따라 하세요.",
+   "breakdownKo": "꿰뚫어(dia-) 그린 것(gram) → 도표",
+   "tags": [
+    "설비 유지보수",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "dia_through",
+    "gram"
+   ],
+   "imageIdea": "a clear wiring drawing on paper"
+  },
+  {
+   "spelling": "program",
+   "meaningKo": "프로그램",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "program",
+   "placeholderSymbol": "chevron.left.forwardslash.chevron.right",
+   "exampleEn": "The program stopped with an error.",
+   "exampleKo": "프로그램이 오류로 멈췄다.",
+   "breakdownKo": "미리(pro-) 써 둔 것(gram) → 프로그램",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "pro_forward",
+    "gram"
+   ],
+   "imageIdea": "a written list of steps that a robot follows"
+  },
+  {
+   "spelling": "hexagon",
+   "meaningKo": "육각형",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "hexagon",
+   "placeholderSymbol": "hexagon",
+   "exampleEn": "Use a hexagon wrench.",
+   "exampleKo": "육각 렌치를 쓰세요.",
+   "breakdownKo": "각(gon)이 여섯(hex-) → 육각형",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "hex_six",
+    "gon"
+   ],
+   "imageIdea": "a hexagon bolt head with six corners highlighted"
+  },
+  {
+   "spelling": "kilometer",
+   "meaningKo": "킬로미터",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "kilometer",
+   "placeholderSymbol": "road.lanes",
+   "exampleEn": "The plant is ten kilometers away.",
+   "exampleKo": "공장은 10킬로미터 떨어져 있다.",
+   "breakdownKo": "천(kilo-) 미터(meter) → 킬로미터",
+   "tags": [],
+   "morphemes": [
+    "kilo_thousand",
+    "meter"
+   ],
+   "imageIdea": "a long road with 1000 small steps"
+  },
+  {
+   "spelling": "millimeter",
+   "meaningKo": "밀리미터",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "millimeter",
+   "placeholderSymbol": "ruler.fill",
+   "exampleEn": "The gap is two millimeters.",
+   "exampleKo": "틈은 2밀리미터다.",
+   "breakdownKo": "천분의 1(milli-) 미터(meter) → 밀리미터",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "milli_thousandth",
+    "meter"
+   ],
+   "imageIdea": "a ruler zoomed in on tiny marks"
+  },
+  {
+   "spelling": "predictive",
+   "meaningKo": "예측하는",
+   "partOfSpeech": "adjective",
+   "level": 4,
+   "imageName": "predictive",
+   "placeholderSymbol": "chart.line.uptrend.xyaxis.circle",
+   "exampleEn": "We started predictive maintenance.",
+   "exampleKo": "우리는 예지 보전을 시작했다.",
+   "breakdownKo": "미리(pre-) 말하는(dict) 성질의(-ive) → 예측하는",
+   "tags": [
+    "설비 유지보수",
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "pre_before",
+    "dict",
+    "ive"
+   ],
+   "imageIdea": "a gauge with a crystal ball showing a future warning"
+  },
+  {
+   "spelling": "contradict",
+   "meaningKo": "모순되다, 반박하다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "contradict",
+   "placeholderSymbol": "arrow.left.arrow.right.square",
+   "exampleEn": "The two reports contradict each other.",
+   "exampleKo": "두 보고서가 서로 모순된다.",
+   "breakdownKo": "반대로(contra-) 말하다(dict) → 반박하다",
+   "tags": [
+    "작업 보고"
+   ],
+   "morphemes": [
+    "contra_against",
+    "dict"
+   ],
+   "imageIdea": "two speech bubbles pointing opposite ways"
+  },
+  {
+   "spelling": "microwave",
+   "meaningKo": "마이크로파; 전자레인지",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "microwave",
+   "placeholderSymbol": "microwave",
+   "exampleEn": "Don't put metal in the microwave.",
+   "exampleKo": "전자레인지에 금속을 넣지 마세요.",
+   "breakdownKo": "아주 작은(micro-) 파동(wave) → 마이크로파",
+   "tags": [],
+   "morphemes": [
+    "micro_small",
+    "wave"
+   ],
+   "imageIdea": "tiny waves bouncing inside a box"
+  },
+  {
+   "spelling": "counter",
+   "meaningKo": "계수기, 카운터",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "counter",
+   "placeholderSymbol": "number.square",
+   "exampleEn": "The counter shows 1,200 parts.",
+   "exampleKo": "계수기가 1,200개를 표시한다.",
+   "breakdownKo": "세는(count) 장치(-er) → 계수기",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "count",
+    "er"
+   ],
+   "imageIdea": "a digital counter clicking up as parts pass"
+  },
+  {
+   "spelling": "cooler",
+   "meaningKo": "냉각기, 쿨러",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "cooler",
+   "placeholderSymbol": "fan.fill",
+   "exampleEn": "The CPU cooler is noisy.",
+   "exampleKo": "CPU 쿨러가 시끄럽다.",
+   "breakdownKo": "식히는(cool) 장치(-er) → 냉각기",
+   "tags": [
+    "설비 유지보수",
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "cool",
+    "er"
+   ],
+   "imageIdea": "a fan blowing cold air on a chip"
+  },
+  {
+   "spelling": "tractor",
+   "meaningKo": "트랙터, 견인차",
+   "partOfSpeech": "noun",
+   "level": 1,
+   "imageName": "tractor",
+   "placeholderSymbol": "car.rear",
+   "exampleEn": "The tractor pulled the trailer.",
+   "exampleKo": "트랙터가 트레일러를 끌었다.",
+   "breakdownKo": "끄는(tract) 기계(-or) → 트랙터",
+   "tags": [],
+   "morphemes": [
+    "tract",
+    "or"
+   ],
+   "imageIdea": "a tractor pulling a heavy load"
+  },
+  {
+   "spelling": "expire",
+   "meaningKo": "만료되다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "expire",
+   "placeholderSymbol": "calendar.badge.exclamationmark",
+   "exampleEn": "The license expires next month.",
+   "exampleKo": "라이선스가 다음 달에 만료된다.",
+   "breakdownKo": "밖으로(ex-) 숨을 내쉬다(pire) → 숨이 다하다 → 만료되다",
+   "tags": [
+    "프로그래밍",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "ex_out",
+    "pire"
+   ],
+   "imageIdea": "a calendar breathing out its last breath on a date"
+  },
+  {
+   "spelling": "unbalanced",
+   "meaningKo": "불균형의",
+   "partOfSpeech": "adjective",
+   "level": 3,
+   "imageName": "unbalanced",
+   "placeholderSymbol": "scalemass.fill",
+   "exampleEn": "The fan is unbalanced.",
+   "exampleKo": "팬이 균형이 맞지 않는다.",
+   "breakdownKo": "균형(balance)이 잡히지 않은(un-, -ed) → 불균형의",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "un_not",
+    "balance",
+    "ed"
+   ],
+   "imageIdea": "a seesaw tilted with weights on one side"
   }
  ]
 }
