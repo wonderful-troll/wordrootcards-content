@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2093,6 +2093,202 @@
    "kind": "root",
    "meaningKo": "돌리다",
    "explanationKo": "vers(돌리다)와 같은 라틴어 vertere에서 왔어요. convert(바꾸다)."
+  },
+  {
+   "key": "down_stopped",
+   "form": "down",
+   "kind": "root",
+   "meaningKo": "작동이 멈춘",
+   "explanationKo": "기계나 서비스가 멈춘 상태를 down이라고 표현해요."
+  },
+  {
+   "key": "up_operating",
+   "form": "up",
+   "kind": "root",
+   "meaningKo": "작동 중인",
+   "explanationKo": "기계나 서비스가 정상 가동 중일 때 up이라고 표현해요."
+  },
+  {
+   "key": "work_word",
+   "form": "work",
+   "kind": "root",
+   "meaningKo": "일하다, 작업",
+   "explanationKo": "일하거나 작업하는 것을 뜻해요."
+  },
+  {
+   "key": "check_word",
+   "form": "check",
+   "kind": "root",
+   "meaningKo": "확인하다, 점검하다",
+   "explanationKo": "맞는지 확인하거나 상태를 점검한다는 뜻이에요."
+  },
+  {
+   "key": "tight_word",
+   "form": "tight",
+   "kind": "root",
+   "meaningKo": "단단히 조여진",
+   "explanationKo": "느슨하지 않고 단단히 조여진 상태예요."
+  },
+  {
+   "key": "en_make",
+   "form": "-en",
+   "kind": "suffix",
+   "meaningKo": "~하게 하다",
+   "explanationKo": "형용사에 붙어 그 상태로 만든다는 뜻을 더해요. tighten은 단단히 조인다는 뜻이에요."
+  },
+  {
+   "key": "wire_word",
+   "form": "wire",
+   "kind": "root",
+   "meaningKo": "전선, 배선하다",
+   "explanationKo": "전선이라는 명사와 배선한다는 동사로 써요."
+  },
+  {
+   "key": "fill_word",
+   "form": "fill",
+   "kind": "root",
+   "meaningKo": "채우다",
+   "explanationKo": "용기나 공간을 채운다는 뜻이에요."
+  },
+  {
+   "key": "replace_word",
+   "form": "replace",
+   "kind": "root",
+   "meaningKo": "교체하다",
+   "explanationKo": "다른 것으로 대신 갈아 넣는다는 뜻이에요."
+  },
+  {
+   "key": "piece_word",
+   "form": "piece",
+   "kind": "root",
+   "meaningKo": "조각, 한 개의 물건",
+   "explanationKo": "하나의 조각이나 부품을 가리켜요."
+  },
+  {
+   "key": "current_word",
+   "form": "current",
+   "kind": "root",
+   "meaningKo": "전류",
+   "explanationKo": "전기에서 current는 전하의 흐름, 즉 전류를 가리켜요."
+  },
+  {
+   "key": "pressure_word",
+   "form": "pressure",
+   "kind": "root",
+   "meaningKo": "압력",
+   "explanationKo": "공기나 액체 등이 표면을 누르는 정도를 말해요."
+  },
+  {
+   "key": "point_word",
+   "form": "point",
+   "kind": "root",
+   "meaningKo": "점, 값",
+   "explanationKo": "정해 놓거나 표시할 수 있는 지점이나 값을 말해요."
+  },
+  {
+   "key": "feed_word",
+   "form": "feed",
+   "kind": "root",
+   "meaningKo": "공급하다, 입력으로 넣다",
+   "explanationKo": "물질이나 신호를 장치에 공급한다는 데도 써요."
+  },
+  {
+   "key": "back_word",
+   "form": "back",
+   "kind": "root",
+   "meaningKo": "뒤로, 되돌아가서",
+   "explanationKo": "원래 있던 쪽이나 반대 방향으로 돌아감을 나타내요."
+  },
+  {
+   "key": "stream_word",
+   "form": "stream",
+   "kind": "root",
+   "meaningKo": "흐름, 물줄기",
+   "explanationKo": "물이나 유체가 일정한 방향으로 흐르는 모습을 떠올리면 돼요."
+  },
+  {
+   "key": "out_word",
+   "form": "out",
+   "kind": "root",
+   "meaningKo": "다 되어서, 끝나서",
+   "explanationKo": "time runs out에서처럼 정해진 시간이 다 되었음을 나타낼 수 있어요."
+  },
+  {
+   "key": "bounce_word",
+   "form": "bounce",
+   "kind": "root",
+   "meaningKo": "튀다, 튕기다",
+   "explanationKo": "스위치 접점이 닿았다 떨어지기를 짧게 반복하는 현상에도 이 말을 써요."
+  },
+  {
+   "key": "roll_word",
+   "form": "roll",
+   "kind": "root",
+   "meaningKo": "굴리다, 돌아가다",
+   "explanationKo": "굴러서 이동하거나 다른 상태로 넘어가는 모습을 떠올리면 돼요."
+  },
+  {
+   "key": "fall_word",
+   "form": "fall",
+   "kind": "root",
+   "meaningKo": "떨어지다, 물러나다",
+   "explanationKo": "뒤로 물러난다는 표현 fall back에도 들어 있어요."
+  },
+  {
+   "key": "break_word",
+   "form": "break",
+   "kind": "root",
+   "meaningKo": "멈추다, 끊다",
+   "explanationKo": "흐름을 끊거나 잠시 멈춘다는 뜻으로도 쓰여요."
+  },
+  {
+   "key": "use_word",
+   "form": "use",
+   "kind": "root",
+   "meaningKo": "쓰다, 사용하다",
+   "explanationKo": "도구나 방법을 어떤 목적에 사용한다는 뜻이에요."
+  },
+  {
+   "key": "responsive_word",
+   "form": "responsive",
+   "kind": "root",
+   "meaningKo": "응답하는, 반응하는",
+   "explanationKo": "입력이나 요청을 받으면 반응하는 상태를 말해요."
+  },
+  {
+   "key": "sum_word",
+   "form": "sum",
+   "kind": "root",
+   "meaningKo": "합, 계산값",
+   "explanationKo": "합을 뜻해요. checksum에서는 데이터로부터 계산해 낸 검사용 값을 떠올리면 돼요."
+  },
+  {
+   "key": "stamp_word",
+   "form": "stamp",
+   "kind": "root",
+   "meaningKo": "도장, 찍어 남긴 표시",
+   "explanationKo": "기록에 정보를 찍어 남기는 모습이에요."
+  },
+  {
+   "key": "host_word",
+   "form": "host",
+   "kind": "root",
+   "meaningKo": "호스트, 네트워크에 연결된 컴퓨터나 장치",
+   "explanationKo": "네트워크에서는 통신하는 컴퓨터나 장치를 호스트라고 부를 수 있어요."
+  },
+  {
+   "key": "scale_word",
+   "form": "scale",
+   "kind": "root",
+   "meaningKo": "규모, 규모를 조절하다",
+   "explanationKo": "시스템의 처리 용량이나 자원 규모를 늘리거나 줄인다는 뜻으로 쓰여요."
+  },
+  {
+   "key": "factor_word",
+   "form": "factor",
+   "kind": "root",
+   "meaningKo": "구성 요소, 요인",
+   "explanationKo": "어떤 것을 이루는 요소라는 뜻으로 이해할 수 있어요."
   }
  ],
  "words": [
@@ -9261,6 +9457,641 @@
     "The wheel|바퀴가"
    ],
    "pronKo": "언**밸**런스트"
+  },
+  {
+   "spelling": "downtime",
+   "meaningKo": "설비 정지 시간, 서비스 중단 시간",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "downtime",
+   "placeholderSymbol": "clock",
+   "exampleEn": "Downtime increased after the pump failed.",
+   "exampleKo": "펌프가 고장 난 뒤 설비 정지 시간이 늘었다.",
+   "breakdownKo": "설비가 멈춘(down) 시간(time) → 정지 시간",
+   "tags": [
+    "설비 유지보수",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "down_stopped",
+    "time"
+   ],
+   "imageIdea": "A white sheep notes the time by a stopped conveyor and a simple clock without marks.",
+   "pronKo": "**다운**타임",
+   "hasImage": false
+  },
+  {
+   "spelling": "uptime",
+   "meaningKo": "가동 시간, 정상 운영 시간",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "uptime",
+   "placeholderSymbol": "clock",
+   "exampleEn": "We track uptime for each production line.",
+   "exampleKo": "우리는 생산 라인별로 가동 시간을 기록한다.",
+   "breakdownKo": "설비가 가동 중인(up) 시간(time) → 가동 시간",
+   "tags": [
+    "설비 유지보수",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "up_operating",
+    "time"
+   ],
+   "imageIdea": "A white sheep watches a moving conveyor beside a simple clock without marks.",
+   "pronKo": "**업**타임",
+   "hasImage": false
+  },
+  {
+   "spelling": "rework",
+   "meaningKo": "재작업, 다시 손보는 작업",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "rework",
+   "placeholderSymbol": "wrench",
+   "exampleEn": "These parts need rework before shipping.",
+   "exampleKo": "이 부품들은 출하 전에 재작업이 필요하다.",
+   "breakdownKo": "다시(re-) 작업하다(work) → 재작업",
+   "tags": [
+    "설비 유지보수",
+    "작업 보고"
+   ],
+   "morphemes": [
+    "re_again",
+    "work_word"
+   ],
+   "imageIdea": "A white sheep brings a flawed part back to the same workbench for correction.",
+   "pronKo": "**리**워크",
+   "hasImage": false
+  },
+  {
+   "spelling": "recheck",
+   "meaningKo": "다시 확인하다, 재점검하다",
+   "partOfSpeech": "verb",
+   "level": 1,
+   "imageName": "recheck",
+   "placeholderSymbol": "checkmark.circle",
+   "exampleEn": "Recheck the alignment after replacing the belt.",
+   "exampleKo": "벨트를 교체한 뒤 정렬 상태를 다시 확인하세요.",
+   "breakdownKo": "다시(re-) 확인하다(check) → 재점검하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_again",
+    "check_word"
+   ],
+   "imageIdea": "A white sheep checks the same belt alignment once more, with a curved return arrow.",
+   "pronKo": "리**체크**",
+   "hasImage": false
+  },
+  {
+   "spelling": "retighten",
+   "meaningKo": "다시 조이다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "retighten",
+   "placeholderSymbol": "wrench",
+   "exampleEn": "We retightened the bolts after the inspection.",
+   "exampleKo": "우리는 점검 후 볼트를 다시 조였다.",
+   "breakdownKo": "다시(re-) 단단한(tight) 상태로 만들다(-en) → 다시 조이다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_again",
+    "tight_word",
+    "en_make"
+   ],
+   "imageIdea": "A white sheep returns to a marked bolt with a wrench and tightens it again.",
+   "pronKo": "리**타이**튼",
+   "hasImage": false
+  },
+  {
+   "spelling": "miswire",
+   "meaningKo": "전선을 잘못 연결하다, 오배선하다",
+   "partOfSpeech": "verb",
+   "level": 3,
+   "imageName": "miswire",
+   "placeholderSymbol": "bolt",
+   "exampleEn": "A technician miswired the sensor during installation.",
+   "exampleKo": "기술자가 설치 중 센서 배선을 잘못 연결했다.",
+   "breakdownKo": "잘못(mis-) 배선하다(wire) → 전선을 잘못 연결하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "mis_wrong",
+    "wire_word"
+   ],
+   "imageIdea": "A white sheep compares matching cable colors against one wire connected to a different-colored port.",
+   "pronKo": "미스**와이**어",
+   "hasImage": false
+  },
+  {
+   "spelling": "reassemble",
+   "meaningKo": "다시 조립하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "reassemble",
+   "placeholderSymbol": "gearshape.2",
+   "exampleEn": "Reassemble the valve after cleaning the parts.",
+   "exampleKo": "부품을 청소한 뒤 밸브를 다시 조립하세요.",
+   "breakdownKo": "다시(re-) 조립하다(assemble) → 재조립하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_again",
+    "assemble"
+   ],
+   "imageIdea": "A white sheep fits previously separated valve pieces back together.",
+   "pronKo": "리어**셈**블",
+   "hasImage": false
+  },
+  {
+   "spelling": "refill",
+   "meaningKo": "다시 채우다, 보충하다",
+   "partOfSpeech": "verb",
+   "level": 1,
+   "imageName": "refill",
+   "placeholderSymbol": "drop",
+   "exampleEn": "We refilled the coolant tank this morning.",
+   "exampleKo": "우리는 오늘 아침 냉각수 탱크를 다시 채웠다.",
+   "breakdownKo": "다시(re-) 채우다(fill) → 보충하다",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "re_again",
+    "fill_word"
+   ],
+   "imageIdea": "A white sheep pours fresh coolant into the same low tank, visibly restoring the liquid level.",
+   "pronKo": "리**필**",
+   "hasImage": false
+  },
+  {
+   "spelling": "replaceable",
+   "meaningKo": "교체할 수 있는, 교체식의",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "replaceable",
+   "placeholderSymbol": "arrow.left.arrow.right",
+   "exampleEn": "The filter is replaceable without tools.",
+   "exampleKo": "필터는 공구 없이 교체할 수 있다.",
+   "breakdownKo": "교체할(replace) 수 있는(-able) → 교체할 수 있는",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "replace_word",
+    "able"
+   ],
+   "imageIdea": "A white sheep slides an old cartridge out and an identical fresh one snaps easily into the same holder.",
+   "pronKo": "리**플레이**서블",
+   "hasImage": false
+  },
+  {
+   "spelling": "workpiece",
+   "meaningKo": "가공물, 가공할 소재",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "workpiece",
+   "placeholderSymbol": "cube",
+   "exampleEn": "The operator measured the workpiece after machining.",
+   "exampleKo": "작업자가 가공을 마친 뒤 가공물을 측정했다.",
+   "breakdownKo": "작업(work)의 대상이 되는 한 조각(piece) → 가공물",
+   "tags": [
+    "설비 유지보수"
+   ],
+   "morphemes": [
+    "work_word",
+    "piece_word"
+   ],
+   "imageIdea": "A white sheep measures a machined metal workpiece with calipers on a workbench.",
+   "pronKo": "**워크**피스",
+   "hasImage": false
+  },
+  {
+   "spelling": "overcurrent",
+   "meaningKo": "과전류, 허용 수준을 넘은 전류",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "overcurrent",
+   "placeholderSymbol": "bolt",
+   "exampleEn": "The drive stopped after detecting overcurrent.",
+   "exampleKo": "드라이브가 과전류를 감지한 뒤 정지했다.",
+   "breakdownKo": "허용 수준을 넘은(over-) 전류(current) → 과전류",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "over_too",
+    "current_word"
+   ],
+   "imageIdea": "A white sheep sees a current gauge needle above the normal band beside a stopped drive.",
+   "pronKo": "**오**버커런트",
+   "hasImage": false
+  },
+  {
+   "spelling": "undervoltage",
+   "meaningKo": "저전압, 기준보다 낮은 전압",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "undervoltage",
+   "placeholderSymbol": "bolt",
+   "exampleEn": "The relay detected undervoltage during startup.",
+   "exampleKo": "릴레이가 가동 시작 중 저전압을 감지했다.",
+   "breakdownKo": "기준보다 모자란(under-) 전압(voltage) → 저전압",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "under_below",
+    "voltage"
+   ],
+   "imageIdea": "A white sheep compares a voltage gauge needle below the normal band against a reference needle inside it.",
+   "pronKo": "**언**더볼티지",
+   "hasImage": false
+  },
+  {
+   "spelling": "overpressure",
+   "meaningKo": "과압, 허용 수준을 넘은 압력",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "overpressure",
+   "placeholderSymbol": "gauge",
+   "exampleEn": "The alarm signals overpressure in the tank.",
+   "exampleKo": "알람이 탱크의 과압을 알린다.",
+   "breakdownKo": "허용 수준을 넘은(over-) 압력(pressure) → 과압",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "over_too",
+    "pressure_word"
+   ],
+   "imageIdea": "A white sheep notices a tank pressure gauge above its normal band, with a simple orange warning light.",
+   "pronKo": "**오**버프레셔",
+   "hasImage": false
+  },
+  {
+   "spelling": "setpoint",
+   "meaningKo": "설정값, 제어기의 목표값",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "setpoint",
+   "placeholderSymbol": "scope",
+   "exampleEn": "The temperature setpoint is sixty degrees Celsius.",
+   "exampleKo": "온도 설정값은 섭씨 60도다.",
+   "breakdownKo": "설정한(set) 값(point) → 제어로 맞추려는 목표값",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "set",
+    "point_word"
+   ],
+   "imageIdea": "A white sheep places a distinct target marker on an unnumbered temperature scale.",
+   "pronKo": "**셋**포인트",
+   "hasImage": false
+  },
+  {
+   "spelling": "feedback",
+   "meaningKo": "피드백, 제어 결과를 되돌려 주는 신호",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "feedback",
+   "placeholderSymbol": "arrow.triangle.2.circlepath",
+   "exampleEn": "The encoder sends speed feedback to the controller.",
+   "exampleKo": "엔코더가 제어기에 속도 피드백을 보낸다.",
+   "breakdownKo": "되돌려(back) 공급하다(feed) → 측정한 결과를 제어기로 돌려준다",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "feed_word",
+    "back_word"
+   ],
+   "imageIdea": "A white sheep follows a circular signal path from a controller to a motor and back through a sensor.",
+   "pronKo": "**피드**백",
+   "hasImage": false
+  },
+  {
+   "spelling": "backflow",
+   "meaningKo": "역류",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "backflow",
+   "placeholderSymbol": "drop",
+   "exampleEn": "The check valve prevents backflow.",
+   "exampleKo": "체크 밸브가 역류를 막는다.",
+   "breakdownKo": "뒤로(back) 흐르다(flow) → 역류",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "back_word",
+    "flow"
+   ],
+   "imageIdea": "A white sheep watches a valve stop an orange arrow traveling against the normal blue flow.",
+   "pronKo": "**백**플로우",
+   "hasImage": false
+  },
+  {
+   "spelling": "upstream",
+   "meaningKo": "상류 쪽에, 흐름의 앞쪽에",
+   "partOfSpeech": "adverb",
+   "level": 3,
+   "imageName": "upstream",
+   "placeholderSymbol": "arrow.up",
+   "exampleEn": "The gauge sits upstream of the filter.",
+   "exampleKo": "게이지는 흐름 방향을 기준으로 필터 앞쪽에 있다.",
+   "breakdownKo": "흐름(stream)을 따라 거슬러 올라가는(up-) 쪽 → 상류 쪽",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "up_up",
+    "stream_word"
+   ],
+   "imageIdea": "A white sheep points to a gauge before a filter along a clearly visible flow arrow.",
+   "pronKo": "업**스트림**",
+   "hasImage": false
+  },
+  {
+   "spelling": "downstream",
+   "meaningKo": "하류 쪽에, 흐름의 뒤쪽에",
+   "partOfSpeech": "adverb",
+   "level": 3,
+   "imageName": "downstream",
+   "placeholderSymbol": "arrow.down",
+   "exampleEn": "The sensor sits downstream of the filter.",
+   "exampleKo": "센서는 흐름 방향을 기준으로 필터 뒤쪽에 있다.",
+   "breakdownKo": "흐름(stream)을 따라 내려가는(down-) 쪽 → 하류 쪽",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "down_down",
+    "stream_word"
+   ],
+   "imageIdea": "A white sheep points to a sensor after a filter, using the same flow direction as the upstream card.",
+   "pronKo": "다운**스트림**",
+   "hasImage": false
+  },
+  {
+   "spelling": "timeout",
+   "meaningKo": "대기 시간 초과, 대기 제한 시간",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "timeout",
+   "placeholderSymbol": "timer",
+   "exampleEn": "The controller logged a timeout during startup.",
+   "exampleKo": "제어기가 가동 시작 중 대기 시간 초과를 기록했다.",
+   "breakdownKo": "시간(time)이 다 되다(out) → 기다릴 수 있는 시간을 넘김",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "time",
+    "out_word"
+   ],
+   "imageIdea": "A white sheep waits for a reply signal while an hourglass runs completely empty.",
+   "pronKo": "**타임**아웃",
+   "hasImage": false
+  },
+  {
+   "spelling": "debounce",
+   "meaningKo": "스위치 접점 튐 신호를 걸러내다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "debounce",
+   "placeholderSymbol": "waveform.path",
+   "exampleEn": "The software debounces the button input.",
+   "exampleKo": "소프트웨어가 버튼 입력의 접점 튐 신호를 걸러낸다.",
+   "breakdownKo": "튀는(bounce) 신호를 없애다(de-) → 한 번 누른 동작을 한 번으로 읽게 한다",
+   "tags": [
+    "자동화·제어"
+   ],
+   "morphemes": [
+    "de_remove",
+    "bounce_word"
+   ],
+   "imageIdea": "A white sheep sees several tiny jumps after one button press become one clean step on a simple signal display.",
+   "pronKo": "디**바운스**",
+   "hasImage": false
+  },
+  {
+   "spelling": "rollback",
+   "meaningKo": "이전 상태나 버전으로 되돌리기, 롤백",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "rollback",
+   "placeholderSymbol": "arrow.uturn.backward",
+   "exampleEn": "The rollback restored the previous version.",
+   "exampleKo": "롤백으로 이전 버전이 복구됐다.",
+   "breakdownKo": "뒤로(back) 굴려(roll) 돌리다 → 이전 상태로 되돌리기",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "roll_word",
+    "back_word"
+   ],
+   "imageIdea": "A white sheep returns a software card from a new position to its previous position along a backward arrow.",
+   "pronKo": "**롤**백",
+   "hasImage": false
+  },
+  {
+   "spelling": "fallback",
+   "meaningKo": "실패할 경우에 쓰는 대안, 예비 수단",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "fallback",
+   "placeholderSymbol": "arrow.turn.down.right",
+   "exampleEn": "The app uses a fallback when syncing fails.",
+   "exampleKo": "앱은 동기화에 실패하면 대안을 사용한다.",
+   "breakdownKo": "뒤로(back) 물러나다(fall) → 먼저 고른 방법이 안 될 때 쓸 대안",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "fall_word",
+    "back_word"
+   ],
+   "imageIdea": "A white sheep reaches a blocked main path and follows a clearly available backup path.",
+   "pronKo": "**폴**백",
+   "hasImage": false
+  },
+  {
+   "spelling": "breakpoint",
+   "meaningKo": "중단점, 실행을 잠시 멈추는 지점",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "breakpoint",
+   "placeholderSymbol": "pause.circle",
+   "exampleEn": "Set a breakpoint before the function returns.",
+   "exampleKo": "함수가 값을 반환하기 전에 중단점을 설정하세요.",
+   "breakdownKo": "실행을 멈추는(break) 지점(point) → 중단점",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "break_word",
+    "point_word"
+   ],
+   "imageIdea": "A white sheep pauses a moving sequence at a single highlighted dot on a simple track.",
+   "pronKo": "**브레이크**포인트",
+   "hasImage": false
+  },
+  {
+   "spelling": "reusable",
+   "meaningKo": "재사용할 수 있는",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "reusable",
+   "placeholderSymbol": "arrow.triangle.2.circlepath",
+   "exampleEn": "We built a reusable logging module.",
+   "exampleKo": "우리는 재사용할 수 있는 로깅 모듈을 만들었다.",
+   "breakdownKo": "다시(re-) 쓸(use) 수 있는(-able) → 재사용할 수 있는",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "re_again",
+    "use_word",
+    "able"
+   ],
+   "imageIdea": "A white sheep fits the same removable blue module into two different machines.",
+   "pronKo": "리**유**저블",
+   "hasImage": false
+  },
+  {
+   "spelling": "unresponsive",
+   "meaningKo": "응답하지 않는, 반응이 없는",
+   "partOfSpeech": "adjective",
+   "level": 3,
+   "imageName": "unresponsive",
+   "placeholderSymbol": "ellipsis.bubble",
+   "exampleEn": "The app became unresponsive after login.",
+   "exampleKo": "로그인한 뒤 앱이 응답하지 않게 됐다.",
+   "breakdownKo": "응답하는(responsive) 상태가 아닌(un-) → 응답하지 않는",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "un_not",
+    "responsive_word"
+   ],
+   "imageIdea": "A white sheep sends a small signal toward a screen and sees no signal return.",
+   "pronKo": "언리스**폰**시브",
+   "hasImage": false
+  },
+  {
+   "spelling": "checksum",
+   "meaningKo": "체크섬, 데이터 변경을 확인하는 계산값",
+   "partOfSpeech": "noun",
+   "level": 4,
+   "imageName": "checksum",
+   "placeholderSymbol": "checkmark.shield",
+   "exampleEn": "Verify the checksum after downloading the file.",
+   "exampleKo": "파일을 내려받은 뒤 체크섬을 확인하세요.",
+   "breakdownKo": "확인(check)에 쓰는 계산값(sum) → 데이터가 바뀌었는지 확인할 때 쓰는 값",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "check_word",
+    "sum_word"
+   ],
+   "imageIdea": "A white sheep compares matching simple marks beside an original file and its received copy.",
+   "pronKo": "**체크**섬",
+   "hasImage": false
+  },
+  {
+   "spelling": "timestamp",
+   "meaningKo": "타임스탬프, 사건이 일어난 시각을 나타내는 값",
+   "partOfSpeech": "noun",
+   "level": 2,
+   "imageName": "timestamp",
+   "placeholderSymbol": "clock",
+   "exampleEn": "Each log entry includes a timestamp.",
+   "exampleKo": "각 로그 항목에는 타임스탬프가 들어 있다.",
+   "breakdownKo": "시간(time)을 찍어 남긴 표시(stamp) → 기록에 남은 시각",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "time",
+    "stamp_word"
+   ],
+   "imageIdea": "A white sheep presses a clock-shaped stamp onto each row of a log sheet without text.",
+   "pronKo": "**타임**스탬프",
+   "hasImage": false
+  },
+  {
+   "spelling": "hostname",
+   "meaningKo": "호스트 이름, 네트워크에서 장치를 가리키는 이름",
+   "partOfSpeech": "noun",
+   "level": 3,
+   "imageName": "hostname",
+   "placeholderSymbol": "network",
+   "exampleEn": "Check the hostname before connecting to the server.",
+   "exampleKo": "서버에 연결하기 전에 호스트 이름을 확인하세요.",
+   "breakdownKo": "호스트(host)의 이름(name) → 네트워크 장치를 가리키는 이름",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "host_word",
+    "name"
+   ],
+   "imageIdea": "A white sheep uses simple symbol tags to distinguish several computers on a network.",
+   "pronKo": "**호스트**네임",
+   "hasImage": false
+  },
+  {
+   "spelling": "autoscale",
+   "meaningKo": "시스템 자원 규모를 자동으로 조절하다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "autoscale",
+   "placeholderSymbol": "arrow.up.arrow.down",
+   "exampleEn": "The service autoscales when traffic increases.",
+   "exampleKo": "트래픽이 늘면 서비스가 자원 규모를 자동으로 조절한다.",
+   "breakdownKo": "자동으로(auto-) 규모를 조절하다(scale) → 필요에 따라 서버나 자원 규모를 늘리거나 줄이다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "auto_self",
+    "scale_word"
+   ],
+   "imageIdea": "A white sheep watches additional server blocks appear by themselves as a stream of requests grows.",
+   "pronKo": "**오**토스케일",
+   "hasImage": false
+  },
+  {
+   "spelling": "refactor",
+   "meaningKo": "동작을 유지하며 코드 구조를 개선하다, 리팩터링하다",
+   "partOfSpeech": "verb",
+   "level": 4,
+   "imageName": "refactor",
+   "placeholderSymbol": "square.grid.2x2",
+   "exampleEn": "We refactored the code without changing its behavior.",
+   "exampleKo": "우리는 동작을 바꾸지 않고 코드 구조를 개선했다.",
+   "breakdownKo": "구성 요소(factor)를 다시(re-) 정리하다 → 코드의 동작은 유지하고 내부 구조를 개선하다",
+   "tags": [
+    "프로그래밍"
+   ],
+   "morphemes": [
+    "re_again",
+    "factor_word"
+   ],
+   "imageIdea": "A white sheep reorganizes tangled components into clean groups while the same indicator stays lit.",
+   "pronKo": "리**팩**터",
+   "hasImage": false
   }
  ]
 }
