@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "morphemes": [
   {
    "key": "ab_away",
@@ -9478,7 +9478,7 @@
    ],
    "imageIdea": "A white sheep notes the time by a stopped conveyor and a simple clock without marks.",
    "pronKo": "**다운**타임",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "uptime",
@@ -9500,7 +9500,7 @@
    ],
    "imageIdea": "A white sheep watches a moving conveyor beside a simple clock without marks.",
    "pronKo": "**업**타임",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "rework",
@@ -9522,7 +9522,7 @@
    ],
    "imageIdea": "A white sheep brings a flawed part back to the same workbench for correction.",
    "pronKo": "**리**워크",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "recheck",
@@ -9543,7 +9543,7 @@
    ],
    "imageIdea": "A white sheep checks the same belt alignment once more, with a curved return arrow.",
    "pronKo": "리**체크**",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "retighten",
@@ -9565,7 +9565,7 @@
    ],
    "imageIdea": "A white sheep returns to a marked bolt with a wrench and tightens it again.",
    "pronKo": "리**타이**튼",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "miswire",
@@ -9586,7 +9586,7 @@
    ],
    "imageIdea": "A white sheep compares matching cable colors against one wire connected to a different-colored port.",
    "pronKo": "미스**와이**어",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "reassemble",
@@ -9607,7 +9607,7 @@
    ],
    "imageIdea": "A white sheep fits previously separated valve pieces back together.",
    "pronKo": "리어**셈**블",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "refill",
@@ -9628,7 +9628,7 @@
    ],
    "imageIdea": "A white sheep pours fresh coolant into the same low tank, visibly restoring the liquid level.",
    "pronKo": "리**필**",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "replaceable",
@@ -9649,7 +9649,7 @@
    ],
    "imageIdea": "A white sheep slides an old cartridge out and an identical fresh one snaps easily into the same holder.",
    "pronKo": "리**플레이**서블",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "workpiece",
@@ -9670,7 +9670,7 @@
    ],
    "imageIdea": "A white sheep measures a machined metal workpiece with calipers on a workbench.",
    "pronKo": "**워크**피스",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "overcurrent",
@@ -9691,7 +9691,7 @@
    ],
    "imageIdea": "A white sheep sees a current gauge needle above the normal band beside a stopped drive.",
    "pronKo": "**오**버커런트",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "undervoltage",
@@ -9712,7 +9712,7 @@
    ],
    "imageIdea": "A white sheep compares a voltage gauge needle below the normal band against a reference needle inside it.",
    "pronKo": "**언**더볼티지",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "overpressure",
@@ -9733,7 +9733,7 @@
    ],
    "imageIdea": "A white sheep notices a tank pressure gauge above its normal band, with a simple orange warning light.",
    "pronKo": "**오**버프레셔",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "setpoint",
@@ -9754,7 +9754,7 @@
    ],
    "imageIdea": "A white sheep places a distinct target marker on an unnumbered temperature scale.",
    "pronKo": "**셋**포인트",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "feedback",
@@ -9775,7 +9775,7 @@
    ],
    "imageIdea": "A white sheep follows a circular signal path from a controller to a motor and back through a sensor.",
    "pronKo": "**피드**백",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "backflow",
@@ -9796,7 +9796,7 @@
    ],
    "imageIdea": "A white sheep watches a valve stop an orange arrow traveling against the normal blue flow.",
    "pronKo": "**백**플로우",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "upstream",
@@ -9817,7 +9817,7 @@
    ],
    "imageIdea": "A white sheep points to a gauge before a filter along a clearly visible flow arrow.",
    "pronKo": "업**스트림**",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "downstream",
@@ -9838,7 +9838,7 @@
    ],
    "imageIdea": "A white sheep points to a sensor after a filter, using the same flow direction as the upstream card.",
    "pronKo": "다운**스트림**",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "timeout",
@@ -9859,7 +9859,7 @@
    ],
    "imageIdea": "A white sheep waits for a reply signal while an hourglass runs completely empty.",
    "pronKo": "**타임**아웃",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "debounce",
@@ -9880,7 +9880,7 @@
    ],
    "imageIdea": "A white sheep sees several tiny jumps after one button press become one clean step on a simple signal display.",
    "pronKo": "디**바운스**",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "rollback",
@@ -9901,7 +9901,7 @@
    ],
    "imageIdea": "A white sheep returns a software card from a new position to its previous position along a backward arrow.",
    "pronKo": "**롤**백",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "fallback",
@@ -9922,7 +9922,7 @@
    ],
    "imageIdea": "A white sheep reaches a blocked main path and follows a clearly available backup path.",
    "pronKo": "**폴**백",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "breakpoint",
@@ -9943,7 +9943,7 @@
    ],
    "imageIdea": "A white sheep pauses a moving sequence at a single highlighted dot on a simple track.",
    "pronKo": "**브레이크**포인트",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "reusable",
@@ -9965,7 +9965,7 @@
    ],
    "imageIdea": "A white sheep fits the same removable blue module into two different machines.",
    "pronKo": "리**유**저블",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "unresponsive",
@@ -9986,7 +9986,7 @@
    ],
    "imageIdea": "A white sheep sends a small signal toward a screen and sees no signal return.",
    "pronKo": "언리스**폰**시브",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "checksum",
@@ -10007,7 +10007,7 @@
    ],
    "imageIdea": "A white sheep compares matching simple marks beside an original file and its received copy.",
    "pronKo": "**체크**섬",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "timestamp",
@@ -10028,7 +10028,7 @@
    ],
    "imageIdea": "A white sheep presses a clock-shaped stamp onto each row of a log sheet without text.",
    "pronKo": "**타임**스탬프",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "hostname",
@@ -10049,7 +10049,7 @@
    ],
    "imageIdea": "A white sheep uses simple symbol tags to distinguish several computers on a network.",
    "pronKo": "**호스트**네임",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "autoscale",
@@ -10070,7 +10070,7 @@
    ],
    "imageIdea": "A white sheep watches additional server blocks appear by themselves as a stream of requests grows.",
    "pronKo": "**오**토스케일",
-   "hasImage": false
+   "hasImage": true
   },
   {
    "spelling": "refactor",
@@ -10091,7 +10091,7 @@
    ],
    "imageIdea": "A white sheep reorganizes tangled components into clean groups while the same indicator stays lit.",
    "pronKo": "리**팩**터",
-   "hasImage": false
+   "hasImage": true
   }
  ]
 }
