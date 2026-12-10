@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2416,7 +2416,8 @@
     "the process|공정을",
     "the program|프로그램을"
    ],
-   "pronKo": "인터**럽**트"
+   "pronKo": "인터**럽**트",
+   "hasImage": true
   },
   {
    "spelling": "predict",
@@ -2565,7 +2566,8 @@
     "the library|라이브러리를",
     "the data|데이터를"
    ],
-   "pronKo": "임**포**트"
+   "pronKo": "임**포**트",
+   "hasImage": true
   },
   {
    "spelling": "portable",
@@ -2639,7 +2641,8 @@
     "the change|변경을",
     "the last step|마지막 단계를"
    ],
-   "pronKo": "언**두**"
+   "pronKo": "언**두**",
+   "hasImage": true
   },
   {
    "spelling": "unstable",
@@ -2664,7 +2667,8 @@
     "The voltage|전압이",
     "The connection|연결이"
    ],
-   "pronKo": "언**스테**이블"
+   "pronKo": "언**스테**이블",
+   "hasImage": true
   },
   {
    "spelling": "overload",
@@ -2713,7 +2717,8 @@
     "S:The motor|모터가",
     "S:The inverter|인버터가"
    ],
-   "pronKo": "오버**히**트"
+   "pronKo": "오버**히**트",
+   "hasImage": true
   },
   {
    "spelling": "precaution",
@@ -3030,7 +3035,8 @@
     "The code|코드가",
     "The label|라벨이"
    ],
-   "pronKo": "**리**더블"
+   "pronKo": "**리**더블",
+   "hasImage": true
   },
   {
    "spelling": "inspector",
