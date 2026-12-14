@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2468,7 +2468,8 @@
     "the data|데이터를",
     "a signal|신호를"
    ],
-   "pronKo": "트랜스**밋**"
+   "pronKo": "트랜스**밋**",
+   "hasImage": true
   },
   {
    "spelling": "disconnect",
@@ -2517,7 +2518,8 @@
     "the motor|모터를",
     "the direction|방향을"
    ],
-   "pronKo": "리**버**스"
+   "pronKo": "리**버**스",
+   "hasImage": true
   },
   {
    "spelling": "export",
@@ -2542,7 +2544,8 @@
     "the log|기록을",
     "the report|보고서를"
    ],
-   "pronKo": "익스**포**트"
+   "pronKo": "익스**포**트",
+   "hasImage": true
   },
   {
    "spelling": "import",
@@ -2617,7 +2620,8 @@
     "the server|서버를",
     "the controller|컨트롤러를"
    ],
-   "pronKo": "리**부**트"
+   "pronKo": "리**부**트",
+   "hasImage": true
   },
   {
    "spelling": "undo",
@@ -2693,7 +2697,8 @@
     "prevent|막는다",
     "check|확인한다"
    ],
-   "pronKo": "**오**버로드"
+   "pronKo": "**오**버로드",
+   "hasImage": true
   },
   {
    "spelling": "overheat",
@@ -2742,7 +2747,8 @@
     "take|취한다",
     "need|필요로 한다"
    ],
-   "pronKo": "프리**코**션"
+   "pronKo": "프리**코**션",
+   "hasImage": true
   },
   {
    "spelling": "prevent",
@@ -2766,7 +2772,8 @@
     "accidents|사고를",
     "big failures|큰 고장을"
    ],
-   "pronKo": "프리**벤**트"
+   "pronKo": "프리**벤**트",
+   "hasImage": true
   },
   {
    "spelling": "invisible",
@@ -2791,7 +2798,8 @@
     "The leak|누설이",
     "The crack|금이"
    ],
-   "pronKo": "인**비**저블"
+   "pronKo": "인**비**저블",
+   "hasImage": true
   },
   {
    "spelling": "eject",
@@ -2815,7 +2823,8 @@
     "the part|부품을",
     "the disc|디스크를"
    ],
-   "pronKo": "이**젝**트"
+   "pronKo": "이**젝**트",
+   "hasImage": true
   },
   {
    "spelling": "inject",
@@ -2840,7 +2849,8 @@
     "plastic|플라스틱을",
     "the dependency|의존성을"
    ],
-   "pronKo": "인**젝**트"
+   "pronKo": "인**젝**트",
+   "hasImage": true
   },
   {
    "spelling": "reject",
@@ -2865,7 +2875,8 @@
     "bad parts|불량 부품을",
     "the request|요청을"
    ],
-   "pronKo": "리**젝**트"
+   "pronKo": "리**젝**트",
+   "hasImage": true
   },
   {
    "spelling": "conduct",
@@ -2890,7 +2901,8 @@
     "electricity|전기를",
     "the test|시험을"
    ],
-   "pronKo": "컨**덕**트"
+   "pronKo": "컨**덕**트",
+   "hasImage": true
   },
   {
    "spelling": "reduce",
@@ -2915,7 +2927,8 @@
     "downtime|정지 시간을",
     "the noise|소음을"
    ],
-   "pronKo": "리**듀**스"
+   "pronKo": "리**듀**스",
+   "hasImage": true
   },
   {
    "spelling": "deactivate",
@@ -2939,7 +2952,8 @@
     "the alarm|알람을",
     "the sensor|센서를"
    ],
-   "pronKo": "디**액**티베이트"
+   "pronKo": "디**액**티베이트",
+   "hasImage": true
   },
   {
    "spelling": "disassemble",
@@ -2963,7 +2977,8 @@
     "the valve|밸브를",
     "the pump|펌프를"
    ],
-   "pronKo": "디스어**셈**블"
+   "pronKo": "디스어**셈**블",
+   "hasImage": true
   },
   {
    "spelling": "debug",
@@ -2987,7 +3002,8 @@
     "the code|코드를",
     "the program|프로그램을"
    ],
-   "pronKo": "디**버**그"
+   "pronKo": "디**버**그",
+   "hasImage": true
   },
   {
    "spelling": "encrypt",
@@ -3011,7 +3027,8 @@
     "the password|비밀번호를",
     "the file|파일을"
    ],
-   "pronKo": "인**크립**트"
+   "pronKo": "인**크립**트",
+   "hasImage": true
   },
   {
    "spelling": "readable",
@@ -3062,7 +3079,8 @@
     "call|부른다",
     "meet|만난다"
    ],
-   "pronKo": "인**스펙**터"
+   "pronKo": "인**스펙**터",
+   "hasImage": true
   },
   {
    "spelling": "disrupt",
@@ -3087,7 +3105,8 @@
     "the line|라인을",
     "the schedule|일정을"
    ],
-   "pronKo": "디스**럽**트"
+   "pronKo": "디스**럽**트",
+   "hasImage": true
   },
   {
    "spelling": "submit",
@@ -3112,7 +3131,8 @@
     "the report|보고서를",
     "the form|양식을"
    ],
-   "pronKo": "서브**밋**"
+   "pronKo": "서브**밋**",
+   "hasImage": true
   },
   {
    "spelling": "emit",
@@ -3136,7 +3156,8 @@
     "light|빛을",
     "heat|열을"
    ],
-   "pronKo": "이**밋**"
+   "pronKo": "이**밋**",
+   "hasImage": true
   },
   {
    "spelling": "permit",
@@ -3161,7 +3182,8 @@
     "entry|출입을",
     "access|접근을"
    ],
-   "pronKo": "퍼**밋**"
+   "pronKo": "퍼**밋**",
+   "hasImage": true
   },
   {
    "spelling": "intermittent",
@@ -3187,7 +3209,8 @@
     "The signal|신호가",
     "The noise|소음이"
    ],
-   "pronKo": "인터**미**턴트"
+   "pronKo": "인터**미**턴트",
+   "hasImage": true
   },
   {
    "spelling": "transport",
@@ -3211,7 +3234,8 @@
     "the parts|부품을",
     "the boxes|상자를"
    ],
-   "pronKo": "트랜스**포**트"
+   "pronKo": "트랜스**포**트",
+   "hasImage": true
   },
   {
    "spelling": "support",
@@ -3236,7 +3260,8 @@
     "the team|팀을",
     "the new format|새 형식을"
    ],
-   "pronKo": "서**포**트"
+   "pronKo": "서**포**트",
+   "hasImage": true
   },
   {
    "spelling": "report",
@@ -3260,7 +3285,8 @@
     "the problem|문제를",
     "the result|결과를"
    ],
-   "pronKo": "리**포**트"
+   "pronKo": "리**포**트",
+   "hasImage": true
   },
   {
    "spelling": "version",
@@ -3284,7 +3310,8 @@
     "update|업데이트한다",
     "check|확인한다"
    ],
-   "pronKo": "**버**전"
+   "pronKo": "**버**전",
+   "hasImage": true
   },
   {
    "spelling": "project",
@@ -3309,7 +3336,8 @@
     "start|시작한다",
     "finish|끝낸다"
    ],
-   "pronKo": "**프라**젝트"
+   "pronKo": "**프라**젝트",
+   "hasImage": true
   },
   {
    "spelling": "object",
@@ -3333,7 +3361,8 @@
     "create|만든다",
     "delete|삭제한다"
    ],
-   "pronKo": "**아**브젝트"
+   "pronKo": "**아**브젝트",
+   "hasImage": true
   },
   {
    "spelling": "produce",
@@ -3358,7 +3387,8 @@
     "500 units|500개를",
     "parts|부품을"
    ],
-   "pronKo": "프러**듀**스"
+   "pronKo": "프러**듀**스",
+   "hasImage": true
   },
   {
    "spelling": "product",
