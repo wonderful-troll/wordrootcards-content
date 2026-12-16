@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "morphemes": [
   {
    "key": "ab_away",
@@ -2289,6 +2289,97 @@
    "kind": "root",
    "meaningKo": "구성 요소, 요인",
    "explanationKo": "어떤 것을 이루는 요소라는 뜻으로 이해할 수 있어요."
+  },
+  {
+   "key": "cook_word",
+   "form": "cook",
+   "kind": "root",
+   "meaningKo": "익히다, 요리하다",
+   "explanationKo": "cook는 이 단어에서 “익히다, 요리하다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "fold_word",
+   "form": "fold",
+   "kind": "root",
+   "meaningKo": "접다",
+   "explanationKo": "fold는 이 단어에서 “접다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "wash_word",
+   "form": "wash",
+   "kind": "root",
+   "meaningKo": "씻다, 세탁하다",
+   "explanationKo": "wash는 이 단어에서 “씻다, 세탁하다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "care_word",
+   "form": "care",
+   "kind": "root",
+   "meaningKo": "주의, 돌봄",
+   "explanationKo": "care는 이 단어에서 “주의, 돌봄”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "less_suffix",
+   "form": "-less",
+   "kind": "suffix",
+   "meaningKo": "~이 없는",
+   "explanationKo": "단어 뒤에 붙어 그 성질이나 상태가 없음을 뜻해요."
+  },
+  {
+   "key": "help_word",
+   "form": "help",
+   "kind": "root",
+   "meaningKo": "돕다, 도움",
+   "explanationKo": "help는 이 단어에서 “돕다, 도움”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "ful_suffix",
+   "form": "-ful",
+   "kind": "suffix",
+   "meaningKo": "~이 있는, ~을 주는",
+   "explanationKo": "단어 뒤에 붙어 그 성질이 있거나 그런 영향을 준다는 뜻을 더해요."
+  },
+  {
+   "key": "schedule_word",
+   "form": "schedule",
+   "kind": "root",
+   "meaningKo": "일정을 잡다",
+   "explanationKo": "schedule는 이 단어에서 “일정을 잡다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "book_reserve_word",
+   "form": "book",
+   "kind": "root",
+   "meaningKo": "예약하다",
+   "explanationKo": "book는 이 단어에서 “예약하다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "confirm_word",
+   "form": "confirm",
+   "kind": "root",
+   "meaningKo": "확인하다",
+   "explanationKo": "confirm는 이 단어에서 “확인하다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "approve_word",
+   "form": "approve",
+   "kind": "root",
+   "meaningKo": "승인하다",
+   "explanationKo": "approve는 이 단어에서 “승인하다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "file_word",
+   "form": "file",
+   "kind": "root",
+   "meaningKo": "서류를 정리해 넣다",
+   "explanationKo": "file는 이 단어에서 “서류를 정리해 넣다”라는 뜻으로 쓰여요."
+  },
+  {
+   "key": "agree_word",
+   "form": "agree",
+   "kind": "root",
+   "meaningKo": "동의하다",
+   "explanationKo": "agree는 이 단어에서 “동의하다”라는 뜻으로 쓰여요."
   }
  ],
  "words": [
@@ -3413,7 +3504,8 @@
     "check|확인한다",
     "ship|출하한다"
    ],
-   "pronKo": "**프라**덕트"
+   "pronKo": "**프라**덕트",
+   "hasImage": true
   },
   {
    "spelling": "introduce",
@@ -3438,7 +3530,8 @@
     "a new robot|새 로봇을",
     "the system|시스템을"
    ],
-   "pronKo": "인트러**듀**스"
+   "pronKo": "인트러**듀**스",
+   "hasImage": true
   },
   {
    "spelling": "conductor",
@@ -3459,7 +3552,8 @@
     "or"
    ],
    "imageIdea": "a copper wire leading a line of tiny electric sparks like a parade leader",
-   "pronKo": "컨**덕**터"
+   "pronKo": "컨**덕**터",
+   "hasImage": true
   },
   {
    "spelling": "event",
@@ -3483,7 +3577,8 @@
     "handle|처리한다",
     "log|기록한다"
    ],
-   "pronKo": "이**벤**트"
+   "pronKo": "이**벤**트",
+   "hasImage": true
   },
   {
    "spelling": "visible",
@@ -3507,7 +3602,8 @@
     "The crack|금이",
     "The label|라벨이"
    ],
-   "pronKo": "**비**저블"
+   "pronKo": "**비**저블",
+   "hasImage": true
   },
   {
    "spelling": "revise",
@@ -3531,7 +3627,8 @@
     "the schedule|일정을",
     "the manual|설명서를"
    ],
-   "pronKo": "리**바**이즈"
+   "pronKo": "리**바**이즈",
+   "hasImage": true
   },
   {
    "spelling": "supervisor",
@@ -3556,7 +3653,8 @@
     "call|부른다",
     "ask|묻는다"
    ],
-   "pronKo": "**수**퍼바이저"
+   "pronKo": "**수**퍼바이저",
+   "hasImage": true
   },
   {
    "spelling": "available",
@@ -3581,7 +3679,8 @@
     "The part|부품이",
     "The engineer|엔지니어가"
    ],
-   "pronKo": "어**베**일러블"
+   "pronKo": "어**베**일러블",
+   "hasImage": true
   },
   {
    "spelling": "reliable",
@@ -3605,7 +3704,8 @@
     "The pump|펌프가",
     "This sensor|이 센서가"
    ],
-   "pronKo": "릴**라**이어블"
+   "pronKo": "릴**라**이어블",
+   "hasImage": true
   },
   {
    "spelling": "adjustable",
@@ -3630,7 +3730,8 @@
     "The height|높이가",
     "The speed|속도가"
    ],
-   "pronKo": "어**저**스터블"
+   "pronKo": "어**저**스터블",
+   "hasImage": true
   },
   {
    "spelling": "decrypt",
@@ -3654,7 +3755,8 @@
     "the message|메시지를",
     "the file|파일을"
    ],
-   "pronKo": "디**크립**트"
+   "pronKo": "디**크립**트",
+   "hasImage": true
   },
   {
    "spelling": "preheat",
@@ -3678,7 +3780,8 @@
     "the machine|기계를",
     "the mold|금형을"
    ],
-   "pronKo": "프리**히**트"
+   "pronKo": "프리**히**트",
+   "hasImage": true
   },
   {
    "spelling": "preview",
@@ -10127,6 +10230,279 @@
    ],
    "imageIdea": "A white sheep reorganizes tangled components into clean groups while the same indicator stays lit.",
    "pronKo": "리**팩**터",
+   "hasImage": true
+  },
+  {
+   "spelling": "misplace",
+   "meaningKo": "잘못 두다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "misplace",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "I misplaced my keys after coming home.",
+   "exampleKo": "집에 돌아온 뒤 열쇠를 엉뚱한 곳에 뒀다.",
+   "breakdownKo": "엉뚱하게(mis-) 놓다(place) → 잘못 두다",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "mis_wrong",
+    "place"
+   ],
+   "imageIdea": "A left-to-right word-building comparison on ivory: the same sheep places identical blue keys on a familiar key hook in the faded first moment; in the main moment its hoof puts those keys into the wrong, mismatched blue drawer. One orange curved arrow visibly diverts the placement away from the hook. Match the exact keys across both moments.",
+   "pronKo": "미스**플레**이스",
+   "hasImage": true
+  },
+  {
+   "spelling": "overcook",
+   "meaningKo": "너무 익히다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "overcook",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "Don't overcook the pasta for dinner.",
+   "exampleKo": "저녁에 먹을 파스타를 너무 익히지 마세요.",
+   "breakdownKo": "너무 오래(over-) 익히다(cook) → 너무 익히다",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "over_too",
+    "cook_word"
+   ],
+   "imageIdea": "Two closely related visual moments with the same sheep and same blue saucepan. At left a small faded normal pot gives a neat cooked pasta portion. At right the sheep has kept this exact pot cooking too long and lifts very soft drooping pasta. An orange clock arc with unmarked dial extends visibly past a neutral stopping point. Main action on right, no fire, use same utensils and stove.",
+   "pronKo": "오버**쿡**",
+   "hasImage": true
+  },
+  {
+   "spelling": "refold",
+   "meaningKo": "다시 접다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "refold",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "Could you refold the towel for me?",
+   "exampleKo": "수건을 다시 접어 줄 수 있어요?",
+   "breakdownKo": "다시(re-) 접다(fold) → 다시 접다",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "re_again",
+    "fold_word"
+   ],
+   "imageIdea": "A quiet two-moment composition: at left the same sheep folds a blue towel once on a tabletop, represented by a small faded replay. At right the sheep reopens and folds that same towel again along the same crease. An orange loop visibly returns to the very same folding action, same blue towel across both moments. No text or borders.",
+   "pronKo": "리**폴드**",
+   "hasImage": true
+  },
+  {
+   "spelling": "washable",
+   "meaningKo": "세탁할 수 있는",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "washable",
+   "placeholderSymbol": "sparkles",
+   "exampleEn": "This blanket is washable at home.",
+   "exampleKo": "이 담요는 집에서 세탁할 수 있다.",
+   "breakdownKo": "세탁할(wash) 수 있는(-able) → 세탁할 수 있는",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "wash_word",
+    "able"
+   ],
+   "imageIdea": "Two related moments with the same blue blanket: at left a small blue washing machine is washing the blanket, bubbles make the base activity readable. At right the sheep confidently puts that exact blue blanket into the washer, with a gentle green permission cue and an intact clean matching blanket confirming it can be washed. No decorative letters or symbols on the appliance.",
+   "pronKo": "**워**셔블",
+   "hasImage": true
+  },
+  {
+   "spelling": "careless",
+   "meaningKo": "부주의한",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "careless",
+   "placeholderSymbol": "sparkles",
+   "exampleEn": "A careless mistake can spill your coffee.",
+   "exampleKo": "부주의한 실수로 커피를 쏟을 수 있다.",
+   "breakdownKo": "주의(care)가 없는(-less) → 부주의한",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "care_word",
+    "less_suffix"
+   ],
+   "imageIdea": "One paired scene, no divider. First the sheep carefully steadies a blue mug with both hooves, with a small green care cue close to it. In the main moment the same sheep looks away and knocks the identical cup as it reaches one-handed; the green care cue is visibly faded to nearly absent. Show cause and effect without injury, same counter and mug.",
+   "pronKo": "**케어**리스",
+   "hasImage": true
+  },
+  {
+   "spelling": "helpful",
+   "meaningKo": "도움이 되는",
+   "partOfSpeech": "adjective",
+   "level": 2,
+   "imageName": "helpful",
+   "placeholderSymbol": "sparkles",
+   "exampleEn": "Your directions were helpful, thank you.",
+   "exampleKo": "길을 알려 주셔서 도움이 됐어요. 감사합니다.",
+   "breakdownKo": "도움(help)을 주는(-ful) → 도움이 되는",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "help_word",
+    "ful_suffix"
+   ],
+   "imageIdea": "Same blue path map and same sheep in both moments. In a small beginning vignette one sheep points out a route on an unmarked map to a small friendly blue traveler robot, establishing help. In the main scene the traveler reaches the destination after following the map. Green accents emphasize the help turning into a useful outcome. No written labels, route in simple curves.",
+   "pronKo": "**헬프**풀",
+   "hasImage": true
+  },
+  {
+   "spelling": "reheat",
+   "meaningKo": "다시 데우다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "reheat",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "I'll reheat the soup for lunch.",
+   "exampleKo": "점심으로 먹을 수프를 다시 데울게.",
+   "breakdownKo": "다시(re-) 데우다(heat) → 다시 데우다",
+   "tags": [
+    "일상생활"
+   ],
+   "morphemes": [
+    "re_again",
+    "heat"
+   ],
+   "imageIdea": "The exact same blue soup bowl appears in two connected moments: a small faded first heating with steam, then after cooling the sheep moves that same bowl into an unmarked blue microwave to heat it again. The orange loop returns to steam rising from the same bowl. No display digits, control letters, or screen graphics.",
+   "pronKo": "리**히트**",
+   "hasImage": true
+  },
+  {
+   "spelling": "reschedule",
+   "meaningKo": "일정을 다시 잡다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "reschedule",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "Can we reschedule the meeting for Friday?",
+   "exampleKo": "회의 일정을 금요일로 다시 잡을 수 있을까요?",
+   "breakdownKo": "다시(re-) 일정을 잡다(schedule) → 일정을 다시 잡다",
+   "tags": [
+    "회사생활"
+   ],
+   "morphemes": [
+    "re_again",
+    "schedule_word"
+   ],
+   "imageIdea": "Two connected actions on the same blue desk calendar grid with no dates, letters or digits: the sheep originally places one identifiable blue meeting token on a square; then visibly moves that exact token to a new square with an orange loop from old place to new. Old location left as faint imprint, new location prominent.",
+   "pronKo": "리스**케**줄",
+   "hasImage": true
+  },
+  {
+   "spelling": "overbook",
+   "meaningKo": "예약을 너무 많이 받다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "overbook",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "Let's not overbook the small meeting room.",
+   "exampleKo": "작은 회의실에 예약을 너무 많이 받지 맙시다.",
+   "breakdownKo": "너무 많이(over-) 예약하다(book) → 예약을 너무 많이 받다",
+   "tags": [
+    "회사생활"
+   ],
+   "morphemes": [
+    "over_too",
+    "book_reserve_word"
+   ],
+   "imageIdea": "Two views of the same blue meeting-room booking board and room entrance. First the sheep places matching blue reservation tokens into the available slots. In the main scene the same sheep is holding extra matching tokens that overflow beyond the visibly full board. Orange shapes highlight only the excess, and the booked room is identifiable. No text, dates or digits.",
+   "pronKo": "오버**북**",
+   "hasImage": true
+  },
+  {
+   "spelling": "reconfirm",
+   "meaningKo": "다시 확인하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "reconfirm",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "Please reconfirm the meeting time today.",
+   "exampleKo": "오늘 회의 시간을 다시 확인해 주세요.",
+   "breakdownKo": "다시(re-) 확인하다(confirm) → 다시 확인하다",
+   "tags": [
+    "회사생활"
+   ],
+   "morphemes": [
+    "re_again",
+    "confirm_word"
+   ],
+   "imageIdea": "The sheep checks one distinctive blue schedule card against a plain clock with hands in the first small moment. At right the same sheep repeats the check against the same card and clock, adding a green verification stroke. An obvious orange loop goes back to the check action. All on one continuous office backdrop, no times, digits or letters.",
+   "pronKo": "리컨**펌**",
+   "hasImage": true
+  },
+  {
+   "spelling": "preapprove",
+   "meaningKo": "미리 승인하다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "preapprove",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "Can you preapprove the travel budget today?",
+   "exampleKo": "오늘 출장 예산을 미리 승인해 주실 수 있나요?",
+   "breakdownKo": "미리(pre-) 승인하다(approve) → 미리 승인하다",
+   "tags": [
+    "회사생활"
+   ],
+   "morphemes": [
+    "pre_before",
+    "approve_word"
+   ],
+   "imageIdea": "Moving left to right in one clean office scene, first the sheep approves a plain blue request folder with a green seal, visibly before it reaches a matching blue travel case later in the scene. Show an orange timing arrow from approval to upcoming trip. The seal is just a blank green circle, not text or brand.",
+   "pronKo": "프리어**프루브**",
+   "hasImage": true
+  },
+  {
+   "spelling": "misfile",
+   "meaningKo": "서류를 잘못 꽂다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "misfile",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "I misfiled the receipt after the meeting.",
+   "exampleKo": "회의가 끝난 뒤 영수증을 잘못 분류했어요.",
+   "breakdownKo": "잘못(mis-) 분류해 넣다(file) → 서류를 잘못 꽂다",
+   "tags": [
+    "회사생활"
+   ],
+   "morphemes": [
+    "mis_wrong",
+    "file_word"
+   ],
+   "imageIdea": "The sheep files a blue receipt: a small faded example shows a triangle-tab receipt in the matched triangle-tab folder. In the main moment the sheep moves the exact same receipt toward a mismatched round-tab folder, orange arrow points to the mismatch. Shape motifs only, no actual printing, numbers or letters.",
+   "pronKo": "미스**파일**",
+   "hasImage": true
+  },
+  {
+   "spelling": "disagree",
+   "meaningKo": "의견이 다르다, 동의하지 않다",
+   "partOfSpeech": "verb",
+   "level": 2,
+   "imageName": "disagree",
+   "placeholderSymbol": "hammer",
+   "exampleEn": "I disagree with that plan for the team.",
+   "exampleKo": "그 팀 계획에 동의하지 않아요.",
+   "breakdownKo": "서로 다르게(dis-) 의견을 갖다(agree) → 의견이 다르다",
+   "tags": [
+    "회사생활"
+   ],
+   "morphemes": [
+    "dis_apart",
+    "agree_word"
+   ],
+   "imageIdea": "The sheep and one small blue office robot look at the same simple proposal of colored shapes. A small faded first moment puts their two identical blue vote tiles together, showing agreement. In the main moment they choose different tiles and energetic orange arrows separate their opinions to two sides. Keep mood respectful and no letters, numbers, or yes/no glyphs.",
+   "pronKo": "디스어**그리**",
    "hasImage": true
   }
  ]
